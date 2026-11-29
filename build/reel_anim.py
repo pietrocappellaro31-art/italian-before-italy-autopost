@@ -408,6 +408,72 @@ def fly_in(img, d, names, cx, cy, size, t, start):
         burst(d, tx, ty, (t - start - 0.12 * k - 0.35) / 0.4, GOLD, size * 0.75)
 
 
+GRID_TOP, GRID_BOTTOM = 240, 1680        # the profile grid shows the 3:4 centre of a 9:16 cover
+
+
+def make_cover(beat):
+    """Profile-grid cover (owner 28 Nov): one template for every Reel so the grid reads as a series.
+    Everything that matters sits inside the 3:4 centre: label, huge title with gold keyword, Pietro in the scene."""
+    bg = bg_for("hook")
+    dark = bg == BLUE
+    fg = CREAM if dark else BLUE
+    img = Image.new("RGB", (W, H), bg)
+    d = ImageDraw.Draw(img)
+    bg_motion(d, 2.0, bg)
+    if BACKDROP:                                              # scene fills the lower part of the grid crop
+        bd = scenes.backdrop(BACKDROP, W, 760, 200)
+        img.paste(bd, (0, GRID_BOTTOM - 640), bd)
+    label = (beat.get("series") or "Italian lesson").upper()
+    lf = font(SANS_SB, 38)
+    lw = d.textlength(label, font=lf) + 56
+    d.rounded_rectangle([(W - lw) / 2, GRID_TOP + 60, (W + lw) / 2, GRID_TOP + 128], radius=34,
+                        fill=GOLD)
+    d.text(((W - lw) / 2 + 28, GRID_TOP + 72), label, font=lf, fill=NAVY)
+    title = beat.get("cover") or beat["title"]
+    hls = {w.strip(".,!?:;\"'").lower() for w in beat.get("hl", "").split()}
+    size = 156
+    while size > 92:                                          # biggest size that fits in 3 lines
+        f = font(SERIF, size, 600)
+        lines = wrap(d, title, f, W - 2 * M)
+        if len(lines) <= 3 and all(d.textlength(" ".join(ln), font=f) <= W - 2 * M for ln in lines):
+            break
+        size -= 6
+    f = font(SERIF, size, 600)
+    lines = wrap(d, title, f, W - 2 * M)
+    y = GRID_TOP + 170
+    for ln in lines:
+        lw = d.textlength(" ".join(ln), font=f)
+        x = (W - lw) / 2
+        placed = []
+        for word in ln:
+            placed.append((word, x, d.textlength(word, font=f), word.strip(".,!?:;\"'").lower() in hls))
+            x += d.textlength(word + " ", font=f)
+        k = 0
+        while k < len(placed):                                # one gold box per run of highlighted words
+            if placed[k][3]:
+                j = k
+                while j + 1 < len(placed) and placed[j + 1][3]:
+                    j += 1
+                x0, x1 = placed[k][1], placed[j][1] + placed[j][2]
+                d.rounded_rectangle([x0 - 12, y + size * 0.16, x1 + 12, y + size * 1.1], radius=18, fill=GOLD)
+                k = j + 1
+            else:
+                k += 1
+        for word, wx, _, hl in placed:
+            d.text((wx, y), word, font=f, fill=NAVY if hl else fg)
+        y += int(size * 1.08)
+    if PIETRO_ON:                                             # big, centred, face well inside the crop
+        st = PIE.State(expr="grin", gesture="wave", phase=0.2)
+        im = PIE.render(st, 700)
+        img.paste(im, (int((W - im.width) / 2), GRID_BOTTOM + 40 - im.height), im)
+    hf = font(SANS_SB, 30)
+    hw = d.textlength(HANDLE, font=hf)
+    d.rounded_rectangle([(W - hw) / 2 - 18, GRID_BOTTOM + 70, (W + hw) / 2 + 18, GRID_BOTTOM + 122], radius=26,
+                        fill=(255, 255, 255))
+    d.text(((W - hw) / 2, GRID_BOTTOM + 78), HANDLE, font=hf, fill=NAVY)
+    return img
+
+
 def draw_beat(beat, t, dur, idx, n, level, img):
     d = ImageDraw.Draw(img)
     p = t / dur if dur else 1
@@ -804,9 +870,7 @@ def main(argv):
                     "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-shortest", "-movflags", "+faststart",
                     str(out / "reel.mp4")], check=True)
-    cover = Image.new("RGB", (W, H), bg_for("hook"))
-    draw_beat(plan[0]["beat"], plan[0]["dur"], plan[0]["dur"], 0, n, 0.0, cover)
-    cover.save(out / "cover.jpg", quality=92)
+    make_cover(plan[0]["beat"]).save(out / "cover.jpg", quality=93)
     sheet = Image.new("RGB", (270 * min(n, 6), 480 * ((n + 5) // 6)), "white")
     for i in range(n):
         if i in snaps:
