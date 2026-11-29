@@ -32,6 +32,53 @@ class ItalianInNarration(Exception):
     pass
 
 
+class UnspeakableWord(Exception):
+    pass
+
+
+# Words the English voice's dictionary lacks; without an entry Kokoro silently SKIPS them (found 28 Nov 2026:
+# "Pietro" was never spoken). Phonemes use the same notation as lexicon-us-en.txt.
+EXTRA_LEXICON = {
+    "pietro": "p i ˈ ɛ t ɹ O",        # pee-EH-tro, the owner's name
+    "here's": "h ˈ ɪ ɹ z",
+    "that's": "ð ˈ æ t s",
+    "what's": "w ˈ ʌ t s",
+    "where's": "w ˈ ɛ ɹ z",
+}
+
+
+def lexicon_path():
+    """Base English lexicon plus EXTRA_LEXICON, written once next to the model."""
+    K = os.environ.get("KOKORO_DIR")
+    base = os.path.join(K, "lexicon-us-en.txt")
+    out = os.path.join(K, "lexicon-ibi.txt")
+    extra = "".join(f"{w} {ph}\n" for w, ph in EXTRA_LEXICON.items())
+    if not os.path.exists(out) or open(out, encoding="utf-8").read().endswith(extra) is False:
+        with open(base, encoding="utf-8") as f, open(out, "w", encoding="utf-8") as g:
+            g.write(f.read().rstrip("\n") + "\n" + extra)
+    return out
+
+
+_WORDS = None
+
+
+def known_words():
+    global _WORDS
+    if _WORDS is None:
+        with open(lexicon_path(), encoding="utf-8") as f:
+            _WORDS = {ln.split(" ", 1)[0].lower() for ln in f if ln.strip()}
+    return _WORDS
+
+
+def check_speakable(text):
+    """Every word must be in the voice's dictionary, otherwise Kokoro drops it silently."""
+    missing = [w for w in re.findall(r"[A-Za-z][A-Za-z']*", text) if w.lower().strip("'") not in known_words()
+               and w.lower() not in known_words()]
+    if missing:
+        raise UnspeakableWord(f"the English voice would skip {missing}: rephrase, or add them to "
+                              f"voice.EXTRA_LEXICON with phonemes: {text}")
+
+
 def check_english(text):
     if re.search(r"[àèéìíòóùúÀÈÉÌÒÙ]", text):
         raise ItalianInNarration(f"accented letter in narration: {text}")
@@ -46,11 +93,12 @@ def narrate(text, out):
     K, S = os.environ.get("KOKORO_DIR"), os.environ.get("SHERPA_DIR")
     if not (K and S):
         raise RuntimeError("narrator not set up: bash build/setup_voice.sh && source ~/voice-tools/env.sh")
+    check_speakable(text)
     env = dict(os.environ, LD_LIBRARY_PATH=f"{S}/lib")
     subprocess.run([f"{S}/bin/sherpa-onnx-offline-tts", f"--kokoro-model={K}/model.onnx",
                     f"--kokoro-voices={K}/voices.bin", f"--kokoro-tokens={K}/tokens.txt",
                     f"--kokoro-data-dir={K}/espeak-ng-data", f"--kokoro-dict-dir={K}/dict",
-                    f"--kokoro-lexicon={K}/lexicon-us-en.txt", f"--kokoro-length-scale={1 / SPEED:.4f}",
+                    f"--kokoro-lexicon={lexicon_path()}", f"--kokoro-length-scale={1 / SPEED:.4f}",
                     "--num-threads=4", f"--sid={AF_HEART}", f"--output-filename={out}", text],
                    check=True, capture_output=True, env=env)
     return out

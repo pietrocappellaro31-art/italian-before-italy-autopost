@@ -57,7 +57,8 @@ def lint_caption(text):
 EPOCH = "2026-11-22"
 CYCLE = ["blue", "white", "cream"]          # grid colour rotation, post after post (owner 26 Nov 2026)
 BEAT_MOODS = ["pop", "bounce", "lofi"]      # upbeat original music, rotated by day
-BOOK_VO = "Want to speak like this? Book an intro session with Pietro. Link in bio."
+BOOK_VO = "Want to speak like this? Book an intro session with Pietro. Link in bio."   # voice.py makes "Pietro" audible
+BOOK_CAPTION = "Book an intro session with Pietro: link in bio."
 
 
 SECOND_SLOTS = {"carousel2": "15:10", "reel2": "19:05"}
@@ -74,7 +75,7 @@ def house_plan(date):
     return {"carousel": CYCLE[g % 3], "reel": CYCLE[(g + 1) % 3], "carousel2": CYCLE[(g + 2) % 3],
             "reel2": CYCLE[(g + 3) % 3], "story": CYCLE[o % 3],
             "mood": BEAT_MOODS[(2 * o) % 3], "mood2": BEAT_MOODS[(2 * o + 1) % 3],
-            "book": (2 * o) % 3 == 2, "book2": (2 * o + 1) % 3 == 2,
+            "book": True, "book2": True,      # owner 28 Nov 20:46: every Reel ends with the booking invitation
             "promo": d.weekday() in (0, 2, 4),
             "promo_variant": ((o // 7) * 3 + {0: 0, 2: 1, 4: 2}.get(d.weekday(), 0)) % 3}
 
@@ -200,8 +201,8 @@ def lint_reel_standard(r):
         problems.append("Reel needs at least one quiz")
     if len(hook.get("title", "")) > 60:
         problems.append("hook title over 60 characters: make it punchier")
-    if beats and beats[-1].get("book") and "link in bio" not in r.get("caption", "").lower():
-        problems.append("booking Reel: caption must say 'Book an intro session with Pietro: link in bio'")
+    if beats and beats[-1].get("book") and BOOK_CAPTION.lower() not in r.get("caption", "").lower():
+        problems.append(f"booking Reel: caption must include '{BOOK_CAPTION}'")
     return problems
 
 
