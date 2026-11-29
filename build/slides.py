@@ -33,9 +33,9 @@ import scenes  # noqa: E402
 SCENE = "piazza"      # illustrated backdrop for this carousel/Story (spec "backdrop", else picked from the theme)
 
 
-def put_scene(img, top, height=700):
+def put_scene(img, top, height=700, fade=160):
     """Illustrated scene across the bottom of the slide, its top edge fading into the background."""
-    bd = scenes.backdrop(SCENE, img.width, height)
+    bd = scenes.backdrop(SCENE, img.width, height, fade)
     img.paste(bd, (0, int(top)), bd)
 
 
@@ -113,6 +113,8 @@ def carousel_slide(s, idx, total, series):
     img = Image.new("RGB", (CW, CH), bg)
     d = ImageDraw.Draw(img)
     bg_motion(d, idx * 7.3, bg)
+    if kind not in ("cover", "cta"):                   # owner 28 Nov: an illustration on every slide
+        put_scene(img, CH - 560, 700, 300)
     width, limit = CW - 2 * M, CH - 130
     if kind == "cover" and s.get("pietro", True):          # scene cover (owner 28 Nov: more visual)
         tag(d, series, M, 110, CREAM if dark else BLUE, BLUE if dark else CREAM)
@@ -153,14 +155,17 @@ def carousel_slide(s, idx, total, series):
             put_pietro(img, 260, CH + 30, min(470, CH - y - 40), "talk", "none")
     elif kind == "compare":
         tag(d, s.get("label", "Compare"), M, 110, BLUE, CREAM)
-        y = 260
-        for side in ("left", "right"):
+        y = 250
+        for side in ("left", "right"):                 # cards sized to their text, leaving room for a scene
             c = s[side]
-            d.rounded_rectangle([M, y, CW - M, y + 400], radius=28, fill=WHITE, outline=RULE, width=3)
-            tag(d, c["tag"], M + 30, y + 30, GOLD, NAVY)
-            yy = block(d, c["it"], font(SERIF, 70, 600), M + 30, y + 110, width - 60, BLUE, limit=y + 390)
-            block(d, c["en"], font(SANS, 40), M + 30, yy + 10, width - 60, NAVY, limit=y + 390)
-            y += 440
+            fi, fe = font(SERIF, 66, 600), font(SANS, 38)
+            h = 100 + len(wrap(d, c["it"], fi, width - 60)) * 80 + len(wrap(d, c["en"], fe, width - 60)) * 48 + 30
+            h = max(250, min(h, 400))
+            d.rounded_rectangle([M, y, CW - M, y + h], radius=28, fill=WHITE, outline=RULE, width=3)
+            tag(d, c["tag"], M + 30, y + 28, GOLD, NAVY)
+            yy = block(d, c["it"], fi, M + 30, y + 100, width - 60, BLUE, limit=y + h - 10)
+            block(d, c["en"], fe, M + 30, yy + 6, width - 60, NAVY, limit=y + h - 10)
+            y += h + 30
     elif kind == "list":
         tag(d, s["label"], M, 110, BLUE, CREAM)
         y = 230

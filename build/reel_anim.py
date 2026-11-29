@@ -419,6 +419,10 @@ def draw_beat(beat, t, dur, idx, n, level, img):
     bg_motion(d, t + idx * 5, bg)
     if beat.get("particles"):
         particles(d, t + idx * 3, beat["particles"], dark, bg)
+    if BACKDROP and kind not in ("hook", "cta"):        # owner 28 Nov: an illustration in every frame
+        bd = scenes.backdrop(BACKDROP, W + 40, 726, 220)
+        drift = int(18 * math.sin(t * 0.6 + idx))       # slow parallax drift, edges always covered
+        img.paste(bd, (-20 + drift, H - 660), bd)
     if kind == "hook" and beat.get("scene") == "cafe":
         awning(d, t / 0.6)
     progress(d, idx, n, p, GOLD if dark else BLUE, track)
