@@ -339,3 +339,25 @@ if __name__ == "__main__":
     for k, n in enumerate(names):
         sheet.paste(render(n, 540, 350), ((k % 3) * 540, (k // 3) * 350))
     sheet.save(sys.argv[1] if len(sys.argv) > 1 else "/tmp/scenes.jpg", quality=90)
+
+
+def flag_svg():
+    """Waving Italian flag on a pole (original vector)."""
+    def wave(x0, x1):
+        return (f"M{x0},{40 + 10 * math.sin(x0 / 40)} "
+                + " ".join(f"L{x},{40 + 10 * math.sin(x / 40)}" for x in range(x0, x1 + 1, 6))
+                + " " + " ".join(f"L{x},{190 + 10 * math.sin(x / 40)}" for x in range(x1, x0 - 1, -6)) + " Z")
+    stripes = "".join(f'<path d="{wave(a, b)}" fill="{c}"/>' for a, b, c in
+                      ((24, 104, "#009246"), (104, 184, "#FFFFFF"), (184, 264, "#CE2B37")))
+    edge = wave(24, 264)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 520">'
+            f'<rect x="10" y="20" width="14" height="490" rx="7" fill="#8A6A3A" {LN}/>'
+            f'<circle cx="17" cy="18" r="13" fill="{GOLD}" {LN}/>{stripes}'
+            f'<path d="{edge}" fill="none" {LN}/></svg>')
+
+
+@lru_cache(maxsize=8)
+def flag(height):
+    png = subprocess.run(["rsvg-convert", "-h", str(height), "-f", "png"], input=flag_svg().encode(),
+                         capture_output=True, check=True).stdout
+    return Image.open(io.BytesIO(png)).convert("RGBA")

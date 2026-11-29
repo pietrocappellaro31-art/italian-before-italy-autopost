@@ -462,6 +462,9 @@ def make_cover(beat):
         for word, wx, _, hl in placed:
             d.text((wx, y), word, font=f, fill=NAVY if hl else fg)
         y += int(size * 1.08)
+    if beat.get("flag"):                                      # Italian flag on every 3rd Reel cover (owner 28 Nov)
+        fl = scenes.flag(560)
+        img.paste(fl, (W - M - fl.width + 10, GRID_BOTTOM - fl.height - 20), fl)
     if PIETRO_ON:                                             # big, centred, face well inside the crop
         st = PIE.State(expr="grin", gesture="wave", phase=0.2)
         im = PIE.render(st, 700)

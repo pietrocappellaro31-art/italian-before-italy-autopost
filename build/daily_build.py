@@ -76,6 +76,7 @@ def house_plan(date):
             "reel2": CYCLE[(g + 3) % 3], "story": CYCLE[o % 3],
             "mood": BEAT_MOODS[(2 * o) % 3], "mood2": BEAT_MOODS[(2 * o + 1) % 3],
             "book": True, "book2": True,      # owner 28 Nov 20:46: every Reel ends with the booking invitation
+            "flag": (2 * o) % 3 == 0, "flag2": (2 * o + 1) % 3 == 0,   # Italian flag on every 3rd Reel cover
             "promo": d.weekday() in (0, 2, 4),
             "promo_variant": ((o // 7) * 3 + {0: 0, 2: 1, 4: 2}.get(d.weekday(), 0)) % 3}
 
@@ -89,10 +90,11 @@ def apply_house_plan(day):
                 sl.pop("pietro", None)
     if "story" in day:
         day["story"]["spec"]["theme"] = hp["story"]
-    for key, mood, book in (("reel", "mood", "book"), ("reel2", "mood2", "book2")):
+    for key, mood, book, flag in (("reel", "mood", "book", "flag"), ("reel2", "mood2", "book2", "flag2")):
         if key in day:
             beats = day[key]["beats"]
             beats[0]["theme"], beats[0]["mood"] = hp[key], hp[mood]
+            beats[0]["flag"] = hp[flag]
             beats[0]["pietro"] = True                      # always on; outfit is his navy sweater by default
             for b in beats:
                 b.pop("outfit", None)
