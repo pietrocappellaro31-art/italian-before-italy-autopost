@@ -598,6 +598,9 @@ def draw_beat(beat, t, dur, idx, n, level, img):
             draw_pietro(img, t, level, mode, W // 2, H + 60, 600, seed=idx, enter=0.0)
     elif kind == "cta":
         book = beat.get("book")
+        if BACKDROP:                                    # behind the text, so the AI-voice credit stays visible
+            bd = scenes.backdrop(BACKDROP, W, 700)
+            img.paste(bd, (0, H - 620), bd)
         arch(d, W // 2, 700 if book else 760, 110, t / 0.9, hfg)
         y = 880 if not book else 820
         text = beat.get("text") if not book else BOOK_TEXT
@@ -615,14 +618,18 @@ def draw_beat(beat, t, dur, idx, n, level, img):
                 d.text((W / 2 - d.textlength("Link in bio", font=f) / 2, y + 60 + ph / 2 - 32), "Link in bio", font=f,
                        fill=NAVY)
             y += 200
-        if t > 1.3:
-            text_block(d, CREDIT_VO if beat.get("_ai_vo") else CREDIT, font(SANS, 30), M, max(y + 30, 1160),
-                       W - 2 * M, hfg, center=True)
-        if BACKDROP:
-            bd = scenes.backdrop(BACKDROP, W, 700)
-            img.paste(bd, (0, H - 700), bd)
         if PIETRO_ON:
             draw_pietro(img, t, 0.0, "book" if book else "wave", W // 2, H + 60, 520 if book else 600, seed=idx)
+        if t > 1.3:                                     # disclosure on a white label, always on top
+            cf = font(SANS_SB, 30)
+            credit = CREDIT_VO if beat.get("_ai_vo") else CREDIT
+            lines = [" ".join(ln) for ln in wrap(d, credit, cf, W - 2 * M - 40)]
+            cy = max(y + 30, 1160)
+            bw = max(d.textlength(ln, font=cf) for ln in lines) + 44
+            d.rounded_rectangle([W / 2 - bw / 2, cy - 12, W / 2 + bw / 2, cy + len(lines) * 40 + 8], radius=22,
+                                fill=(255, 255, 255))
+            for k, ln in enumerate(lines):
+                d.text((W / 2 - d.textlength(ln, font=cf) / 2, cy + k * 40), ln, font=cf, fill=NAVY)
     if PIETRO_ON:                                    # handle top-right, clear of the character
         f = font(SANS, 30)
         # in clear space: right side of the label row, below the progress bar (never on the blue lines)
