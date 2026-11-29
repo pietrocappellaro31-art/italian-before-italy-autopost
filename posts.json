@@ -722,6 +722,168 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-11-29T00:39:51+00:00"
+    },
+    {
+      "id": "2026-11-29-s-quiz-binario",
+      "lesson_id": "IBI-L0021",
+      "type": "story",
+      "scheduled_utc": "2026-11-29T12:30:00Z",
+      "media": [
+        "2026-11-29-s-quiz-binario.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-29",
+      "asset_hashes": {
+        "2026-11-29-s-quiz-binario.jpg": "8783b076af798a8f1cf1063d5ca3e1562ff87d8f307ba44dfcaa9005515a9d2c"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-29-c-find-your-way",
+      "lesson_id": "IBI-L0022",
+      "type": "carousel",
+      "scheduled_utc": "2026-11-29T13:10:00Z",
+      "media": [
+        "2026-11-29-c-find-your-way-01.jpg",
+        "2026-11-29-c-find-your-way-02.jpg",
+        "2026-11-29-c-find-your-way-03.jpg",
+        "2026-11-29-c-find-your-way-04.jpg",
+        "2026-11-29-c-find-your-way-05.jpg",
+        "2026-11-29-c-find-your-way-06.jpg",
+        "2026-11-29-c-find-your-way-07.jpg",
+        "2026-11-29-c-find-your-way-08.jpg"
+      ],
+      "caption_file": "build/captions/2026-11-29-c-find-your-way.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-29",
+      "asset_hashes": {
+        "2026-11-29-c-find-your-way-01.jpg": "f59075b7d181b1324f67628cd2ed9b9c75774bd4c391ceb0352bc73f85916405",
+        "2026-11-29-c-find-your-way-02.jpg": "70e12f1173383b9f90e59c6b9e147b0a6da69028b17ac90432ba7348c2117200",
+        "2026-11-29-c-find-your-way-03.jpg": "af2d5606c8378e1bc1e0019357dbd419f3767a6d2204f6c4777a48692882e622",
+        "2026-11-29-c-find-your-way-04.jpg": "83e5c247553c0f7ae6ced444f91d2890199fdc99a1e8d11e74967cb53a01405e",
+        "2026-11-29-c-find-your-way-05.jpg": "534a66d84d1ab467b9449f07f27ce96c38e60c2e5a079e88d31f6442600c0298",
+        "2026-11-29-c-find-your-way-06.jpg": "cab27d056fe0898f0a08ca85997ee84c4d3ac04f8f021b57cce65458fbc3cd79",
+        "2026-11-29-c-find-your-way-07.jpg": "6204fca85b6999da15ef6f90f676443563f4fb48a7803682bcad2f632794aa4b",
+        "2026-11-29-c-find-your-way-08.jpg": "c52de0cfa28a7efaa1c67f263f7f6c691d67f6873c678be8b4e668a130b8ce60",
+        "caption": "5622fd948e4c9f418e5c110d3479d46fcd906b88eb493b11ea26f8af2dd5590b"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-29-r-where-is-the-station",
+      "lesson_id": "IBI-L0023",
+      "type": "reel",
+      "scheduled_utc": "2026-11-29T17:35:00Z",
+      "media": [
+        "2026-11-29-r-where-is-the-station.mp4"
+      ],
+      "caption_file": "build/captions/2026-11-29-r-where-is-the-station.clean.txt",
+      "cover": "2026-11-29-r-where-is-the-station-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-11-29",
+      "asset_hashes": {
+        "2026-11-29-r-where-is-the-station.mp4": "4e5bfe19745bb588476bb541e770e68cee648b16ad239599abf11dfcfdd805c6",
+        "2026-11-29-r-where-is-the-station-cover.jpg": "867b376d59037f122cd299578e2a5cedd6427d11297779c3c5f54f635e7008d7",
+        "caption": "8170de686bbb68af4ad60a8736e2d973c75528f05b99144cd8414b18af2a3ff6"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-29-c-train-ticket-words",
+      "lesson_id": "IBI-L0024",
+      "type": "carousel",
+      "scheduled_utc": "2026-11-29T20:10:00Z",
+      "media": [
+        "2026-11-29-c-train-ticket-words-01.jpg",
+        "2026-11-29-c-train-ticket-words-02.jpg",
+        "2026-11-29-c-train-ticket-words-03.jpg",
+        "2026-11-29-c-train-ticket-words-04.jpg",
+        "2026-11-29-c-train-ticket-words-05.jpg",
+        "2026-11-29-c-train-ticket-words-06.jpg",
+        "2026-11-29-c-train-ticket-words-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-11-29-c-train-ticket-words.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-29",
+      "asset_hashes": {
+        "2026-11-29-c-train-ticket-words-01.jpg": "70cd46c0102eaa83f2d79a616b47fa739ea15b762bcc41dd11f34a02b2f093b2",
+        "2026-11-29-c-train-ticket-words-02.jpg": "669cf52ad3bc7f923a90b2d8d5f46b2ec0b2e860dfbd3a9fa221ca5b0f7eb8d5",
+        "2026-11-29-c-train-ticket-words-03.jpg": "433ceb2eb31edfe7e9bed13a952bb8cdbc125faf6b9c1e7571f0656734e3c752",
+        "2026-11-29-c-train-ticket-words-04.jpg": "91f0a3d498997363fd05ab9e118c75797db757981b41c7f043226017f9158dec",
+        "2026-11-29-c-train-ticket-words-05.jpg": "848e46d38d24a1d105cf2ec9c4daffde6eb839b6a4ceda841716cfd06d233f2b",
+        "2026-11-29-c-train-ticket-words-06.jpg": "c0081352a657a5bb1667f7d0bb33d42579284469647cb2b17e080e5ff0a5a06c",
+        "2026-11-29-c-train-ticket-words-07.jpg": "946dcc0be42bd1d3c882a5ad2caf405e4d0abadea67ccc33af0cf4106cc6d3e3",
+        "caption": "c5ab9467ad995fc5e9afeec35d1e8ee9fc629ee645b1d51b8ab355df82d6e0ba"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-29-r-train-ticket-dialogue",
+      "lesson_id": "IBI-L0025",
+      "type": "reel",
+      "scheduled_utc": "2026-11-30T00:05:00Z",
+      "media": [
+        "2026-11-29-r-train-ticket-dialogue.mp4"
+      ],
+      "caption_file": "build/captions/2026-11-29-r-train-ticket-dialogue.clean.txt",
+      "cover": "2026-11-29-r-train-ticket-dialogue-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-11-29",
+      "asset_hashes": {
+        "2026-11-29-r-train-ticket-dialogue.mp4": "e85a6f363c64b2e689c8f1c86b6f6b6037abdd43b26430da1224e28e974b7c88",
+        "2026-11-29-r-train-ticket-dialogue-cover.jpg": "2c1094b9e023cd75e9b86f18d79b48ac00c0c64f0fdf876caff6f25a1228cdde",
+        "caption": "9581f69c7537d7fee9b9d25e629920eb6c154b78511b9c02aa1ea5e3e19bb409"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
