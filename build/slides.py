@@ -28,6 +28,15 @@ from reel_anim import (BLUE, CREAM, GOLD, HANDLE, M, NAVY, PURE, RULE, SANS, SAN
                        arch, bg_motion, font, sticker, wrap)
 import icons  # noqa: E402
 import pietro as PIE  # noqa: E402
+import scenes  # noqa: E402
+
+SCENE = "piazza"      # illustrated backdrop for this carousel/Story (spec "backdrop", else picked from the theme)
+
+
+def put_scene(img, top, height=700):
+    """Illustrated scene across the bottom of the slide, its top edge fading into the background."""
+    bd = scenes.backdrop(SCENE, img.width, height)
+    img.paste(bd, (0, int(top)), bd)
 
 
 def put_pietro(img, cx, bottom, height, expr="grin", gesture="wave", phase=0.25):
@@ -82,11 +91,13 @@ def block(d, text, f, x, y, width, color, gap=1.22, center=False, limit=None):
 
 
 def frame(d, idx, total, dark, w, h):
-    col = CREAM if dark else NAVY
-    d.text((M, h - 90), HANDLE, font=font(SANS, 30), fill=col)
-    if total:
-        label = f"{idx}/{total}"
-        d.text((w - M - d.textlength(label, font=font(SANS, 30)), h - 90), label, font=font(SANS, 30), fill=col)
+    """Handle and page number on small white pills, so they stay readable over scenes and Pietro."""
+    f = font(SANS_SB, 28)
+    for text, right in ((HANDLE, False),) + (((f"{idx}/{total}", True),) if total else ()):
+        tw = d.textlength(text, font=f)
+        x = w - M - tw if right else M
+        d.rounded_rectangle([x - 14, h - 98, x + tw + 14, h - 50], radius=24, fill=(255, 255, 255))
+        d.text((x, h - 92), text, font=f, fill=NAVY)
 
 
 def tag(d, text, x, y, bg, fg):
@@ -103,7 +114,16 @@ def carousel_slide(s, idx, total, series):
     d = ImageDraw.Draw(img)
     bg_motion(d, idx * 7.3, bg)
     width, limit = CW - 2 * M, CH - 130
-    if kind == "cover":
+    if kind == "cover" and s.get("pietro", True):          # scene cover (owner 28 Nov: more visual)
+        tag(d, series, M, 110, CREAM if dark else BLUE, BLUE if dark else CREAM)
+        tsize = 100 if len(s["title"]) <= 40 else 88
+        y = block(d, s["title"], font(SERIF, tsize, 600), M, 250, width, hfg, limit=700)
+        if s.get("sub"):
+            y = block(d, s["sub"], font(SANS, 44), M, y + 24, width, hfg, limit=760)
+        put_scene(img, max(640, y + 10))
+        put_pietro(img, CW - 250, CH + 30, 500)
+        sticker(img, "swipe", 200, CH - 150, 1.0, angle=-6)
+    elif kind == "cover":
         tag(d, series, M, 110, CREAM if dark else BLUE, BLUE if dark else CREAM)
         has = bool(s.get("pics"))
         arch(d, M + 60, 330 if has else 420, 60, 1.0, hfg, 8)
@@ -129,6 +149,8 @@ def carousel_slide(s, idx, total, series):
             y = block(d, s["note"], font(SANS, 40), M, y + 50, width, NAVY, gap=1.35, limit=limit)
         if s.get("pics") and y < CH - 480:            # room left: one big illustration as well
             icons.paste_icon(img, s["pics"][0], CW - M - 150, CH - 330, 280, 1.0, 0.0, bob=0)
+        if s.get("pietro", True) and y < CH - 470:    # Pietro saying it
+            put_pietro(img, 260, CH + 30, min(470, CH - y - 40), "talk", "none")
     elif kind == "compare":
         tag(d, s.get("label", "Compare"), M, 110, BLUE, CREAM)
         y = 260
@@ -155,12 +177,25 @@ def carousel_slide(s, idx, total, series):
             y += 160
         if y > limit:
             raise Overflow("quiz options overflow")
-        block(d, "Answer on the next slide", font(SANS, 36), M, y + 10, width, NAVY)
+        y = block(d, "Answer on the next slide", font(SANS, 36), M, y + 10, width, NAVY)
+        if s.get("pietro", True) and y < CH - 430:
+            put_pietro(img, CW - 240, CH + 30, min(440, CH - y - 30), "think", "think")
     elif kind == "answer":
         tag(d, "Answer", M, 110, GOLD, NAVY)
         y = block(d, s["text"], font(SERIF, 84, 600), M, 300, width, BLUE, limit=limit)
         if s.get("explain"):
-            block(d, s["explain"], font(SANS, 44), M, y + 40, width, NAVY, gap=1.35, limit=limit)
+            y = block(d, s["explain"], font(SANS, 44), M, y + 40, width, NAVY, gap=1.35, limit=limit)
+        if s.get("pietro", True) and y < CH - 430:
+            from reel_anim import confetti
+            confetti(d, CW // 2, CH - 300, 0.55)
+            put_pietro(img, CW // 2, CH + 30, min(460, CH - y - 30), "grin", "celebrate")
+    elif kind == "cta" and s.get("pietro", True):          # scene + Pietro, like the cover
+        arch(d, CW // 2, 250, 80, 1.0, hfg, 9)
+        y = block(d, s["text"], font(SERIF, 80, 600), M, 360, width, hfg, center=True, limit=720)
+        y = block(d, "New lessons every day · Pietro's native audio in the Reels", font(SANS, 34), M, y + 30,
+                  width, hfg, center=True, limit=800)
+        put_scene(img, max(660, y + 10))
+        put_pietro(img, CW // 2, CH + 30, 500, "grin", "thumbs")
     elif kind == "cta":
         arch(d, CW // 2, 470, 90, 1.0, hfg, 9)
         y = block(d, s["text"], font(SERIF, 84, 600), M, 600, width, hfg, center=True, limit=limit)
@@ -207,8 +242,15 @@ def story(spec):
         y += 170
     if y > limit:
         raise Overflow("story overflows")
-    block(d, "Answer tomorrow. Follow so you don't miss it.", font(SANS, 38), M, y + 20, width, NAVY)
-    d.text((M, SH - 200), HANDLE, font=font(SANS, 34), fill=NAVY)
+    y = block(d, "Answer tomorrow. Follow so you don't miss it.", font(SANS, 38), M, y + 20, width, NAVY)
+    if y < SH - 560:                                   # illustrated scene along the bottom
+        put_scene(img, max(y + 20, SH - 700))
+        hf = font(SANS_SB, 34)
+        hw = d.textlength(HANDLE, font=hf)
+        d.rounded_rectangle([M - 14, SH - 212, M + hw + 14, SH - 156], radius=28, fill=(255, 255, 255))
+        d.text((M, SH - 204), HANDLE, font=hf, fill=NAVY)
+    else:
+        d.text((M, SH - 200), HANDLE, font=font(SANS, 34), fill=NAVY)
     return img
 
 
@@ -237,8 +279,11 @@ def promo_story(spec):
 def main(argv):
     mode, spec, out, name = argv[1], json.loads(pathlib.Path(argv[2]).read_text()), pathlib.Path(argv[3]), argv[4]
     out.mkdir(parents=True, exist_ok=True)
-    global THEME
+    global THEME, SCENE
     THEME = spec.get("theme", "blue")
+    first = (spec.get("slides") or [{}])[0]
+    SCENE = spec.get("backdrop") or scenes.pick(" ".join(str(x) for x in (
+        spec.get("series", ""), first.get("title", ""), first.get("sub", ""), spec.get("q", ""))))
     if mode == "carousel":
         slides = spec["slides"]
         if not 4 <= len(slides) <= 8:

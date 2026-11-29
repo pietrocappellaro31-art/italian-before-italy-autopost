@@ -61,6 +61,9 @@ CREDIT_VO = "Italian: Pietro, native speaker \u00b7 English narration: AI voice"
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import icons  # noqa: E402
 import pietro as PIE  # noqa: E402
+import scenes  # noqa: E402
+
+BACKDROP = None         # illustrated scene behind the hook and cta (owner 28 Nov: more visual)
 
 PIETRO_ON = True        # cartoon Pietro in every Reel (owner 26 Nov 2026); set per Reel with beats[0]["pietro"]
 OUTFITS = {"barista": "barista", "waiter": "waiter", "cameriere": "waiter"}
@@ -429,6 +432,9 @@ def draw_beat(beat, t, dur, idx, n, level, img):
             if t > 0.55:
                 text_block(d, beat["sub"], font(SANS, 46), M, y + 20, W - 2 * M, hfg)
         pics_y = max(880, sub_end + 130)
+        if BACKDROP:
+            bd = scenes.backdrop(BACKDROP, W, 700)
+            img.paste(bd, (0, max(int(pics_y + 230), H - 760)), bd)
         if PIETRO_ON:
             draw_pietro(img, t, 0.0, "hook", W // 2, H + 40, 820, enter=0.45)
         if t > 0.3:
@@ -608,6 +614,9 @@ def draw_beat(beat, t, dur, idx, n, level, img):
         if t > 1.3:
             text_block(d, CREDIT_VO if beat.get("_ai_vo") else CREDIT, font(SANS, 30), M, max(y + 30, 1160),
                        W - 2 * M, hfg, center=True)
+        if BACKDROP:
+            bd = scenes.backdrop(BACKDROP, W, 700)
+            img.paste(bd, (0, H - 700), bd)
         if PIETRO_ON:
             draw_pietro(img, t, 0.0, "book" if book else "wave", W // 2, H + 60, 520 if book else 600, seed=idx)
     if PIETRO_ON:                                    # handle top-right, clear of the character
@@ -656,6 +665,9 @@ def main(argv):
     global THEME, PIETRO_ON
     THEME = beats[0].get("theme", "blue")
     PIETRO_ON = beats[0].get("pietro", True)
+    global BACKDROP
+    BACKDROP = beats[0].get("backdrop") or scenes.pick(" ".join(str(beats[0].get(k, "")) for k in
+                                                                ("series", "title", "sub", "vo")))
     if THEME not in THEMES:
         raise SystemExit(f"unknown theme {THEME}")
     clips, out = pathlib.Path(argv[2]), pathlib.Path(argv[3])
