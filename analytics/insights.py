@@ -95,8 +95,8 @@ def main(argv):
         when = publish.utc(post.get("published_at_utc") or post["scheduled_utc"])
         age = now - when
         known = store["posts"].get(post["id"])
-        if post["type"] == "story" and age > timedelta(hours=24) and known:
-            continue                              # story insights are gone after 24 h; keep what we have
+        if post["type"] == "story" and age > timedelta(hours=24):
+            continue                              # story insights can only be read while the Story is live
         if known and age > timedelta(days=REFRESH_DAYS):
             continue
         due.append(post)
