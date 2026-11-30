@@ -889,6 +889,192 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-11-30T00:39:37+00:00"
+    },
+    {
+      "id": "2026-11-30-s-quiz-sinistra",
+      "lesson_id": "IBI-L0026",
+      "type": "story",
+      "scheduled_utc": "2026-11-30T12:30:00Z",
+      "media": [
+        "2026-11-30-s-quiz-sinistra.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-30",
+      "asset_hashes": {
+        "2026-11-30-s-quiz-sinistra.jpg": "8bd1734dfab449816225d47abb9d97e11884d6020a1cdb0dd0f43f7d19cb2af7"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-30-c-left-right-straight",
+      "lesson_id": "IBI-L0027",
+      "type": "carousel",
+      "scheduled_utc": "2026-11-30T13:10:00Z",
+      "media": [
+        "2026-11-30-c-left-right-straight-01.jpg",
+        "2026-11-30-c-left-right-straight-02.jpg",
+        "2026-11-30-c-left-right-straight-03.jpg",
+        "2026-11-30-c-left-right-straight-04.jpg",
+        "2026-11-30-c-left-right-straight-05.jpg",
+        "2026-11-30-c-left-right-straight-06.jpg",
+        "2026-11-30-c-left-right-straight-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-11-30-c-left-right-straight.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-30",
+      "asset_hashes": {
+        "2026-11-30-c-left-right-straight-01.jpg": "c3b1e1ac4efd9606c9d239985ec0ce79e36823629445a4e90e1d909229df3a6a",
+        "2026-11-30-c-left-right-straight-02.jpg": "c1d900ba4f1a587f45aaa2816bca322e9cf76f7820215db584d60f51e3a9838f",
+        "2026-11-30-c-left-right-straight-03.jpg": "e485358c4b11725407a03913a96684ddc924d7511b9a2dfd31af26b941015168",
+        "2026-11-30-c-left-right-straight-04.jpg": "f66c3cbabf15fdf22e76806b0b557d5ee2d2d279404d474c61fe904b3b5051e5",
+        "2026-11-30-c-left-right-straight-05.jpg": "b7e54ea02234fdcf30274f456512ce5eacf524a1f3ca85cace98b13c61eaaee0",
+        "2026-11-30-c-left-right-straight-06.jpg": "d49c4895f23448055dc64b6e83b738a52ed42a963686ead17613f61396c90bc5",
+        "2026-11-30-c-left-right-straight-07.jpg": "1c7a936110d3cecb91f321bc41748e4dc40b720d39db2d2559668ebc3a56173a",
+        "caption": "1f095e6d78c7f90f7d5b65d9ce8a1f1ce2041f438e0febe3870d8748028993b4"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-30-r-left-right-straight",
+      "lesson_id": "IBI-L0028",
+      "type": "reel",
+      "scheduled_utc": "2026-11-30T17:35:00Z",
+      "media": [
+        "2026-11-30-r-left-right-straight.mp4"
+      ],
+      "caption_file": "build/captions/2026-11-30-r-left-right-straight.clean.txt",
+      "cover": "2026-11-30-r-left-right-straight-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-11-30",
+      "asset_hashes": {
+        "2026-11-30-r-left-right-straight.mp4": "51997bb87b47ad34e9c59956cb41c127b782b93fc1a318dd03c38854952d17ad",
+        "2026-11-30-r-left-right-straight-cover.jpg": "80ca778f64db2e76c0cf414c001ee20682159451b851c8c9e8de18891220a0ae",
+        "caption": "ee7a32613c833d8a978a7c2d31ea60aedbaccccdbdd7dfc847d915578b5e175d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-30-c-excuse-me-three-ways",
+      "lesson_id": "IBI-L0029",
+      "type": "carousel",
+      "scheduled_utc": "2026-11-30T20:10:00Z",
+      "media": [
+        "2026-11-30-c-excuse-me-three-ways-01.jpg",
+        "2026-11-30-c-excuse-me-three-ways-02.jpg",
+        "2026-11-30-c-excuse-me-three-ways-03.jpg",
+        "2026-11-30-c-excuse-me-three-ways-04.jpg",
+        "2026-11-30-c-excuse-me-three-ways-05.jpg",
+        "2026-11-30-c-excuse-me-three-ways-06.jpg",
+        "2026-11-30-c-excuse-me-three-ways-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-11-30-c-excuse-me-three-ways.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-30",
+      "asset_hashes": {
+        "2026-11-30-c-excuse-me-three-ways-01.jpg": "a277ce2f88dc3cb1c0834610435540a9fb89cc8fc1d1dac22d1c4299ae55837a",
+        "2026-11-30-c-excuse-me-three-ways-02.jpg": "1cd86141a23cc7c731daa19cf7dd9b7cb91784531e699b360627b703f61e2fa6",
+        "2026-11-30-c-excuse-me-three-ways-03.jpg": "45ca22bded7ad76ca5ade950f3d178bb25e75ea8603960b28e81b125cec20d12",
+        "2026-11-30-c-excuse-me-three-ways-04.jpg": "1eb22e90080f870f826940387ca1d03f29a7bbec4c7190dfe3e2f132364eb8c5",
+        "2026-11-30-c-excuse-me-three-ways-05.jpg": "cbcf5969d2f7023c534a5593ca6e045806effad3173c5fec8071e7766b81798d",
+        "2026-11-30-c-excuse-me-three-ways-06.jpg": "17bf3202b75981cdd6c47fcec2606a464c8f1cb5b82f4d42319306535f0789a5",
+        "2026-11-30-c-excuse-me-three-ways-07.jpg": "d89e6286df43acdeb30796c3b56fb87586edd591fd8d7aec835afe2ea3df9952",
+        "caption": "961edbb496eef95fa0062938d31dd654f837ad606a7d7af586b166006bcca9cc"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-30-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-11-30T23:30:00Z",
+      "media": [
+        "2026-11-30-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-11-30",
+      "asset_hashes": {
+        "2026-11-30-s-book.jpg": "c6f44b80f6a0d895cbc19a082174c5b0fcac9c11bef2ace7c5e7c7e9e6d3ea47"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-11-30-r-excuse-me-three-ways",
+      "lesson_id": "IBI-L0030",
+      "type": "reel",
+      "scheduled_utc": "2026-12-01T00:05:00Z",
+      "media": [
+        "2026-11-30-r-excuse-me-three-ways.mp4"
+      ],
+      "caption_file": "build/captions/2026-11-30-r-excuse-me-three-ways.clean.txt",
+      "cover": "2026-11-30-r-excuse-me-three-ways-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-11-30",
+      "asset_hashes": {
+        "2026-11-30-r-excuse-me-three-ways.mp4": "8ce55a8f2e211f125400149c148524a6519dbec6e77fee3d828ec47c9fa763b3",
+        "2026-11-30-r-excuse-me-three-ways-cover.jpg": "f2384aea4c4167d989ec17afebf5a495d10ef4f61281eeeedc92e57f5698113e",
+        "caption": "355eb03709ddbc6a17b573100780a4f38f68fe8d29589d1de4b0d05f6de534bb"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
