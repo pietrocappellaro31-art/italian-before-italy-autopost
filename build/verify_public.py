@@ -23,7 +23,7 @@ SECRET_PATTERNS = [
     re.compile(rb"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
 ]
 ALLOWED_TOP = {"README.md", ".gitignore", "publish.py", "posts.json", "requirements.txt", ".github", ".devcontainer",
-               "build", "tests", "media", "docs", "skills"}
+               "build", "tests", "media", "docs", "skills", "analytics"}
 MEDIA_EXT = {".jpg", ".jpeg", ".mp4"}
 MAX_MEDIA_BYTES = 100 * 1024 * 1024
 

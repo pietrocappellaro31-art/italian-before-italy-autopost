@@ -1,0 +1,51 @@
+name: IBI insights
+
+# Read-only: collects Instagram insights for @italianbeforeitaly and writes analytics/insights.json,
+# analytics/report.md and analytics/summary.json (owner request 30 Nov 2026). Publishes nothing.
+# Daily, because Story insights can only be read while the Story is live (24 h).
+on:
+  schedule:
+    - cron: "13 10 * * *"     # 05:13 EST / 06:13 EDT, before the first post of the day
+    - cron: "13 1 * * *"      # 20:13 EST / 21:13 EDT, catches the evening Story while it is live
+  workflow_dispatch:
+
+permissions:
+  contents: write             # only to commit analytics/
+
+concurrency:
+  group: ibi-insights
+  cancel-in-progress: false
+
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_EXPECTED_HANDLE: italianbeforeitaly
+      META_API_VERSION: ${{ vars.META_API_VERSION }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect insights
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python analytics/insights.py
+      - name: Weekly report
+        run: python analytics/report.py --days 7
+      - name: Commit analytics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analytics/insights.json analytics/report.md analytics/summary.json
+          git diff --cached --quiet && exit 0
+          git commit -m "insights $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
