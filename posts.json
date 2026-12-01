@@ -1081,6 +1081,166 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-01T00:19:16+00:00"
+    },
+    {
+      "id": "2026-12-01-s-quiz-farmacia",
+      "lesson_id": "IBI-L0031",
+      "type": "story",
+      "scheduled_utc": "2026-12-01T12:30:00Z",
+      "media": [
+        "2026-12-01-s-quiz-farmacia.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-01",
+      "asset_hashes": {
+        "2026-12-01-s-quiz-farmacia.jpg": "cab406bf0aa4d4a9e073a3c283783bdb523585a94af55b9ce49da60e2e4b2d8e"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-01-c-pharmacy-nearby",
+      "lesson_id": "IBI-L0032",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-01T13:10:00Z",
+      "media": [
+        "2026-12-01-c-pharmacy-nearby-01.jpg",
+        "2026-12-01-c-pharmacy-nearby-02.jpg",
+        "2026-12-01-c-pharmacy-nearby-03.jpg",
+        "2026-12-01-c-pharmacy-nearby-04.jpg",
+        "2026-12-01-c-pharmacy-nearby-05.jpg",
+        "2026-12-01-c-pharmacy-nearby-06.jpg",
+        "2026-12-01-c-pharmacy-nearby-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-01-c-pharmacy-nearby.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-01",
+      "asset_hashes": {
+        "2026-12-01-c-pharmacy-nearby-01.jpg": "98f755b7e609aae7fbc7b2ca03a17ef9619396c59875eb869b4ce5fb4088fdb0",
+        "2026-12-01-c-pharmacy-nearby-02.jpg": "9e80f6a204e5b840d957e9ccc18ce22e104442ff6bbcc7a8df4908f81d8ead3d",
+        "2026-12-01-c-pharmacy-nearby-03.jpg": "824fc7a86894c967a423dfd3e3029083b80092d5ac8c859b4a2ee27ee6d90352",
+        "2026-12-01-c-pharmacy-nearby-04.jpg": "9ee33d45551d1147ba87f4857b9101244ee2f6622cb9d4eb441479f0a9b30611",
+        "2026-12-01-c-pharmacy-nearby-05.jpg": "fd09cc3d76d7395030099d41b5941206f49d87139fd5f4bb0cb2cf830ce41949",
+        "2026-12-01-c-pharmacy-nearby-06.jpg": "5b4a5079b68e420395a185d11953cd88231def475f7e37fbb0058721948f9af1",
+        "2026-12-01-c-pharmacy-nearby-07.jpg": "a5a48f86b3bd574e39f21efc93f0e6517b5963c1782e2242acfde292d76eac6a",
+        "caption": "28f2f5280862de0c9ac53eff6d06dcf97a2253711fd8e9ef591dc5a1f5a64380"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-01-r-pharmacy-dialogue",
+      "lesson_id": "IBI-L0033",
+      "type": "reel",
+      "scheduled_utc": "2026-12-01T17:35:00Z",
+      "media": [
+        "2026-12-01-r-pharmacy-dialogue.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-01-r-pharmacy-dialogue.clean.txt",
+      "cover": "2026-12-01-r-pharmacy-dialogue-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-01",
+      "asset_hashes": {
+        "2026-12-01-r-pharmacy-dialogue.mp4": "e5fd5ab37c789beb64aff74dc37176651cad9bb414dc39b57f9f931658b19975",
+        "2026-12-01-r-pharmacy-dialogue-cover.jpg": "88ddcbe167a66503361a89740ca352408ed9f30c2163df1bdfba549894947d19",
+        "caption": "a9afb4ff3975cbb480a0a37b179bc35083fcc084cfda076b258aa0784e011f77"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-01-c-cafe-quiz",
+      "lesson_id": "IBI-L0034",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-01T20:10:00Z",
+      "media": [
+        "2026-12-01-c-cafe-quiz-01.jpg",
+        "2026-12-01-c-cafe-quiz-02.jpg",
+        "2026-12-01-c-cafe-quiz-03.jpg",
+        "2026-12-01-c-cafe-quiz-04.jpg",
+        "2026-12-01-c-cafe-quiz-05.jpg",
+        "2026-12-01-c-cafe-quiz-06.jpg",
+        "2026-12-01-c-cafe-quiz-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-01-c-cafe-quiz.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-01",
+      "asset_hashes": {
+        "2026-12-01-c-cafe-quiz-01.jpg": "3b7e4aa97cf5a9fac2195aec6b42bacac036be0b2816aa96620c3797484b1132",
+        "2026-12-01-c-cafe-quiz-02.jpg": "39236c913d1c99c95377385c801eb063dbcaae55e5f9f88faf15f90f87d650d4",
+        "2026-12-01-c-cafe-quiz-03.jpg": "33f76deb0d3854ba43dffd47cf4bef69d0c1199ff6573517a1539de946d1abca",
+        "2026-12-01-c-cafe-quiz-04.jpg": "01c7cd4271ed54aeedd0805f2ee515b70ff90a03fea024dbbe4115bc643d6961",
+        "2026-12-01-c-cafe-quiz-05.jpg": "462f5b2dd17bac79e66ae475205f13e5d4881d77ba745713e94329071561b4e8",
+        "2026-12-01-c-cafe-quiz-06.jpg": "384226b5e0702fc49e5bf937fe4cb9ab9efc60547fc70151ed921f39fb0a91c8",
+        "2026-12-01-c-cafe-quiz-07.jpg": "bf5ada17e583abae2c79a6972a3c740dc59b278ec60861cd83d37b3d1fdba169",
+        "caption": "c9712b68063d5fe4c9ce02333054571e270f7ef525f47d1f43c884c8ab07f12a"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-01-r-cafe-quiz",
+      "lesson_id": "IBI-R1201",
+      "type": "reel",
+      "scheduled_utc": "2026-12-02T00:05:00Z",
+      "media": [
+        "2026-12-01-r-cafe-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-01-r-cafe-quiz.clean.txt",
+      "cover": "2026-12-01-r-cafe-quiz-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-01",
+      "asset_hashes": {
+        "2026-12-01-r-cafe-quiz.mp4": "d856b58ffd51bb395ab7c5bf21f8bbf54e26035e9709c39e923723bfeaeb1bc7",
+        "2026-12-01-r-cafe-quiz-cover.jpg": "869b0246e03da4b6c438fa9ed6c05c477ca3a0cda8c28a5dc863e15b0fde91fb",
+        "caption": "bd7121ec8f08fc22b79271bdd396b9f45848d4e71ff2d13387b93c0e76cc2055"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
