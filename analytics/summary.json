@@ -1,36 +1,36 @@
 {
- "generated_utc": "2026-12-01T17:21:17+00:00",
+ "generated_utc": "2026-12-02T07:55:33+00:00",
  "days": 7,
- "followers": 50,
+ "followers": 56,
  "followers_gained": null,
  "by_type": {
   "reel": {
-   "reach": 97.0,
-   "views": 110.8,
-   "saved": 0.7,
-   "shares": 0.8,
-   "likes": 1.0,
+   "reach": 100.9,
+   "views": 115.5,
+   "saved": 0.8,
+   "shares": 0.5,
+   "likes": 0.9,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.36,
-   "posts": 10
+   "score_pct": 1.2,
+   "posts": 11
   },
   "carousel": {
-   "reach": 3.6,
+   "reach": 3.5,
    "views": 7.9,
    "saved": 0.0,
    "shares": 0.0,
-   "likes": 0.0,
+   "likes": 0.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 10
+   "posts": 11
   },
   "story": {
-   "reach": 0.0,
-   "views": 0.0,
+   "reach": 0.9,
+   "views": 1.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -43,16 +43,16 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 78.3,
-   "views": 85.3,
-   "saved": 0.3,
-   "shares": 0.0,
-   "likes": 0.3,
+   "reach": 87.2,
+   "views": 95.2,
+   "saved": 0.8,
+   "shares": 0.8,
+   "likes": 1.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.43,
-   "posts": 3
+   "score_pct": 1.42,
+   "posts": 4
   },
   "carousel": {
    "reach": 7.5,
@@ -82,7 +82,7 @@
  "by_slot": {
   "carousel 08:10": {
    "reach": 3.4,
-   "views": 7.4,
+   "views": 7.9,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -93,44 +93,44 @@
    "posts": 7
   },
   "carousel 15:10": {
-   "reach": 4.0,
-   "views": 9.0,
+   "reach": 3.8,
+   "views": 8.0,
    "saved": 0.0,
    "shares": 0.0,
-   "likes": 0.0,
+   "likes": 0.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 3
+   "posts": 4
   },
   "reel 12:35": {
    "reach": 92.1,
-   "views": 104.9,
-   "saved": 0.6,
-   "shares": 1.0,
-   "likes": 1.3,
+   "views": 104.1,
+   "saved": 0.4,
+   "shares": 0.7,
+   "likes": 0.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.42,
+   "score_pct": 1.04,
    "posts": 7
   },
   "reel 19:05": {
-   "reach": 108.3,
-   "views": 124.7,
-   "saved": 1.0,
-   "shares": 0.3,
-   "likes": 0.3,
+   "reach": 116.2,
+   "views": 135.5,
+   "saved": 1.5,
+   "shares": 0.2,
+   "likes": 1.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.24,
-   "posts": 3
+   "score_pct": 1.47,
+   "posts": 4
   },
   "story 07:30": {
-   "reach": 0.0,
-   "views": 0.0,
+   "reach": 0.9,
+   "views": 1.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -155,61 +155,61 @@
  },
  "top_by_score": [
   {
-   "id": "2026-11-24-r-asking-the-price",
-   "title": "Ask the price in Italian, 3 ways. Voiced by Pietro, a native speaker.",
-   "score_pct": 4.39,
-   "reach": 114
+   "id": "2026-12-01-r-cafe-quiz",
+   "title": "Caf\u00e9 quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native ",
+   "score_pct": 2.21,
+   "reach": 136
   },
   {
    "id": "2026-11-28-r-week1-review",
    "title": "Week 1 review: can you still understand these 4 phrases? Voiced by Pietro, a native speake",
-   "score_pct": 1.9,
-   "reach": 105
+   "score_pct": 1.89,
+   "reach": 106
   },
   {
-   "id": "2026-11-26-r-how-are-you",
-   "title": "How are you? in Italian, 3 ways plus a polite reply. Voiced by Pietro, a native speaker.",
+   "id": "2026-12-01-r-pharmacy-dialogue",
+   "title": "Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a native speaker.",
    "score_pct": 1.83,
    "reach": 109
   },
   {
-   "id": "2026-11-30-r-left-right-straight",
-   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
-   "score_pct": 1.59,
-   "reach": 126
+   "id": "2026-11-26-r-how-are-you",
+   "title": "How are you? in Italian, 3 ways plus a polite reply. Voiced by Pietro, a native speaker.",
+   "score_pct": 1.82,
+   "reach": 110
   },
   {
-   "id": "2026-11-25-r-c-and-ch",
-   "title": "Soft C or hard C in Italian? Hear the difference. Voiced by Pietro, a native speaker.",
-   "score_pct": 1.11,
-   "reach": 90
+   "id": "2026-11-30-r-left-right-straight",
+   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
+   "score_pct": 1.56,
+   "reach": 128
   }
  ],
  "top_by_reach": [
   {
-   "id": "2026-11-30-r-left-right-straight",
-   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
-   "reach": 126
+   "id": "2026-12-01-r-cafe-quiz",
+   "title": "Caf\u00e9 quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native ",
+   "reach": 136
   },
   {
-   "id": "2026-11-24-r-asking-the-price",
-   "title": "Ask the price in Italian, 3 ways. Voiced by Pietro, a native speaker.",
-   "reach": 114
+   "id": "2026-11-30-r-left-right-straight",
+   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
+   "reach": 128
   },
   {
    "id": "2026-11-29-r-train-ticket-dialogue",
    "title": "Buy a train ticket in Italy, in 5 lines. Both parts voiced by Pietro, a native speaker.",
-   "reach": 114
+   "reach": 115
   },
   {
    "id": "2026-11-26-r-how-are-you",
    "title": "How are you? in Italian, 3 ways plus a polite reply. Voiced by Pietro, a native speaker.",
-   "reach": 109
+   "reach": 110
   },
   {
-   "id": "2026-11-30-r-excuse-me-three-ways",
-   "title": "3 ways to say excuse me in Italian, and when to use each one. Voiced by Pietro, a native s",
-   "reach": 106
+   "id": "2026-12-01-r-pharmacy-dialogue",
+   "title": "Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a native speaker.",
+   "reach": 109
   }
  ],
  "bottom_by_score": [
@@ -245,6 +245,13 @@
    "profile_views": 21,
    "reach": 242,
    "total_interactions": 10,
+   "website_clicks": 0
+  },
+  "2026-12-02": {
+   "accounts_engaged": 18,
+   "profile_views": 37,
+   "reach": 479,
+   "total_interactions": 24,
    "website_clicks": 0
   }
  }
