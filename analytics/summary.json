@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-02T07:55:33+00:00",
+ "generated_utc": "2026-12-02T22:41:37+00:00",
  "days": 7,
- "followers": 56,
+ "followers": 61,
  "followers_gained": null,
  "by_type": {
   "reel": {
-   "reach": 100.9,
-   "views": 115.5,
-   "saved": 0.8,
-   "shares": 0.5,
-   "likes": 0.9,
+   "reach": 107.1,
+   "views": 120.0,
+   "saved": 0.9,
+   "shares": 0.6,
+   "likes": 1.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.2,
+   "score_pct": 1.27,
    "posts": 11
   },
   "carousel": {
-   "reach": 3.5,
-   "views": 7.9,
+   "reach": 3.6,
+   "views": 8.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.1,
@@ -26,11 +26,11 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 11
+   "posts": 12
   },
   "story": {
-   "reach": 0.9,
-   "views": 1.3,
+   "reach": 1.9,
+   "views": 2.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -43,20 +43,20 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 87.2,
-   "views": 95.2,
+   "reach": 87.8,
+   "views": 99.2,
    "saved": 0.8,
-   "shares": 0.8,
+   "shares": 0.6,
    "likes": 1.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.42,
-   "posts": 4
+   "score_pct": 1.36,
+   "posts": 5
   },
   "carousel": {
-   "reach": 7.5,
-   "views": 17.5,
+   "reach": 6.7,
+   "views": 15.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -64,7 +64,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 2
+   "posts": 3
   },
   "story": {
    "reach": 0.0,
@@ -76,13 +76,13 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 2
+   "posts": 3
   }
  },
  "by_slot": {
   "carousel 08:10": {
    "reach": 3.4,
-   "views": 7.9,
+   "views": 7.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -94,7 +94,7 @@
   },
   "carousel 15:10": {
    "reach": 3.8,
-   "views": 8.0,
+   "views": 9.8,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.2,
@@ -102,35 +102,35 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 4
+   "posts": 5
   },
   "reel 12:35": {
-   "reach": 92.1,
-   "views": 104.1,
-   "saved": 0.4,
-   "shares": 0.7,
-   "likes": 0.7,
+   "reach": 99.0,
+   "views": 108.6,
+   "saved": 0.6,
+   "shares": 0.9,
+   "likes": 1.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.04,
+   "score_pct": 1.2,
    "posts": 7
   },
   "reel 19:05": {
-   "reach": 116.2,
-   "views": 135.5,
+   "reach": 121.2,
+   "views": 140.0,
    "saved": 1.5,
    "shares": 0.2,
    "likes": 1.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.47,
+   "score_pct": 1.4,
    "posts": 4
   },
   "story 07:30": {
-   "reach": 0.9,
-   "views": 1.3,
+   "reach": 1.9,
+   "views": 2.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -155,10 +155,16 @@
  },
  "top_by_score": [
   {
+   "id": "2026-12-02-r-gn-and-gli",
+   "title": "Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro, a native speaker.",
+   "score_pct": 2.22,
+   "reach": 135
+  },
+  {
    "id": "2026-12-01-r-cafe-quiz",
    "title": "Caf\u00e9 quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native ",
-   "score_pct": 2.21,
-   "reach": 136
+   "score_pct": 1.94,
+   "reach": 155
   },
   {
    "id": "2026-11-28-r-week1-review",
@@ -167,34 +173,33 @@
    "reach": 106
   },
   {
-   "id": "2026-12-01-r-pharmacy-dialogue",
-   "title": "Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a native speaker.",
-   "score_pct": 1.83,
-   "reach": 109
-  },
-  {
    "id": "2026-11-26-r-how-are-you",
    "title": "How are you? in Italian, 3 ways plus a polite reply. Voiced by Pietro, a native speaker.",
    "score_pct": 1.82,
    "reach": 110
   },
   {
-   "id": "2026-11-30-r-left-right-straight",
-   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
-   "score_pct": 1.56,
-   "reach": 128
+   "id": "2026-12-01-r-pharmacy-dialogue",
+   "title": "Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a native speaker.",
+   "score_pct": 1.8,
+   "reach": 111
   }
  ],
  "top_by_reach": [
   {
    "id": "2026-12-01-r-cafe-quiz",
    "title": "Caf\u00e9 quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native ",
-   "reach": 136
+   "reach": 155
+  },
+  {
+   "id": "2026-12-02-r-gn-and-gli",
+   "title": "Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro, a native speaker.",
+   "reach": 135
   },
   {
    "id": "2026-11-30-r-left-right-straight",
    "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
-   "reach": 128
+   "reach": 129
   },
   {
    "id": "2026-11-29-r-train-ticket-dialogue",
@@ -202,23 +207,12 @@
    "reach": 115
   },
   {
-   "id": "2026-11-26-r-how-are-you",
-   "title": "How are you? in Italian, 3 ways plus a polite reply. Voiced by Pietro, a native speaker.",
-   "reach": 110
-  },
-  {
    "id": "2026-12-01-r-pharmacy-dialogue",
    "title": "Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a native speaker.",
-   "reach": 109
+   "reach": 111
   }
  ],
  "bottom_by_score": [
-  {
-   "id": "2026-11-25-c-c-and-ch",
-   "title": "C or CH in Italian? One simple rule tells you how every C sounds.",
-   "score_pct": 0.0,
-   "reach": 5
-  },
   {
    "id": "2026-11-26-c-how-are-you",
    "title": "How are you? in Italian: formal, informal and everyday.",
@@ -228,6 +222,12 @@
   {
    "id": "2026-11-27-c-meeting-someone",
    "title": "Meet someone in Italian: say hi, swap names and ask where they're from.",
+   "score_pct": 0.0,
+   "reach": 0
+  },
+  {
+   "id": "2026-11-27-r-meeting-someone",
+   "title": "Meet someone new in Italian, in 4 lines. Both parts voiced by Pietro, a native speaker.",
    "score_pct": 0.0,
    "reach": 0
   }
@@ -249,10 +249,10 @@
   },
   "2026-12-02": {
    "accounts_engaged": 18,
-   "profile_views": 37,
-   "reach": 479,
+   "profile_views": 45,
+   "reach": 417,
    "total_interactions": 24,
-   "website_clicks": 0
+   "website_clicks": 1
   }
  }
 }
