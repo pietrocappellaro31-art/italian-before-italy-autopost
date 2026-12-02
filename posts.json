@@ -1246,6 +1246,194 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-02T00:39:45+00:00"
+    },
+    {
+      "id": "2026-12-02-s-quiz-bagno",
+      "lesson_id": "IBI-L0035",
+      "type": "story",
+      "scheduled_utc": "2026-12-02T12:30:00Z",
+      "media": [
+        "2026-12-02-s-quiz-bagno.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-02",
+      "asset_hashes": {
+        "2026-12-02-s-quiz-bagno.jpg": "ed2e7d9605c50b4da87701fc02c6b039d990fb0cabdb148d754cc93599e20cb2"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-02-c-gn-and-gli",
+      "lesson_id": "IBI-L0036",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-02T13:10:00Z",
+      "media": [
+        "2026-12-02-c-gn-and-gli-01.jpg",
+        "2026-12-02-c-gn-and-gli-02.jpg",
+        "2026-12-02-c-gn-and-gli-03.jpg",
+        "2026-12-02-c-gn-and-gli-04.jpg",
+        "2026-12-02-c-gn-and-gli-05.jpg",
+        "2026-12-02-c-gn-and-gli-06.jpg",
+        "2026-12-02-c-gn-and-gli-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-02-c-gn-and-gli.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-02",
+      "asset_hashes": {
+        "2026-12-02-c-gn-and-gli-01.jpg": "2716bb12223d839c118529883dcbfb014dcefb571059714364c31f4e27c1e7a4",
+        "2026-12-02-c-gn-and-gli-02.jpg": "ba13478c7657400c22b79346ac4ef016b4c898e04e255a355c1b239a68834340",
+        "2026-12-02-c-gn-and-gli-03.jpg": "e31d593175a6a67b07b3db54db244a09dc6fe4093abb300121fd13185dadc434",
+        "2026-12-02-c-gn-and-gli-04.jpg": "cc3b411990bc58708ba66c060a8698c25841a17d43e8c2db3b43ba3193e71594",
+        "2026-12-02-c-gn-and-gli-05.jpg": "33539c74e1b0301fb4e114e16af577fb405f04e48e66390243a42d8eb5864b11",
+        "2026-12-02-c-gn-and-gli-06.jpg": "7cc93449d6e6333c9a265773df01403449b9b00d05587764ffd6e5bf7991834b",
+        "2026-12-02-c-gn-and-gli-07.jpg": "13258ae057db1307b0f718846b4710dcac941c1105dd25366cd29b22376a8f7a",
+        "caption": "b192a62b5a926338b09a4d6374c3fd1380e59b8a3e192b7cee5ac056e4377bc1"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-02-r-gn-and-gli",
+      "lesson_id": "IBI-L0037",
+      "type": "reel",
+      "scheduled_utc": "2026-12-02T17:35:00Z",
+      "media": [
+        "2026-12-02-r-gn-and-gli.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-02-r-gn-and-gli.clean.txt",
+      "cover": "2026-12-02-r-gn-and-gli-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-02",
+      "asset_hashes": {
+        "2026-12-02-r-gn-and-gli.mp4": "d8afb1430baa9714fbd6bdafe65e5897e2103548e7b08333f744a0ebdcab08f6",
+        "2026-12-02-r-gn-and-gli-cover.jpg": "3c057d4433bdea086b937ee861f2d2addf06e836f3fee21f30408c2d0646b7d4",
+        "caption": "7926fee4aa6d84ab122dbc16520cdb04dae04ea6c4384e79f276277dda68df67"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-02-c-getting-around-recap",
+      "lesson_id": "IBI-L0038",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-02T20:10:00Z",
+      "media": [
+        "2026-12-02-c-getting-around-recap-01.jpg",
+        "2026-12-02-c-getting-around-recap-02.jpg",
+        "2026-12-02-c-getting-around-recap-03.jpg",
+        "2026-12-02-c-getting-around-recap-04.jpg",
+        "2026-12-02-c-getting-around-recap-05.jpg",
+        "2026-12-02-c-getting-around-recap-06.jpg",
+        "2026-12-02-c-getting-around-recap-07.jpg",
+        "2026-12-02-c-getting-around-recap-08.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-02-c-getting-around-recap.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-02",
+      "asset_hashes": {
+        "2026-12-02-c-getting-around-recap-01.jpg": "9c20ea6846bb62a79852ca78759acbd235d825c2ab2194a0ad123d87a706b2ec",
+        "2026-12-02-c-getting-around-recap-02.jpg": "53e7a2faf963143dbecaf9d7e7d7c9639f72dd58c3b8482e29d19c1aa730d715",
+        "2026-12-02-c-getting-around-recap-03.jpg": "74e0812162b578f18ab4233e09aa2237713e05d11e82211339ef633ab8eda2f6",
+        "2026-12-02-c-getting-around-recap-04.jpg": "8451f0e62c6d2e8e56cf2fca482200743e9c1c691983f88abb5c16a0c760d3e6",
+        "2026-12-02-c-getting-around-recap-05.jpg": "3f108943820ca36fee876540460e65f47f378fe9ba0e3f7176d6550c75c05da0",
+        "2026-12-02-c-getting-around-recap-06.jpg": "8fe006c9f78b6434b41ee18a3d9a78a9c6058bbfee2c95e5febeed13e117651e",
+        "2026-12-02-c-getting-around-recap-07.jpg": "2d870a41fa98d691d29b30db915d8105e2abdc6be83e724776031ff599efa3df",
+        "2026-12-02-c-getting-around-recap-08.jpg": "253e2eeeb22ff3d5acb29a468103a20105150ee9142d54bfaf07e547e4784bdb",
+        "caption": "cf2094f5cea53b6a7403f3a4c841c326bcc7ab0e9e9e2ef2a68b8a890a0d5987"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-02-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-12-02T23:30:00Z",
+      "media": [
+        "2026-12-02-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-02",
+      "asset_hashes": {
+        "2026-12-02-s-book.jpg": "cf314145cad803e77f8c66c2cecbcf8336e19f2e55cb863312addd81bab91b23"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-02-r-getting-around-recap",
+      "lesson_id": "IBI-R1202",
+      "type": "reel",
+      "scheduled_utc": "2026-12-03T00:05:00Z",
+      "media": [
+        "2026-12-02-r-getting-around-recap.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-02-r-getting-around-recap.clean.txt",
+      "cover": "2026-12-02-r-getting-around-recap-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-02",
+      "asset_hashes": {
+        "2026-12-02-r-getting-around-recap.mp4": "98dbd5fc334d8c361bc6c450e52bbd5ee1a8eb31c503bc91cab4656830ffa2ea",
+        "2026-12-02-r-getting-around-recap-cover.jpg": "7a79c64132a684681f2d4a60513ea02fd38d417fa81d560adeeb570c00881779",
+        "caption": "31753fb48a8b58bc7b6581dadf0c330a8b6c65ad24867f556aefeeec6ddde569"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
