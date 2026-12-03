@@ -1440,6 +1440,166 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-03T00:39:37+00:00"
+    },
+    {
+      "id": "2026-12-03-s-quiz-citta",
+      "lesson_id": "IBI-L0039",
+      "type": "story",
+      "scheduled_utc": "2026-12-03T12:30:00Z",
+      "media": [
+        "2026-12-03-s-quiz-citta.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-03",
+      "asset_hashes": {
+        "2026-12-03-s-quiz-citta.jpg": "0094861aaef0d8ecac6331f42c9d4ac3834ea8ee54634ec155fff9ed192fcd74"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-03-c-pope-or-dad",
+      "lesson_id": "IBI-L0040",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-03T13:10:00Z",
+      "media": [
+        "2026-12-03-c-pope-or-dad-01.jpg",
+        "2026-12-03-c-pope-or-dad-02.jpg",
+        "2026-12-03-c-pope-or-dad-03.jpg",
+        "2026-12-03-c-pope-or-dad-04.jpg",
+        "2026-12-03-c-pope-or-dad-05.jpg",
+        "2026-12-03-c-pope-or-dad-06.jpg",
+        "2026-12-03-c-pope-or-dad-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-03-c-pope-or-dad.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-03",
+      "asset_hashes": {
+        "2026-12-03-c-pope-or-dad-01.jpg": "8a7c3ee2c8948b551000d410d29fb539f84457a72533b48414030f997417480d",
+        "2026-12-03-c-pope-or-dad-02.jpg": "c33a2f167614f48ea1c658685e843be074e8e882284947bd050e39e5af019d47",
+        "2026-12-03-c-pope-or-dad-03.jpg": "c98e83984399599c4f14da05758b7edfea202d9baf8a8d8251e280fc09dc03c7",
+        "2026-12-03-c-pope-or-dad-04.jpg": "56e5e96e2d952f684a40ab0e43bbac872572a1bb634d22a47f7691a892952dd6",
+        "2026-12-03-c-pope-or-dad-05.jpg": "fd922cc22945b3abf17309b58029da82384f5f220735b354fe6ac8cfd63598c4",
+        "2026-12-03-c-pope-or-dad-06.jpg": "1486859bb9c2c63dc041bcb0bb4447ba125f05ad2f9853726dbb23bf517b7123",
+        "2026-12-03-c-pope-or-dad-07.jpg": "35b73bde6e3a86620d8fe1b6bdef849240409ba79b60db4645fbb8a4ea6a55f5",
+        "caption": "990ef2d003254254c515da50986fc3d6ab36898c881a400cd3ce11704e4ef386"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-03-r-pope-or-dad",
+      "lesson_id": "IBI-L0041",
+      "type": "reel",
+      "scheduled_utc": "2026-12-03T17:35:00Z",
+      "media": [
+        "2026-12-03-r-pope-or-dad.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-03-r-pope-or-dad.clean.txt",
+      "cover": "2026-12-03-r-pope-or-dad-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-03",
+      "asset_hashes": {
+        "2026-12-03-r-pope-or-dad.mp4": "ef66eee8f34cec0c0a321ea37f6b2978ab5441e9116d7f9d5ae09dc4a4be0027",
+        "2026-12-03-r-pope-or-dad-cover.jpg": "370dbd469bb1faf12811f347ae50eeb3ba4f1f40b059e9943cb181a642015a27",
+        "caption": "cdf48e04811edc504e204aea1922cd912ba0c1f0df71a0fbb9a36086954a44e0"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-03-c-making-plans",
+      "lesson_id": "IBI-L0042",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-03T20:10:00Z",
+      "media": [
+        "2026-12-03-c-making-plans-01.jpg",
+        "2026-12-03-c-making-plans-02.jpg",
+        "2026-12-03-c-making-plans-03.jpg",
+        "2026-12-03-c-making-plans-04.jpg",
+        "2026-12-03-c-making-plans-05.jpg",
+        "2026-12-03-c-making-plans-06.jpg",
+        "2026-12-03-c-making-plans-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-03-c-making-plans.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-03",
+      "asset_hashes": {
+        "2026-12-03-c-making-plans-01.jpg": "36f60e750c90954ee0c2029b797d91d5aafc2400814572aef962c2eab72f7257",
+        "2026-12-03-c-making-plans-02.jpg": "d91f0dc64f13df30b8263b92cea0c243a99d73f0e5360ffd57be3cb15c4ddc38",
+        "2026-12-03-c-making-plans-03.jpg": "1b31f7d0630939f47b509c1c1fd93597006c33d6f8a10ca029c1c9ce609888f8",
+        "2026-12-03-c-making-plans-04.jpg": "2e8b26d36a8e26473c72659b64b2e8170195f8f428874c42757904318a419b58",
+        "2026-12-03-c-making-plans-05.jpg": "dbf36f928a575c4f8b85d9df93871e3b8b4b48b995c101bd2cf308f37a235b4c",
+        "2026-12-03-c-making-plans-06.jpg": "efddb2384fcc43aab3c31104c1bea797debfdbf5061f28fb58f3031c487ea2e8",
+        "2026-12-03-c-making-plans-07.jpg": "1423b4d4f1a657a3c5e2320e7ae796bfcc3588c3bb76afa669127a46d0167037",
+        "caption": "a83bc6389c6c754c940d7b38503a103a7c98c09a6bd7d2a3fa0f55a2254c441e"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-03-r-making-plans",
+      "lesson_id": "IBI-L0043",
+      "type": "reel",
+      "scheduled_utc": "2026-12-04T00:05:00Z",
+      "media": [
+        "2026-12-03-r-making-plans.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-03-r-making-plans.clean.txt",
+      "cover": "2026-12-03-r-making-plans-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-03",
+      "asset_hashes": {
+        "2026-12-03-r-making-plans.mp4": "ef95e61fcd7a53b38feb3ab2bf69d0a3da3b8dabc009e2c2482f7a29bc4fdb9f",
+        "2026-12-03-r-making-plans-cover.jpg": "fbbe7c4ecabadcb924ce777fd12ab041e5d1c4f8d4804c32c1136e84fafa5264",
+        "caption": "9cbb116046d3ff4fe572b1b88121c0b7b4f202946cc41080a7ea367c42d0d475"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
