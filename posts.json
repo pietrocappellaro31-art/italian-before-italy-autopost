@@ -1605,6 +1605,192 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-04T00:39:15+00:00"
+    },
+    {
+      "id": "2026-12-04-s-quiz-mezzanotte",
+      "lesson_id": "IBI-L0044",
+      "type": "story",
+      "scheduled_utc": "2026-12-04T12:30:00Z",
+      "media": [
+        "2026-12-04-s-quiz-mezzanotte.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-04",
+      "asset_hashes": {
+        "2026-12-04-s-quiz-mezzanotte.jpg": "1a082d9935664b285f74d494e815033059e1b2664a7f52d747d35b11a56ca8d4"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-04-c-telling-the-time",
+      "lesson_id": "IBI-L0045",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-04T13:10:00Z",
+      "media": [
+        "2026-12-04-c-telling-the-time-01.jpg",
+        "2026-12-04-c-telling-the-time-02.jpg",
+        "2026-12-04-c-telling-the-time-03.jpg",
+        "2026-12-04-c-telling-the-time-04.jpg",
+        "2026-12-04-c-telling-the-time-05.jpg",
+        "2026-12-04-c-telling-the-time-06.jpg",
+        "2026-12-04-c-telling-the-time-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-04-c-telling-the-time.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-04",
+      "asset_hashes": {
+        "2026-12-04-c-telling-the-time-01.jpg": "8b97983409549158d0450485cc862a898ce8a8ee7ba06279a21eba34006b78e6",
+        "2026-12-04-c-telling-the-time-02.jpg": "bd10637355abd5900f6a9a9b7d65eb98259657f84f095bc6fd2d688839ccceb4",
+        "2026-12-04-c-telling-the-time-03.jpg": "b97ce64cdfaaba4df80602f9bf5e49119898718c8463fdebdc2f66fb1f944f43",
+        "2026-12-04-c-telling-the-time-04.jpg": "621c6577b44b03631aa5c0d4c3a95d523ba6e7fc068a770b9302625d3f84b912",
+        "2026-12-04-c-telling-the-time-05.jpg": "ad505ae7d18b315ad9a77a1973468f48787377ce94dddde41c3eccbeaf1574d8",
+        "2026-12-04-c-telling-the-time-06.jpg": "553b9f2a06d8611f2001fa7e8047d8e774a1c37d2f6e43051331c0cae3432173",
+        "2026-12-04-c-telling-the-time-07.jpg": "c44aba180b66af3337fc89036deff6d3ef629a5ab4e15cbf2debf79e5f011640",
+        "caption": "1d0295e3fcd061a82cc593dd0a63f49b7a575753a6c9f6c4a14348917a62e867"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-04-r-telling-the-time",
+      "lesson_id": "IBI-L0046",
+      "type": "reel",
+      "scheduled_utc": "2026-12-04T17:35:00Z",
+      "media": [
+        "2026-12-04-r-telling-the-time.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-04-r-telling-the-time.clean.txt",
+      "cover": "2026-12-04-r-telling-the-time-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-04",
+      "asset_hashes": {
+        "2026-12-04-r-telling-the-time.mp4": "bdc5c7d3c2a95f77112d29b49996efd6acd0059997bd0cb19d60f2eba21ee003",
+        "2026-12-04-r-telling-the-time-cover.jpg": "b8e034058a7ffd54f7289c810955d51a5c80637e7af99e6873e86bbbac714398",
+        "caption": "4c0df99a1158dc076198e9f77215d4ffd856732457646d08fd7461377b18054e"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-04-c-formal-or-informal",
+      "lesson_id": "IBI-L0047",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-04T20:10:00Z",
+      "media": [
+        "2026-12-04-c-formal-or-informal-01.jpg",
+        "2026-12-04-c-formal-or-informal-02.jpg",
+        "2026-12-04-c-formal-or-informal-03.jpg",
+        "2026-12-04-c-formal-or-informal-04.jpg",
+        "2026-12-04-c-formal-or-informal-05.jpg",
+        "2026-12-04-c-formal-or-informal-06.jpg",
+        "2026-12-04-c-formal-or-informal-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-04-c-formal-or-informal.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-04",
+      "asset_hashes": {
+        "2026-12-04-c-formal-or-informal-01.jpg": "d23185849080964e8878845e98a5a3974818f19a91549926ac2e73dcfdd08614",
+        "2026-12-04-c-formal-or-informal-02.jpg": "267c934f8537de4c1c4d33c6ad3ee7a0bea8e88aa84f2e510811353a9827e67c",
+        "2026-12-04-c-formal-or-informal-03.jpg": "9d30155e97a47475f7daf57500cf92ac9ae80a24e54888d1224f72098bdd881c",
+        "2026-12-04-c-formal-or-informal-04.jpg": "4d73e165616cf880c575c32a177fad8d87f246c30363a2ffdb50bfdcdb5b13ab",
+        "2026-12-04-c-formal-or-informal-05.jpg": "bc4c7b210742c25d731bcc596a81b0d540d147591f9dc9fd7f703ac0e7feb626",
+        "2026-12-04-c-formal-or-informal-06.jpg": "864def8a8e13d97ead184bf10c53f1deb814d0721eeb3960038b5e3e03d40625",
+        "2026-12-04-c-formal-or-informal-07.jpg": "8b513575c5712194747f5f928c24c1599bac290b1b904ec360e21aa509bc8d1e",
+        "caption": "32c61dbfbf443d77989a82777ebf2b1f4db3f868eff49a0df70f3d20c7b6c110"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-04-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-12-04T23:30:00Z",
+      "media": [
+        "2026-12-04-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-04",
+      "asset_hashes": {
+        "2026-12-04-s-book.jpg": "403c641b007713b52eb2a6cba6751ae041e8e6ce3ecac8079c012f54a5c3605d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-04-r-formal-or-informal",
+      "lesson_id": "IBI-R1204",
+      "type": "reel",
+      "scheduled_utc": "2026-12-05T00:05:00Z",
+      "media": [
+        "2026-12-04-r-formal-or-informal.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-04-r-formal-or-informal.clean.txt",
+      "cover": "2026-12-04-r-formal-or-informal-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-04",
+      "asset_hashes": {
+        "2026-12-04-r-formal-or-informal.mp4": "56a00cc9e15323a9a137304cd27dc487223cfe548d5d491779c77d04f4510e74",
+        "2026-12-04-r-formal-or-informal-cover.jpg": "9004baa5b2d17f25673fc79b8023045cba1be45d6c5c851a0fd54fe1d265344d",
+        "caption": "154518b2c743d94d1c7162707cce0c02bc13557825da38c04a0cb6d63b91b505"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
