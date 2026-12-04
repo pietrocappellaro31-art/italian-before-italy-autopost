@@ -1,38 +1,54 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-04T01:58 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-04T19:00 UTC)
 
-Followers: **69**
+Followers: **76**
 
 ## By format (averages per post; previous period in brackets)
-- **reel**: 13 posts · reach 108 · views 122 · saves 0.8 · shares 0.5 · follows 0.0 · score 1.02%  
-  (before: 6 posts · reach 92 · views 102 · saves 0.7 · shares 0.8 · follows 0.0 · score 1.43%)
-- **carousel**: 13 posts · reach 4 · views 13 · saves 0.0 · shares 0.1 · follows 0.0 · score 3.85%  
-  (before: 4 posts · reach 8 · views 18 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
-- **story**: 7 posts · reach 2 · views 3 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
-  (before: 4 posts · reach 0 · views 0 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
+- **reel**: 13 posts · reach 118 · views 134 · saves 1.1 · shares 0.5 · follows 0.0 · score 1.63%  
+  (before: 7 posts · reach 79 · views 88 · saves 0.6 · shares 0.7 · follows 0.0 · score 1.23%)
+- **carousel**: 13 posts · reach 5 · views 15 · saves 0.0 · shares 0.1 · follows 0.0 · score 1.92%  
+  (before: 5 posts · reach 7 · views 14 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
+- **story**: 7 posts · reach 3 · views 4 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
+  (before: 5 posts · reach 0 · views 0 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 
 ## By time slot (ET)
-- carousel 08:10: 7 posts · reach 4 · views 13 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
-- carousel 15:10: 6 posts · reach 5 · views 12 · saves 0.0 · shares 0.2 · follows 0.0 · score 8.33%
-- reel 12:35: 7 posts · reach 108 · views 120 · saves 0.6 · shares 0.6 · follows 0.0 · score 0.86%
-- reel 19:05: 6 posts · reach 108 · views 124 · saves 1.2 · shares 0.3 · follows 0.0 · score 1.21%
-- story 07:30: 7 posts · reach 2 · views 3 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- carousel 08:10: 7 posts · reach 4 · views 15 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- carousel 15:10: 6 posts · reach 6 · views 14 · saves 0.0 · shares 0.2 · follows 0.0 · score 4.17%
+- reel 12:35: 7 posts · reach 115 · views 129 · saves 0.7 · shares 0.6 · follows 0.0 · score 1.65%
+- reel 19:05: 6 posts · reach 122 · views 139 · saves 1.5 · shares 0.5 · follows 0.0 · score 1.61%
+- story 07:30: 7 posts · reach 3 · views 4 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - story 18:30: 3 posts · reach 2 · views 2 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 
 ## Best posts (saves + shares per reach)
-1. Can you make plans in Italian? 5 phrases for tonight, tomorrow and the time. · score 50.0% · reach 2
-2. Week 1 review: can you still understand these 4 phrases? Voiced by Pietro, a native speake · score 1.9% · reach 106
-3. Café quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native  · score 1.9% · reach 160
-4. Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a native speaker. · score 1.8% · reach 111
-5. Can you still find your way in Italy? 3 quick quizzes, voiced by Pietro, a native speaker. · score 1.7% · reach 116
+1. Can you make plans in Italian? 5 phrases for tonight, tomorrow and the time. · score 25.0% · reach 4
+2. Tell the time in Italian: one question, three answers. Voiced by Pietro, a native speaker. · score 5.6% · reach 18
+3. Make plans in Italian with 3 short questions: tonight, tomorrow and the time. Voiced by Pi · score 2.4% · reach 124
+4. Week 1 review: can you still understand these 4 phrases? Voiced by Pietro, a native speake · score 1.9% · reach 106
+5. Café quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native  · score 1.9% · reach 161
 
 ## Widest reach
-1. Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro, a native speaker. · reach 178
-2. Café quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native  · reach 160
-3. Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by · reach 129
-4. Pope or dad? In Italian, one accent decides. Hear final stress, voiced by Pietro, a native · reach 129
-5. Can you still find your way in Italy? 3 quick quizzes, voiced by Pietro, a native speaker. · reach 116
+1. Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro, a native speaker. · reach 179
+2. Café quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native  · reach 161
+3. Pope or dad? In Italian, one accent decides. Hear final stress, voiced by Pietro, a native · reach 157
+4. Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by · reach 129
+5. Make plans in Italian with 3 short questions: tonight, tomorrow and the time. Voiced by Pi · reach 124
+
+## Reel retention (average watch time; % of the Reel watched)
+Average: 7.1 s watched
+- 5.9 s of 0 s · skip rate 76.8% · reach 107 · 12:35 · One letter or two? 4 quick listening quizzes on Italian double consona
+- 8.5 s of 0 s · skip rate 76.6% · reach 106 · 19:05 · Week 1 review: can you still understand these 4 phrases? Voiced by Pie
+- 6.0 s of 0 s · skip rate 67.5% · reach 115 · 19:05 · Buy a train ticket in Italy, in 5 lines. Both parts voiced by Pietro, 
+- 4.3 s of 0 s · skip rate 76.7% · reach 103 · 12:35 · Lost in Italy? Ask for the station, the bathroom and the distance in 3
+- 3.8 s of 0 s · skip rate 84.4% · reach 110 · 19:05 · 3 ways to say excuse me in Italian, and when to use each one. Voiced b
+- 5.9 s of 0 s · skip rate 81.1% · reach 129 · 12:35 · Can you follow Italian directions? Left, right and straight on in 4 sh
+- 9.6 s of 0 s · skip rate 67.3% · reach 161 · 19:05 · Café quiz: can you understand these 3 lines at an Italian bar? Voiced 
+- 3.5 s of 0 s · skip rate 82.4% · reach 112 · 12:35 · Find a pharmacy in Italy in 4 lines. Both parts voiced by Pietro, a na
+- 7.9 s of 0 s · skip rate 65.3% · reach 118 · 19:05 · Can you still find your way in Italy? 3 quick quizzes, voiced by Pietr
+- 6.8 s of 0 s · skip rate 71.8% · reach 179 · 12:35 · Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro
+- 6.1 s of 0 s · skip rate 71.9% · reach 124 · 19:05 · Make plans in Italian with 3 short questions: tonight, tomorrow and th
+- 16.0 s of 0 s · skip rate 51.3% · reach 157 · 12:35 · Pope or dad? In Italian, one accent decides. Hear final stress, voiced
+- 8.3 s of 0 s · skip rate 31% · reach 18 · 12:35 · Tell the time in Italian: one question, three answers. Voiced by Pietr
 
 ## Weakest
-- Meet someone in Italian: say hi, swap names and ask where they're from. · score 0.0% · reach 0
-- Meet someone new in Italian, in 4 lines. Both parts voiced by Pietro, a native speaker. · score 0.0% · reach 0
 - Buongiorno or buonasera? How to say hello and goodbye in Italian by time of day. · score 0.0% · reach 5
+- One letter or two? In Italian a double consonant changes the word: sete is thirst, sette i · score 0.0% · reach 0
+- One letter or two? 4 quick listening quizzes on Italian double consonants. Voiced by Pietr · score 0.0% · reach 107
