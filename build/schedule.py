@@ -67,7 +67,7 @@ def main(argv=None):
     else:
         scheduled = slot_utc(day, a.type)
 
-    per_day = {"story": 1, "carousel": 2, "reel": 2}     # owner decision 28 Nov 2026 (promo Story counted apart)
+    per_day = {"story": 1, "carousel": 2, "reel": 3}     # owner 3 Dec 2026: 3 Reels (one is the slide Reel)
     if a.promo and a.type != "story":
         sys.exit("--promo is only for Stories")
     same = []

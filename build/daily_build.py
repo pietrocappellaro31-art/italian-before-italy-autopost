@@ -9,10 +9,15 @@ DAY_SPEC (written by the daily scheduled session in the private repo, specs/YYYY
   "reel":     {"id_slug": "bar-dialogue", "lesson": "IBI-L0003", "beats": [...reel beats...], "caption": "..."},
   "carousel": {"id_slug": "cafe-phrases", "lesson": "IBI-L0004", "spec": {...slides spec...}, "caption": "..."},
   "story":    {"id_slug": "quiz", "lesson": "IBI-L0005", "spec": {...story spec...}},
-  "carousel2": {...same as carousel, a second, different lesson...},          # 15:10 ET
+  "carousel2": {...same as carousel, a second, different lesson, plus "hook": {"title","hl","cover"?,"sub"?,"vo"},
+                optional English "vo" on teaching/quiz/answer slides, and a Reel caption...},   # 15:10 ET
+                -> rendered as a SLIDE REEL (owner 3 Dec 2026): hook, the slides in a frame, booking cta, original
+                   music and English narration; no Italian audio, so it uses no recordings. "as_reel": false
+                   keeps it a plain carousel.
   "reel2":     {...same as reel, from the calendar day's `second` lesson...}   # 19:05 ET
 }
-Owner decision 28 Nov 2026: 2 Reels + 2 carousels + 1 Story a day (+ booking Story Mon/Wed/Fri 18:30).
+Owner decision 3 Dec 2026: 3 Reels (12:35 and 19:05 in Pietro's voice, 15:10 slide Reel) + 1 carousel + 1 Story a
+day (+ booking Story Mon/Wed/Fri 18:30). Every Reel and carousel caption asks for a comment.
 Any part may be omitted (a gate failed). Renders into media/, writes captions to build/captions/,
 lints captions, queues each post at its slot (Story 07:30, Carousel 08:10 and 15:10, Reel 12:35 and 19:05 ET) and
 validates the manifest. Nothing is published here: GitHub Actions publishes when the slot comes.
@@ -76,7 +81,8 @@ def house_plan(date):
             "reel2": CYCLE[(g + 3) % 3], "story": CYCLE[o % 3],
             "mood": BEAT_MOODS[(2 * o) % 3], "mood2": BEAT_MOODS[(2 * o + 1) % 3],
             "book": True, "book2": True,      # owner 28 Nov 20:46: every Reel ends with the booking invitation
-            "flag": (2 * o) % 3 == 0, "flag2": (2 * o + 1) % 3 == 0,   # Italian flag on every 3rd Reel cover
+            # Italian flag on every 3rd Reel cover: with 3 Reels a day it is the 15:10 slide Reel (owner 3 Dec 2026)
+            "flag": False, "flag2": False, "flag3": True, "mood3": BEAT_MOODS[(2 * o + 2) % 3],
             "promo": d.weekday() in (0, 2, 4),
             "promo_variant": ((o // 7) * 3 + {0: 0, 2: 1, 4: 2}.get(d.weekday(), 0)) % 3}
 
@@ -203,8 +209,84 @@ def lint_reel_standard(r):
         problems.append("Reel needs at least one quiz")
     if len(hook.get("title", "")) > 60:
         problems.append("hook title over 60 characters: make it punchier")
+    if len(hook.get("vo", "").split()) > HOOK_VO_WORDS:        # owner 3 Dec 2026: viewers leave after ~5 s
+        problems.append(f"hook narration over {HOOK_VO_WORDS} words: the first Italian must come within ~3 seconds")
+    if len(beats) > 1 and not beats[1].get("clip") and beats[1]["kind"] != "pair":
+        problems.append("the beat after the hook must play Pietro's voice (listen, quiz or pair with a clip)")
     if beats and beats[-1].get("book") and BOOK_CAPTION.lower() not in r.get("caption", "").lower():
         problems.append(f"booking Reel: caption must include '{BOOK_CAPTION}'")
+    return problems
+
+
+COMMENT_WORDS = ("comment",)
+HOOK_VO_WORDS = 12
+MAX_REEL_SECONDS = 38          # owner 3 Dec 2026: average watch time is ~5 s of 40 s; shorter Reels, target 25-35 s
+SLIDE_SECONDS = {"phrase": 3.6, "compare": 4.6, "quiz": 4.6, "answer": 3.4}
+
+
+def lint_engagement(caption, kind):
+    """Owner 3 Dec 2026: every Reel and carousel caption asks for a comment (comments push reach)."""
+    if not any(w in caption.lower() for w in COMMENT_WORDS):
+        return [f"{kind} caption must ask for a comment (e.g. 'Write your answer in the comments: A or B?')"]
+    return []
+
+
+def slide_reel_beats(c, files, media, hp, date):
+    """Beats for the 15:10 slide Reel: hook, each teaching/quiz/answer slide in a frame, booking cta."""
+    spec, hook = c["spec"], c["hook"]
+    slides = spec["slides"]
+    beans = "beans" if scenes_food(spec) else "letters"
+    cover = next((s for s in slides if s["kind"] == "cover"), {})
+    beats = [{"kind": "hook", "series": spec["series"], "title": hook["title"], "hl": hook["hl"],
+              "seconds": 2.4, "vo": hook["vo"], "pics": cover.get("pics", [])[:3], "particles": beans,
+              "seed": int(date[-2:]), "theme": hp["carousel2"], "mood": hp["mood3"], "flag": hp["flag3"],
+              "pietro": True}]
+    for k in ("cover", "sub", "backdrop"):
+        if hook.get(k) or (k == "backdrop" and spec.get("backdrop")):
+            beats[0][k] = hook.get(k) or spec.get(k)
+    for s, f in zip(slides, files):
+        if s["kind"] in ("cover", "cta"):
+            continue
+        secs = SLIDE_SECONDS.get(s["kind"], 3.6)
+        if s["kind"] == "list":
+            secs = 2.6 + 0.8 * len(s.get("items", []))
+        b = {"kind": "slide", "image": str(media / f), "slide_kind": s["kind"], "series": spec["series"],
+             "seconds": secs, "particles": beans}
+        if s.get("vo"):
+            b["vo"] = s["vo"]
+        beats.append(b)
+    any_vo = any(b.get("vo") for b in beats)
+    beats.append({"kind": "cta", "book": True, "vo": BOOK_VO, "seconds": 3.6, "particles": beans,
+                  "credit": "English narration: AI voice" if any_vo else ""})
+    return beats
+
+
+def scenes_food(spec):
+    text = " ".join(str(v) for s in spec["slides"] for v in s.values()).lower()
+    return any(w in text for w in ("caff", "coffee", "cornetto", "bar ", "restaurant", "ristorante", "food", "menu"))
+
+
+def lint_slide_reel(c):
+    sys.path.insert(0, str(BUILD))
+    import voice
+    problems = []
+    hook = c.get("hook") or {}
+    for k in ("title", "hl", "vo"):
+        if not hook.get(k):
+            problems.append(f"carousel2 needs hook.{k} (it becomes the 15:10 slide Reel)")
+    if len(hook.get("title", "")) > 60:
+        problems.append("slide Reel hook title over 60 characters")
+    vos = [hook.get("vo", "")] + [s.get("vo", "") for s in c["spec"]["slides"]]
+    for v in filter(None, vos):
+        try:
+            voice.check_english(v)
+        except voice.ItalianInNarration as e:
+            problems.append(f"slide Reel narration: {e}")
+    cap = c.get("caption", "")
+    if BOOK_CAPTION.lower() not in cap.lower():
+        problems.append(f"slide Reel caption must include '{BOOK_CAPTION}'")
+    if any(w in cap.lower() for w in ("swipe", "slide ")):
+        problems.append("slide Reel caption must not talk about swiping or slides")
     return problems
 
 
@@ -213,6 +295,34 @@ def run(cmd):
     if out.returncode:
         raise SystemExit(f"FAILED: {' '.join(map(str, cmd))}\n{out.stdout[-800:]}\n{out.stderr[-800:]}")
     return out.stdout.strip()
+
+
+def build_slide_reel(c, name, cap, clips, media, hp, date, manifest):
+    """Render carousel2's slides, then the 15:10 slide Reel from them (no Italian audio, no recordings used)."""
+    narrate = bool(os.environ.get("KOKORO_DIR") and os.environ.get("SHERPA_DIR"))
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
+        (tmp / "spec.json").write_text(json.dumps(c["spec"], ensure_ascii=False))
+        files = run(["python3", BUILD / "slides.py", "carousel", tmp / "spec.json", tmp, name]).split()
+        beats = slide_reel_beats(c, files, tmp, hp, date)
+        if not narrate:
+            print("WARNING: English narrator not set up; building the slide Reel without narration")
+            for b in beats:
+                b.pop("vo", None)
+            beats[-1]["credit"] = ""
+        (tmp / "beats.json").write_text(json.dumps(beats, ensure_ascii=False))
+        run(["python3", BUILD / "reel_anim.py", tmp / "beats.json", clips, tmp / "out"])
+        shutil.copy(tmp / "out" / "reel.mp4", media / f"{name}.mp4")
+        shutil.copy(tmp / "out" / "cover.jpg", media / f"{name}-cover.jpg")
+        shutil.copy(tmp / "out" / "contact-sheet.jpg", pathlib.Path("/tmp") / f"{name}-sheet.jpg")
+    probe = run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height:format=duration",
+                 "-of", "compact=p=0", media / f"{name}.mp4"])
+    if "h264" not in probe or "aac" not in probe or "width=1080" not in probe:
+        raise SystemExit(f"bad slide reel encode: {probe}")
+    run(["python3", BUILD / "schedule.py", "--type", "reel", "--id", name, "--lesson", c["lesson"], "--date", date,
+         "--approval", f"AUTO-{date}", "--ai-generated", "true" if narrate else "false", "--media", f"{name}.mp4",
+         "--cover", f"{name}-cover.jpg", "--caption", str(cap.relative_to(REPO)),
+         "--audio-kind", "approved_non_teaching", "--manifest", manifest, "--at", SECOND_SLOTS["carousel2"]])
 
 
 def main(argv):
@@ -244,12 +354,19 @@ def main(argv):
         if ckey not in day:
             continue
         c = day[ckey]
-        name = f"{date}-c-{c['id_slug']}"
-        problems = lint_caption(c["caption"])
+        as_reel = ckey == "carousel2" and c.get("as_reel", True)
+        name = f"{date}-{'r3' if as_reel else 'c'}-{c['id_slug']}"
+        problems = lint_caption(c["caption"]) + lint_engagement(c["caption"], ckey)
+        if as_reel:
+            problems += lint_slide_reel(c)
         if problems:
             raise SystemExit(f"caption lint ({name}): {problems}")
         cap = captions / f"{name}.clean.txt"
         cap.write_text(c["caption"].strip() + "\n", encoding="utf-8")
+        if as_reel:
+            build_slide_reel(c, name, cap, clips, media, hp, date, manifest)
+            queued.append(name)
+            continue
         with tempfile.TemporaryDirectory() as tmp:
             pathlib.Path(tmp, "spec.json").write_text(json.dumps(c["spec"], ensure_ascii=False))
             files = run(["python3", BUILD / "slides.py", "carousel", pathlib.Path(tmp, "spec.json"), media, name]).split()
@@ -263,7 +380,7 @@ def main(argv):
         if rkey not in day:
             continue
         r = day[rkey]
-        std = lint_reel_standard(r)
+        std = lint_reel_standard(r) + lint_engagement(r.get("caption", ""), rkey)
         allowed = calendar_clips(clips, date)[0 if rkey == "reel" else 1]
         if allowed is not None:                            # each Reel uses only its calendar lesson's clips
             outside = sorted(reel_clips(r) - allowed)
@@ -290,6 +407,11 @@ def main(argv):
                      "-of", "compact=p=0", media / f"{name}.mp4"])
         if "h264" not in probe or "aac" not in probe or "width=1080" not in probe:
             raise SystemExit(f"bad reel encode: {probe}")
+        secs = float(re.search(r"duration=([\d.]+)", probe).group(1))
+        if secs > MAX_REEL_SECONDS:
+            for f in (media / f"{name}.mp4", media / f"{name}-cover.jpg"):
+                f.unlink(missing_ok=True)
+            raise SystemExit(f"{rkey} is {secs:.1f}s > {MAX_REEL_SECONDS}s: drop a beat or shorten holds and rebuild")
         run(["python3", BUILD / "schedule.py", "--type", "reel", "--id", name, "--lesson", r["lesson"], "--date", date,
              "--approval", f"AUTO-{date}", "--ai-generated",
              "true" if any(b.get("vo") for b in r["beats"]) else "false", "--media", f"{name}.mp4",

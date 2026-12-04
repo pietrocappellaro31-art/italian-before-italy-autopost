@@ -27,7 +27,8 @@ OUT = ROOT / "analytics" / "insights.json"
 REFRESH_DAYS = 14
 METRICS = {
     "reel": ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions",
-             "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "follows", "profile_visits"],
+             "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "reels_skip_rate", "follows",
+             "profile_visits"],
     "carousel": ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "follows",
                  "profile_visits"],
     "story": ["views", "reach", "replies", "shares", "total_interactions", "follows", "profile_visits",

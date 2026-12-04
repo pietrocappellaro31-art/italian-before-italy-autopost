@@ -11,7 +11,9 @@ Audio = the owner's approved native clips at measured positions, silence elsewhe
 loudnorm (-16 LUFS, -1.5 dBTP). The voice is never pitch-shifted, stretched or synthesised.
 The sound-wave meter is driven by the clip's real loudness, so it moves exactly with the voice.
 
-Beat kinds: hook, listen, meaning, turn, pair, cta (see the example beats in docs/reel-beats.md).
+Beat kinds: hook, listen, meaning, turn, pair, cta (see the example beats in docs/reel-beats.md), and
+slide = one finished carousel slide image shown in a frame (owner 3 Dec 2026: the 15:10 carousel becomes a
+slide Reel with music and English narration, no Italian audio): {"kind":"slide","image":PATH,"slide_kind":...}.
 """
 
 import json
@@ -477,6 +479,15 @@ def make_cover(beat):
     return img
 
 
+_SLIDES = {}
+
+
+def _slide_image(path):
+    if path not in _SLIDES:
+        _SLIDES[path] = Image.open(path).convert("RGB")
+    return _SLIDES[path]
+
+
 def draw_beat(beat, t, dur, idx, n, level, img):
     d = ImageDraw.Draw(img)
     p = t / dur if dur else 1
@@ -488,7 +499,7 @@ def draw_beat(beat, t, dur, idx, n, level, img):
     bg_motion(d, t + idx * 5, bg)
     if beat.get("particles"):
         particles(d, t + idx * 3, beat["particles"], dark, bg)
-    if BACKDROP and kind not in ("hook", "cta"):        # owner 28 Nov: an illustration in every frame
+    if BACKDROP and kind not in ("hook", "cta", "slide"):   # owner 28 Nov: an illustration in every frame (slides have their own)
         bd = scenes.backdrop(BACKDROP, W + 40, 726, 220)
         drift = int(18 * math.sin(t * 0.6 + idx))       # slow parallax drift, edges always covered
         img.paste(bd, (-20 + drift, H - 660), bd)
@@ -665,6 +676,24 @@ def draw_beat(beat, t, dur, idx, n, level, img):
         if PIETRO_ON:
             mode = "celebrate" if t >= reveal else ("listen" if t < beat["_clipend"] else "think")
             draw_pietro(img, t, level, mode, W // 2, H + 60, 600, seed=idx, enter=0.0)
+    elif kind == "slide":
+        tag(d, beat.get("series", ""), min(t / 0.25, 1), BLUE if not dark else CREAM, CREAM if not dark else BLUE)
+        sl = _slide_image(beat["image"])
+        z = 1.0 + 0.025 * p                                   # slow push-in
+        sw, sh = int(940 * z), int(1175 * z)
+        im = sl.resize((sw, sh), Image.LANCZOS)
+        x0, y0 = (W - sw) // 2, 300 + (1175 - sh) // 2
+        sh_ = Image.new("L", (sw + 40, sh + 40), 0)
+        ImageDraw.Draw(sh_).rounded_rectangle([20, 26, sw + 20, sh + 26], radius=34, fill=70)
+        from PIL import ImageFilter
+        img.paste((0, 0, 0), (x0 - 20, y0 - 20), sh_.filter(ImageFilter.GaussianBlur(14)))
+        mask = Image.new("L", (sw, sh), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, sw - 1, sh - 1], radius=30, fill=255)
+        img.paste(im, (x0, y0), mask)
+        if beat.get("slide_kind") == "quiz":
+            sticker(img, "Pause and guess!", W // 2, 1560, (t - 0.5) / 0.4, angle=-4, size=46)
+        elif beat.get("slide_kind") == "answer":
+            burst(d, W // 2, 1560, (t - 0.1) / 0.5, GOLD, 220, 14)
     elif kind == "cta":
         book = beat.get("book")
         if BACKDROP:                                    # behind the text, so the AI-voice credit stays visible
@@ -689,9 +718,9 @@ def draw_beat(beat, t, dur, idx, n, level, img):
             y += 200
         if PIETRO_ON:
             draw_pietro(img, t, 0.0, "book" if book else "wave", W // 2, H + 60, 520 if book else 600, seed=idx)
-        if t > 1.3:                                     # disclosure on a white label, always on top
+        if t > 1.3 and (beat["credit"] if "credit" in beat else True):   # disclosure on a white label, on top
             cf = font(SANS_SB, 30)
-            credit = CREDIT_VO if beat.get("_ai_vo") else CREDIT
+            credit = beat["credit"] if "credit" in beat else (CREDIT_VO if beat.get("_ai_vo") else CREDIT)
             lines = [" ".join(ln) for ln in wrap(d, credit, cf, W - 2 * M - 40)]
             cy = max(y + 30, 1160)
             bw = max(d.textlength(ln, font=cf) for ln in lines) + 44
@@ -843,6 +872,10 @@ def main(argv):
             events.append(("pop", st.get("at", 1.2), 0.8))
         if b.get("sticker"):
             events.append(("pop", 0.6 if b["kind"] == "listen" else (1.2 if b["kind"] == "hook" else 0.5), 0.8))
+        if b["kind"] == "slide" and b.get("slide_kind") == "quiz":
+            events += [("tick", 1.0 + k * 0.5, 0.5) for k in range(int((x["dur"] - 1.2) / 0.5))]
+        if b["kind"] == "slide" and b.get("slide_kind") == "answer":
+            events += [("ding", 0.15, 1.0), ("pop", 0.2, 0.6)]
         if b["kind"] == "turn":
             events += [("tick", k + 0.0, 0.6) for k in range(1, int(x["dur"]))]
         if b["kind"] == "quiz":

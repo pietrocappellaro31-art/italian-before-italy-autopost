@@ -53,7 +53,7 @@ MANIFEST = os.path.join(HERE, "posts.json")
 # ---------------------------------------------------------------- fixed launch rules (owner decision)
 FORMATS = ("carousel", "reel", "story")
 # Owner decision 28 Nov 2026: 2 Reels + 2 carousels + 1 Story a day (plus the Mon/Wed/Fri booking Story)
-MAX_PER_FORMAT_PER_DAY = {"story": 1, "carousel": 2, "reel": 2}
+MAX_PER_FORMAT_PER_DAY = {"story": 1, "carousel": 2, "reel": 3}   # owner 3 Dec 2026
 MAX_PER_DAY = 5
 MAX_PER_WEEK = 38            # 35 regular + 3 booking Stories
 PROMO_DAY_TOTAL = 6          # a booking Story may be the 6th post of a day, at most 1 per day

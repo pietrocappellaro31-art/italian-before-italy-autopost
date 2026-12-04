@@ -45,6 +45,27 @@ def slot(post):
     return t.strftime("%H:%M")
 
 
+def duration(post):
+    """Seconds of the Reel's video file (for % watched), or None."""
+    import subprocess
+    try:
+        f = ROOT / "media" / post["media"][0]
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                              "default=nw=1:nk=1", str(f)], capture_output=True, text=True, timeout=20).stdout
+        return float(out)
+    except Exception:
+        return None
+
+
+def watch(row):
+    """(average seconds watched, % of the Reel watched) or (None, None)."""
+    ms = row["m"].get("ig_reels_avg_watch_time")
+    if not isinstance(ms, (int, float)) or not ms:
+        return None, None
+    sec = ms / 1000
+    return sec, (100 * sec / row["dur"] if row.get("dur") else None)
+
+
 def summarize(rows):
     if not rows:
         return {}
@@ -71,7 +92,8 @@ def main(argv):
             continue
         when = publish.utc(rec.get("published_utc") or rec["scheduled_utc"])
         row = {"id": pid, "type": rec["type"], "m": rec.get("metrics", {}), "slot": slot(post),
-               "title": first_line(post), "promo": rec.get("promo"), "when": when}
+               "title": first_line(post), "promo": rec.get("promo"), "when": when,
+               "dur": duration(post) if rec["type"] == "reel" and now - when <= timedelta(days=days) else None}
         if now - when <= timedelta(days=days):
             rows.append(row)
         elif now - when <= timedelta(days=2 * days):
@@ -101,6 +123,12 @@ def main(argv):
                "bottom_by_score": [{"id": r["id"], "title": r["title"], "score_pct": round(100 * score(r["m"]), 2),
                                     "reach": num(r["m"], "reach")} for r in bottom],
                "account_daily": {d: data.get("account_daily", {}).get(d) for d in dates[-days:]}}
+    reels = [r for r in rows if r["type"] == "reel" and watch(r)[0]]
+    summary["reels_watch"] = [{"id": r["id"], "title": r["title"], "slot": r["slot"], "seconds": round(r["dur"] or 0, 1),
+                               "avg_watch_s": round(watch(r)[0], 1),
+                               "pct_watched": round(watch(r)[1], 1) if watch(r)[1] is not None else None,
+                               "skip_rate": r["m"].get("reels_skip_rate"), "reach": num(r["m"], "reach")}
+                              for r in sorted(reels, key=lambda r: watch(r)[1] or 0, reverse=True)]
     (ROOT / "analytics" / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
 
     def fmt(s):
@@ -119,6 +147,17 @@ def main(argv):
            for i, r in enumerate(top)]
     md += ["", "## Widest reach"] + [f"{i + 1}. {r['title']} · reach {num(r['m'], 'reach')}"
                                        for i, r in enumerate(top_reach)]
+    if summary["reels_watch"]:
+        ws = summary["reels_watch"]
+        avg_s = sum(w["avg_watch_s"] for w in ws) / len(ws)
+        pcts = [w["pct_watched"] for w in ws if w["pct_watched"] is not None]
+        md += ["", "## Reel retention (average watch time; % of the Reel watched)",
+               f"Average: {avg_s:.1f} s watched" + (f", {sum(pcts) / len(pcts):.0f}% of the Reel" if pcts else "")]
+        for w in ws:
+            md.append(f"- {w['avg_watch_s']:.1f} s of {w['seconds']:.0f} s"
+                      + (f" ({w['pct_watched']:.0f}%)" if w["pct_watched"] is not None else "")
+                      + (f" · skip rate {w['skip_rate']}%" if w.get("skip_rate") is not None else "")
+                      + f" · reach {w['reach']} · {w['slot']} · {w['title'][:70]}")
     md += ["", "## Weakest"] + [f"- {r['title']} · score {100 * score(r['m']):.1f}% · reach {num(r['m'], 'reach')}"
                                 for r in bottom]
     (ROOT / "analytics" / "report.md").write_text("\n".join(md) + "\n")
