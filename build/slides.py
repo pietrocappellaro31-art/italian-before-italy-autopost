@@ -56,6 +56,19 @@ PROMOS = [  # booking Stories (owner decision 26 Nov 2026). No prices, no "free"
      "pics": ["bubble", "heart", "star"]},
 ]
 
+GIFT_PROMOS = [  # Christmas gift Stories (owner 4 Dec 2026), Mon/Wed/Fri from 5 to 24 Dec. No prices, no "free".
+    {"title": "Give the gift of Italian",
+     "body": "Lessons with Pietro, a native speaker, for someone planning a trip to Italy. Printable gift card right away.",
+     "pics": ["gift", "tree", "star"]},
+    {"title": "Still looking for a gift?",
+     "body": "Italian lessons with Pietro: for travellers, Italian families and curious beginners.",
+     "pics": ["gift", "heart", "star"]},
+    {"title": "Un regalo per te",
+     "body": "A gift for you: Italian lessons with Pietro, a native speaker. Printable gift card right away.",
+     "pics": ["gift", "tree", "heart"]},
+]
+GIFT_URL = "italianbeforeitaly.github.io/gift"
+
 
 def colors(kind):
     hero = kind in ("cover", "cta")
@@ -261,12 +274,13 @@ def story(spec):
 
 def promo_story(spec):
     """Booking Story: blue, bold, one action (link in bio)."""
-    v = PROMOS[spec.get("variant", 0) % len(PROMOS)]
+    gift = spec.get("gift", False)
+    v = (GIFT_PROMOS if gift else PROMOS)[spec.get("variant", 0) % 3]
     img = Image.new("RGB", (SW, SH), BLUE)
     d = ImageDraw.Draw(img)
     bg_motion(d, 5.0 + spec.get("variant", 0), BLUE)
     width = SW - 2 * M
-    tag(d, "1:1 with Pietro", M, 260, GOLD, NAVY)
+    tag(d, "Christmas gift" if gift else "1:1 with Pietro", M, 260, GOLD, NAVY)
     y = block(d, v["title"], font(SERIF, 104, 600), M, 360, width, CREAM, limit=900)
     y = block(d, v["body"], font(SANS, 50), M, y + 40, width, CREAM, gap=1.35, limit=1150)
     if spec.get("pietro", True):
@@ -277,7 +291,12 @@ def promo_story(spec):
     d.rounded_rectangle([SW / 2 - 300, 1520, SW / 2 + 300, 1650], radius=65, fill=GOLD, outline=NAVY, width=4)
     f = font(SANS_SB, 58)
     d.text((SW / 2 - d.textlength("Link in bio", font=f) / 2, 1552), "Link in bio", font=f, fill=NAVY)
-    d.text((M, SH - 200), HANDLE, font=font(SANS, 34), fill=CREAM)
+    if gift:
+        fu = font(SANS_SB, 42)
+        d.text((SW / 2 - d.textlength(GIFT_URL, font=fu) / 2, 1700), GIFT_URL, font=fu, fill=CREAM)
+        d.text((M, SH - 150), HANDLE, font=font(SANS, 34), fill=CREAM)
+    else:
+        d.text((M, SH - 200), HANDLE, font=font(SANS, 34), fill=CREAM)
     return img
 
 

@@ -423,7 +423,9 @@ def main(argv):
     if hp["promo"] and day.get("promo", True):
         name = f"{date}-s-book"
         with tempfile.TemporaryDirectory() as tmp:
-            pathlib.Path(tmp, "spec.json").write_text(json.dumps({"variant": hp["promo_variant"], "pietro": True}))
+            gift = "2026-12-05" <= date <= "2026-12-24"        # owner 4 Dec 2026: Christmas gift cards
+            pathlib.Path(tmp, "spec.json").write_text(json.dumps({"variant": hp["promo_variant"], "pietro": True,
+                                                                 "gift": gift}))
             run(["python3", BUILD / "slides.py", "promo", pathlib.Path(tmp, "spec.json"), media, name])
         run(["python3", BUILD / "schedule.py", "--type", "story", "--id", name, "--lesson", "IBI-BOOK", "--date", date,
              "--approval", f"AUTO-{date}", "--ai-generated", "false", "--media", f"{name}.jpg", "--at", "18:30",
