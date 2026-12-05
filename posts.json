@@ -1886,12 +1886,13 @@
       "requires_published": null,
       "cap_exempt": null,
       "promo": false,
-      "status": "approved",
-      "container_id": null,
+      "status": "container_created",
+      "container_id": "17905859457395055",
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 0,
-      "last_error": null
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-05T17:39:13+00:00"
     },
     {
       "id": "2026-12-05-r3-price-quiz",
