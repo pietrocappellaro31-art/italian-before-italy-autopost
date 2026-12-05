@@ -1,8 +1,8 @@
 {
  "account": {
-  "followers_count": 77,
-  "follows_count": 24,
-  "media_count": 37,
+  "followers_count": 79,
+  "follows_count": 23,
+  "media_count": 39,
   "username": "italianbeforeitaly"
  },
  "account_daily": {
@@ -43,10 +43,10 @@
   },
   "2026-12-05": {
    "accounts_engaged": 13,
-   "profile_views": 26,
-   "reach": 285,
+   "profile_views": 37,
+   "reach": 305,
    "total_interactions": 16,
-   "website_clicks": 0
+   "website_clicks": 1
   }
  },
  "followers_daily": {
@@ -55,24 +55,24 @@
   "2026-12-02": 61,
   "2026-12-03": 69,
   "2026-12-04": 76,
-  "2026-12-05": 77
+  "2026-12-05": 79
  },
  "posts": {
   "2026-11-22-r1-coffee": {
-   "fetched_utc": "2026-12-05T12:53:17+00:00",
+   "fetched_utc": "2026-12-05T18:45:28+00:00",
    "lesson_id": "IBI-L0001",
    "media_id": "18135021031830686",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 4177,
-    "ig_reels_video_view_total_time": 334239,
+    "ig_reels_avg_watch_time": 4591,
+    "ig_reels_video_view_total_time": 371934,
     "likes": 0,
-    "reach": 78,
-    "reels_skip_rate": 82.1,
+    "reach": 79,
+    "reels_skip_rate": 81,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "views": 83
+    "views": 84
    },
    "promo": false,
    "published_utc": "2026-11-22T18:09:26+00:00",
@@ -80,20 +80,20 @@
    "type": "reel"
   },
   "2026-11-22-r2-double-consonants": {
-   "fetched_utc": "2026-12-05T12:53:18+00:00",
+   "fetched_utc": "2026-12-05T18:45:29+00:00",
    "lesson_id": "IBI-L0002",
    "media_id": "17911361787605389",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 4460,
-    "ig_reels_video_view_total_time": 468348,
+    "ig_reels_avg_watch_time": 4714,
+    "ig_reels_video_view_total_time": 499719,
     "likes": 1,
-    "reach": 106,
-    "reels_skip_rate": 85.4,
+    "reach": 107,
+    "reels_skip_rate": 85.6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "views": 123
+    "views": 124
    },
    "promo": false,
    "published_utc": "2026-11-22T23:39:50+00:00",
@@ -101,7 +101,7 @@
    "type": "reel"
   },
   "2026-11-23-c-cafe-phrases": {
-   "fetched_utc": "2026-12-05T12:53:18+00:00",
+   "fetched_utc": "2026-12-05T18:45:29+00:00",
    "lesson_id": "IBI-L0004",
    "media_id": "17957452008325445",
    "metrics": {
@@ -109,11 +109,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 11,
+    "reach": 13,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 26
+    "views": 30
    },
    "promo": false,
    "published_utc": "2026-11-23T13:39:51+00:00",
@@ -121,20 +121,20 @@
    "type": "carousel"
   },
   "2026-11-23-r-bar-dialogue": {
-   "fetched_utc": "2026-12-05T12:53:19+00:00",
+   "fetched_utc": "2026-12-05T18:45:30+00:00",
    "lesson_id": "IBI-L0005",
    "media_id": "17881531854634273",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 3942,
-    "ig_reels_video_view_total_time": 201061,
+    "ig_reels_avg_watch_time": 4898,
+    "ig_reels_video_view_total_time": 254733,
     "likes": 0,
-    "reach": 53,
-    "reels_skip_rate": 85.7,
+    "reach": 54,
+    "reels_skip_rate": 84,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 52
+    "views": 54
    },
    "promo": false,
    "published_utc": "2026-11-23T17:39:34+00:00",
@@ -152,7 +152,7 @@
    "type": "story"
   },
   "2026-11-24-c-asking-the-price": {
-   "fetched_utc": "2026-12-05T12:53:19+00:00",
+   "fetched_utc": "2026-12-05T18:45:30+00:00",
    "lesson_id": "IBI-L0007",
    "media_id": "18096981056182540",
    "metrics": {
@@ -160,11 +160,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 13
+    "views": 14
    },
    "promo": false,
    "published_utc": "2026-11-24T13:40:04+00:00",
@@ -172,20 +172,20 @@
    "type": "carousel"
   },
   "2026-11-24-r-asking-the-price": {
-   "fetched_utc": "2026-12-05T12:53:20+00:00",
+   "fetched_utc": "2026-12-05T18:45:31+00:00",
    "lesson_id": "IBI-L0008",
    "media_id": "18106416710021070",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 6803,
-    "ig_reels_video_view_total_time": 782439,
+    "ig_reels_avg_watch_time": 7067,
+    "ig_reels_video_view_total_time": 819784,
     "likes": 4,
-    "reach": 116,
-    "reels_skip_rate": 73.2,
+    "reach": 117,
+    "reels_skip_rate": 72.6,
     "saved": 2,
     "shares": 3,
     "total_interactions": 9,
-    "views": 126
+    "views": 128
    },
    "promo": false,
    "published_utc": "2026-11-24T17:40:10+00:00",
@@ -203,7 +203,7 @@
    "type": "story"
   },
   "2026-11-25-c-c-and-ch": {
-   "fetched_utc": "2026-12-05T12:53:20+00:00",
+   "fetched_utc": "2026-12-05T18:45:32+00:00",
    "lesson_id": "IBI-L0010",
    "media_id": "18119128357855505",
    "metrics": {
@@ -211,11 +211,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 8,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 19
+    "views": 24
    },
    "promo": false,
    "published_utc": "2026-11-25T13:40:01+00:00",
@@ -223,20 +223,20 @@
    "type": "carousel"
   },
   "2026-11-25-r-c-and-ch": {
-   "fetched_utc": "2026-12-05T12:53:21+00:00",
+   "fetched_utc": "2026-12-05T18:45:32+00:00",
    "lesson_id": "IBI-L0011",
    "media_id": "17942904702397411",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 3721,
-    "ig_reels_video_view_total_time": 401948,
+    "ig_reels_avg_watch_time": 4416,
+    "ig_reels_video_view_total_time": 481397,
     "likes": 1,
-    "reach": 91,
-    "reels_skip_rate": 86,
+    "reach": 92,
+    "reels_skip_rate": 85.2,
     "saved": 1,
     "shares": 0,
     "total_interactions": 2,
-    "views": 116
+    "views": 118
    },
    "promo": false,
    "published_utc": "2026-11-25T17:39:49+00:00",
@@ -254,7 +254,7 @@
    "type": "story"
   },
   "2026-11-26-c-how-are-you": {
-   "fetched_utc": "2026-12-05T12:53:21+00:00",
+   "fetched_utc": "2026-12-05T18:45:33+00:00",
    "lesson_id": "IBI-L0013",
    "media_id": "18433656985149352",
    "metrics": {
@@ -262,11 +262,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 8,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 15
+    "views": 17
    },
    "promo": false,
    "published_utc": "2026-11-26T13:39:43+00:00",
@@ -274,20 +274,20 @@
    "type": "carousel"
   },
   "2026-11-26-r-how-are-you": {
-   "fetched_utc": "2026-12-05T12:53:22+00:00",
+   "fetched_utc": "2026-12-05T18:45:33+00:00",
    "lesson_id": "IBI-L0014",
    "media_id": "18112538639354718",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 4766,
-    "ig_reels_video_view_total_time": 557704,
+    "ig_reels_avg_watch_time": 5071,
+    "ig_reels_video_view_total_time": 598388,
     "likes": 0,
-    "reach": 111,
-    "reels_skip_rate": 81.3,
+    "reach": 112,
+    "reels_skip_rate": 80.5,
     "saved": 0,
     "shares": 2,
     "total_interactions": 2,
-    "views": 120
+    "views": 121
    },
    "promo": false,
    "published_utc": "2026-11-26T17:40:18+00:00",
@@ -305,7 +305,7 @@
    "type": "story"
   },
   "2026-11-27-c-meeting-someone": {
-   "fetched_utc": "2026-12-05T12:53:22+00:00",
+   "fetched_utc": "2026-12-05T18:45:33+00:00",
    "lesson_id": "IBI-L0016",
    "media_id": "18289869592288464",
    "metrics": {},
@@ -315,7 +315,7 @@
    "type": "carousel"
   },
   "2026-11-27-r-meeting-someone": {
-   "fetched_utc": "2026-12-05T12:53:22+00:00",
+   "fetched_utc": "2026-12-05T18:45:33+00:00",
    "lesson_id": "IBI-L0017",
    "media_id": "18023954573956917",
    "metrics": {},
@@ -345,7 +345,7 @@
    "type": "story"
   },
   "2026-11-28-c-greetings-time-of-day": {
-   "fetched_utc": "2026-12-05T12:53:23+00:00",
+   "fetched_utc": "2026-12-05T18:45:34+00:00",
    "lesson_id": "IBI-C1128B",
    "media_id": "18383426233300234",
    "metrics": {
@@ -365,7 +365,7 @@
    "type": "carousel"
   },
   "2026-11-28-c-one-letter-or-two": {
-   "fetched_utc": "2026-12-05T12:53:22+00:00",
+   "fetched_utc": "2026-12-05T18:45:33+00:00",
    "lesson_id": "IBI-L0019",
    "media_id": "17944423905400491",
    "metrics": {},
@@ -375,7 +375,7 @@
    "type": "carousel"
   },
   "2026-11-28-r-one-letter-or-two": {
-   "fetched_utc": "2026-12-05T12:53:22+00:00",
+   "fetched_utc": "2026-12-05T18:45:34+00:00",
    "lesson_id": "IBI-L0020",
    "media_id": "18128258419938503",
    "metrics": {
@@ -383,7 +383,7 @@
     "ig_reels_avg_watch_time": 5887,
     "ig_reels_video_view_total_time": 677079,
     "likes": 0,
-    "reach": 107,
+    "reach": 108,
     "reels_skip_rate": 76.8,
     "saved": 0,
     "shares": 0,
@@ -396,7 +396,7 @@
    "type": "reel"
   },
   "2026-11-28-r-week1-review": {
-   "fetched_utc": "2026-12-05T12:53:23+00:00",
+   "fetched_utc": "2026-12-05T18:45:35+00:00",
    "lesson_id": "IBI-R1128",
    "media_id": "18102861737643922",
    "metrics": {
@@ -427,7 +427,7 @@
    "type": "story"
   },
   "2026-11-29-c-find-your-way": {
-   "fetched_utc": "2026-12-05T12:53:24+00:00",
+   "fetched_utc": "2026-12-05T18:45:35+00:00",
    "lesson_id": "IBI-L0022",
    "media_id": "17999231250052018",
    "metrics": {
@@ -435,11 +435,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 16
+    "views": 17
    },
    "promo": false,
    "published_utc": "2026-11-29T13:39:53+00:00",
@@ -447,7 +447,7 @@
    "type": "carousel"
   },
   "2026-11-29-c-train-ticket-words": {
-   "fetched_utc": "2026-12-05T12:53:25+00:00",
+   "fetched_utc": "2026-12-05T18:45:36+00:00",
    "lesson_id": "IBI-L0024",
    "media_id": "18074489777788540",
    "metrics": {
@@ -455,11 +455,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 4,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 10
+    "views": 11
    },
    "promo": false,
    "published_utc": "2026-11-29T20:39:43+00:00",
@@ -467,20 +467,20 @@
    "type": "carousel"
   },
   "2026-11-29-r-train-ticket-dialogue": {
-   "fetched_utc": "2026-12-05T12:53:25+00:00",
+   "fetched_utc": "2026-12-05T18:45:36+00:00",
    "lesson_id": "IBI-L0025",
    "media_id": "18088979858713412",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 5995,
-    "ig_reels_video_view_total_time": 707452,
+    "ig_reels_avg_watch_time": 5963,
+    "ig_reels_video_view_total_time": 709706,
     "likes": 0,
-    "reach": 115,
-    "reels_skip_rate": 67.5,
+    "reach": 116,
+    "reels_skip_rate": 67.8,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "views": 134
+    "views": 135
    },
    "promo": false,
    "published_utc": "2026-11-30T00:40:22+00:00",
@@ -488,20 +488,20 @@
    "type": "reel"
   },
   "2026-11-29-r-where-is-the-station": {
-   "fetched_utc": "2026-12-05T12:53:24+00:00",
+   "fetched_utc": "2026-12-05T18:45:36+00:00",
    "lesson_id": "IBI-L0023",
    "media_id": "18185251195429970",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 4306,
-    "ig_reels_video_view_total_time": 452208,
+    "ig_reels_avg_watch_time": 4282,
+    "ig_reels_video_view_total_time": 453897,
     "likes": 0,
-    "reach": 103,
-    "reels_skip_rate": 76.7,
+    "reach": 104,
+    "reels_skip_rate": 76.9,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "views": 119
+    "views": 120
    },
    "promo": false,
    "published_utc": "2026-11-29T17:39:55+00:00",
@@ -519,7 +519,7 @@
    "type": "story"
   },
   "2026-11-30-c-excuse-me-three-ways": {
-   "fetched_utc": "2026-12-05T12:53:27+00:00",
+   "fetched_utc": "2026-12-05T18:45:37+00:00",
    "lesson_id": "IBI-L0029",
    "media_id": "18028140782946610",
    "metrics": {
@@ -527,11 +527,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 10,
+    "reach": 11,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 23
+    "views": 26
    },
    "promo": false,
    "published_utc": "2026-11-30T20:40:08+00:00",
@@ -539,7 +539,7 @@
    "type": "carousel"
   },
   "2026-11-30-c-left-right-straight": {
-   "fetched_utc": "2026-12-05T12:53:26+00:00",
+   "fetched_utc": "2026-12-05T18:45:36+00:00",
    "lesson_id": "IBI-L0027",
    "media_id": "18140830633640722",
    "metrics": {
@@ -547,11 +547,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 6,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 23
+    "views": 26
    },
    "promo": false,
    "published_utc": "2026-11-30T13:40:08+00:00",
@@ -559,20 +559,20 @@
    "type": "carousel"
   },
   "2026-11-30-r-excuse-me-three-ways": {
-   "fetched_utc": "2026-12-05T12:53:28+00:00",
+   "fetched_utc": "2026-12-05T18:45:38+00:00",
    "lesson_id": "IBI-L0030",
    "media_id": "18133837915698914",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 3821,
-    "ig_reels_video_view_total_time": 420403,
+    "ig_reels_avg_watch_time": 4156,
+    "ig_reels_video_view_total_time": 461424,
     "likes": 1,
-    "reach": 110,
-    "reels_skip_rate": 84.4,
+    "reach": 111,
+    "reels_skip_rate": 83.6,
     "saved": 1,
     "shares": 0,
     "total_interactions": 2,
-    "views": 119
+    "views": 120
    },
    "promo": false,
    "published_utc": "2026-12-01T00:21:08+00:00",
@@ -580,20 +580,20 @@
    "type": "reel"
   },
   "2026-11-30-r-left-right-straight": {
-   "fetched_utc": "2026-12-05T12:53:26+00:00",
+   "fetched_utc": "2026-12-05T18:45:37+00:00",
    "lesson_id": "IBI-L0028",
    "media_id": "18137775178781177",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 5926,
-    "ig_reels_video_view_total_time": 788209,
+    "ig_reels_avg_watch_time": 6158,
+    "ig_reels_video_view_total_time": 825212,
     "likes": 4,
-    "reach": 129,
-    "reels_skip_rate": 81.1,
+    "reach": 130,
+    "reels_skip_rate": 81.2,
     "saved": 0,
     "shares": 2,
     "total_interactions": 6,
-    "views": 144
+    "views": 145
    },
    "promo": false,
    "published_utc": "2026-11-30T17:39:52+00:00",
@@ -630,7 +630,7 @@
    "type": "story"
   },
   "2026-12-01-c-cafe-quiz": {
-   "fetched_utc": "2026-12-05T12:53:30+00:00",
+   "fetched_utc": "2026-12-05T18:45:39+00:00",
    "lesson_id": "IBI-L0034",
    "media_id": "18362185408223388",
    "metrics": {
@@ -638,11 +638,11 @@
     "follows": 0,
     "likes": 1,
     "profile_visits": 0,
-    "reach": 8,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "views": 20
+    "views": 24
    },
    "promo": false,
    "published_utc": "2026-12-01T20:40:03+00:00",
@@ -650,7 +650,7 @@
    "type": "carousel"
   },
   "2026-12-01-c-pharmacy-nearby": {
-   "fetched_utc": "2026-12-05T12:53:28+00:00",
+   "fetched_utc": "2026-12-05T18:45:38+00:00",
    "lesson_id": "IBI-L0032",
    "media_id": "18036341948884069",
    "metrics": {
@@ -658,11 +658,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 16
+    "views": 17
    },
    "promo": false,
    "published_utc": "2026-12-01T13:40:41+00:00",
@@ -670,20 +670,20 @@
    "type": "carousel"
   },
   "2026-12-01-r-cafe-quiz": {
-   "fetched_utc": "2026-12-05T12:53:31+00:00",
+   "fetched_utc": "2026-12-05T18:45:39+00:00",
    "lesson_id": "IBI-R1201",
    "media_id": "17914227954657611",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 9581,
-    "ig_reels_video_view_total_time": 1504308,
+    "ig_reels_avg_watch_time": 9547,
+    "ig_reels_video_view_total_time": 1508453,
     "likes": 4,
-    "reach": 161,
-    "reels_skip_rate": 67.3,
+    "reach": 162,
+    "reels_skip_rate": 66.9,
     "saved": 3,
     "shares": 0,
     "total_interactions": 7,
-    "views": 185
+    "views": 187
    },
    "promo": false,
    "published_utc": "2026-12-02T00:40:31+00:00",
@@ -691,20 +691,20 @@
    "type": "reel"
   },
   "2026-12-01-r-pharmacy-dialogue": {
-   "fetched_utc": "2026-12-05T12:53:30+00:00",
+   "fetched_utc": "2026-12-05T18:45:38+00:00",
    "lesson_id": "IBI-L0033",
    "media_id": "17995514766077901",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 3487,
-    "ig_reels_video_view_total_time": 376596,
+    "ig_reels_avg_watch_time": 3501,
+    "ig_reels_video_view_total_time": 381681,
     "likes": 0,
-    "reach": 112,
-    "reels_skip_rate": 82.4,
+    "reach": 114,
+    "reels_skip_rate": 81.7,
     "saved": 1,
     "shares": 1,
     "total_interactions": 2,
-    "views": 117
+    "views": 118
    },
    "promo": false,
    "published_utc": "2026-12-01T17:39:53+00:00",
@@ -731,7 +731,7 @@
    "type": "story"
   },
   "2026-12-02-c-getting-around-recap": {
-   "fetched_utc": "2026-12-05T12:53:32+00:00",
+   "fetched_utc": "2026-12-05T18:45:40+00:00",
    "lesson_id": "IBI-L0038",
    "media_id": "18081556295759870",
    "metrics": {
@@ -751,7 +751,7 @@
    "type": "carousel"
   },
   "2026-12-02-c-gn-and-gli": {
-   "fetched_utc": "2026-12-05T12:53:31+00:00",
+   "fetched_utc": "2026-12-05T18:45:39+00:00",
    "lesson_id": "IBI-L0036",
    "media_id": "17917377660558810",
    "metrics": {
@@ -771,7 +771,7 @@
    "type": "carousel"
   },
   "2026-12-02-r-getting-around-recap": {
-   "fetched_utc": "2026-12-05T12:53:33+00:00",
+   "fetched_utc": "2026-12-05T18:45:41+00:00",
    "lesson_id": "IBI-R1202",
    "media_id": "17935050915422363",
    "metrics": {
@@ -792,7 +792,7 @@
    "type": "reel"
   },
   "2026-12-02-r-gn-and-gli": {
-   "fetched_utc": "2026-12-05T12:53:32+00:00",
+   "fetched_utc": "2026-12-05T18:45:40+00:00",
    "lesson_id": "IBI-L0037",
    "media_id": "17981491947154094",
    "metrics": {
@@ -842,7 +842,7 @@
    "type": "story"
   },
   "2026-12-03-c-making-plans": {
-   "fetched_utc": "2026-12-05T12:53:34+00:00",
+   "fetched_utc": "2026-12-05T18:45:42+00:00",
    "lesson_id": "IBI-L0042",
    "media_id": "18121073833821750",
    "metrics": {
@@ -862,7 +862,7 @@
    "type": "carousel"
   },
   "2026-12-03-c-pope-or-dad": {
-   "fetched_utc": "2026-12-05T12:53:33+00:00",
+   "fetched_utc": "2026-12-05T18:45:41+00:00",
    "lesson_id": "IBI-L0040",
    "media_id": "17959869846336108",
    "metrics": {
@@ -882,7 +882,7 @@
    "type": "carousel"
   },
   "2026-12-03-r-making-plans": {
-   "fetched_utc": "2026-12-05T12:53:35+00:00",
+   "fetched_utc": "2026-12-05T18:45:42+00:00",
    "lesson_id": "IBI-L0043",
    "media_id": "18049377410832099",
    "metrics": {
@@ -903,7 +903,7 @@
    "type": "reel"
   },
   "2026-12-03-r-pope-or-dad": {
-   "fetched_utc": "2026-12-05T12:53:34+00:00",
+   "fetched_utc": "2026-12-05T18:45:42+00:00",
    "lesson_id": "IBI-L0041",
    "media_id": "18128298886900765",
    "metrics": {
@@ -934,7 +934,7 @@
    "type": "story"
   },
   "2026-12-04-c-formal-or-informal": {
-   "fetched_utc": "2026-12-05T12:53:36+00:00",
+   "fetched_utc": "2026-12-05T18:45:43+00:00",
    "lesson_id": "IBI-L0047",
    "media_id": "18503691541108436",
    "metrics": {
@@ -954,7 +954,7 @@
    "type": "carousel"
   },
   "2026-12-04-c-telling-the-time": {
-   "fetched_utc": "2026-12-05T12:53:35+00:00",
+   "fetched_utc": "2026-12-05T18:45:43+00:00",
    "lesson_id": "IBI-L0045",
    "media_id": "18085389437359310",
    "metrics": {
@@ -962,11 +962,11 @@
     "follows": 0,
     "likes": 0,
     "profile_visits": 0,
-    "reach": 2,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "views": 12
+    "views": 14
    },
    "promo": false,
    "published_utc": "2026-12-04T13:40:41+00:00",
@@ -974,20 +974,20 @@
    "type": "carousel"
   },
   "2026-12-04-r-formal-or-informal": {
-   "fetched_utc": "2026-12-05T12:53:37+00:00",
+   "fetched_utc": "2026-12-05T18:45:45+00:00",
    "lesson_id": "IBI-R1204",
    "media_id": "17915951220594500",
    "metrics": {
     "comments": 0,
-    "ig_reels_avg_watch_time": 8143,
-    "ig_reels_video_view_total_time": 912023,
+    "ig_reels_avg_watch_time": 8246,
+    "ig_reels_video_view_total_time": 956619,
     "likes": 4,
-    "reach": 113,
-    "reels_skip_rate": 70.8,
+    "reach": 116,
+    "reels_skip_rate": 71.6,
     "saved": 0,
     "shares": 2,
     "total_interactions": 6,
-    "views": 128
+    "views": 131
    },
    "promo": false,
    "published_utc": "2026-12-05T00:40:02+00:00",
@@ -995,7 +995,7 @@
    "type": "reel"
   },
   "2026-12-04-r-telling-the-time": {
-   "fetched_utc": "2026-12-05T12:53:36+00:00",
+   "fetched_utc": "2026-12-05T18:45:43+00:00",
    "lesson_id": "IBI-L0046",
    "media_id": "18362891959223071",
    "metrics": {
@@ -1016,10 +1016,19 @@
    "type": "reel"
   },
   "2026-12-04-s-book": {
-   "fetched_utc": "2026-12-05T12:53:37+00:00",
+   "fetched_utc": "2026-12-05T18:45:44+00:00",
    "lesson_id": "IBI-BOOK",
    "media_id": "18144160759549727",
-   "metrics": {},
+   "metrics": {
+    "follows": 0,
+    "navigation": 7,
+    "profile_visits": 0,
+    "reach": 5,
+    "replies": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 8
+   },
    "promo": true,
    "published_utc": "2026-12-04T23:31:39+00:00",
    "scheduled_utc": "2026-12-04T23:30:00Z",
@@ -1044,8 +1053,49 @@
    "scheduled_utc": "2026-12-04T12:30:00Z",
    "type": "story"
   },
+  "2026-12-05-c-cinema-plans": {
+   "fetched_utc": "2026-12-05T18:45:45+00:00",
+   "lesson_id": "IBI-L0049",
+   "media_id": "18149489716606695",
+   "metrics": {
+    "comments": 0,
+    "follows": 0,
+    "likes": 0,
+    "profile_visits": 0,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 15
+   },
+   "promo": false,
+   "published_utc": "2026-12-05T13:39:58+00:00",
+   "scheduled_utc": "2026-12-05T13:10:00Z",
+   "type": "carousel"
+  },
+  "2026-12-05-r-cinema-plans": {
+   "fetched_utc": "2026-12-05T18:45:46+00:00",
+   "lesson_id": "IBI-L0050",
+   "media_id": "17919785844500400",
+   "metrics": {
+    "comments": 0,
+    "ig_reels_avg_watch_time": 4055,
+    "ig_reels_video_view_total_time": 68942,
+    "likes": 0,
+    "reach": 16,
+    "reels_skip_rate": 63.2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 24
+   },
+   "promo": false,
+   "published_utc": "2026-12-05T17:39:56+00:00",
+   "scheduled_utc": "2026-12-05T17:35:00Z",
+   "type": "reel"
+  },
   "2026-12-05-s-quiz-volentieri": {
-   "fetched_utc": "2026-12-05T12:53:38+00:00",
+   "fetched_utc": "2026-12-05T18:45:45+00:00",
    "lesson_id": "IBI-L0048",
    "media_id": "17948361075086456",
    "metrics": {},
@@ -1055,5 +1105,5 @@
    "type": "story"
   }
  },
- "updated_utc": "2026-12-05T12:53:38+00:00"
+ "updated_utc": "2026-12-05T18:45:46+00:00"
 }
