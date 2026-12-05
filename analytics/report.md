@@ -1,20 +1,20 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-05T08:59 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-05T12:53 UTC)
 
 Followers: **77**
 
 ## By format (averages per post; previous period in brackets)
-- **reel**: 14 posts · reach 124 · views 139 · saves 1.0 · shares 0.6 · follows 0.0 · score 1.31%  
-  (before: 7 posts · reach 79 · views 88 · saves 0.6 · shares 0.7 · follows 0.0 · score 1.22%)
+- **reel**: 14 posts · reach 125 · views 139 · saves 1.0 · shares 0.6 · follows 0.0 · score 1.3%  
+  (before: 7 posts · reach 79 · views 89 · saves 0.6 · shares 0.7 · follows 0.0 · score 1.21%)
 - **carousel**: 14 posts · reach 6 · views 16 · saves 0.1 · shares 0.1 · follows 0.0 · score 2.68%  
-  (before: 5 posts · reach 7 · views 14 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
+  (before: 5 posts · reach 7 · views 15 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 - **story**: 7 posts · reach 4 · views 5 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
-  (before: 5 posts · reach 0 · views 0 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
+  (before: 6 posts · reach 0 · views 0 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 
 ## By time slot (ET)
 - carousel 08:10: 7 posts · reach 5 · views 16 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - carousel 15:10: 7 posts · reach 7 · views 17 · saves 0.1 · shares 0.1 · follows 0.0 · score 5.36%
 - reel 12:35: 7 posts · reach 128 · views 141 · saves 0.7 · shares 0.6 · follows 0.0 · score 0.99%
-- reel 19:05: 7 posts · reach 121 · views 138 · saves 1.3 · shares 0.7 · follows 0.0 · score 1.62%
+- reel 19:05: 7 posts · reach 122 · views 138 · saves 1.3 · shares 0.7 · follows 0.0 · score 1.62%
 - story 07:30: 7 posts · reach 4 · views 5 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - story 18:30: 3 posts · reach 2 · views 2 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 
@@ -46,7 +46,7 @@ Average: 6.9 s watched
 - 6.8 s of 0 s · skip rate 71.8% · reach 179 · 12:35 · Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro
 - 6.0 s of 0 s · skip rate 72% · reach 128 · 19:05 · Make plans in Italian with 3 short questions: tonight, tomorrow and th
 - 16.0 s of 0 s · skip rate 51.3% · reach 158 · 12:35 · Pope or dad? In Italian, one accent decides. Hear final stress, voiced
-- 8.3 s of 0 s · skip rate 70.3% · reach 111 · 19:05 · Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro
+- 8.1 s of 0 s · skip rate 70.8% · reach 113 · 19:05 · Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro
 - 4.7 s of 0 s · skip rate 70.4% · reach 106 · 12:35 · Tell the time in Italian: one question, three answers. Voiced by Pietr
 
 ## Weakest
