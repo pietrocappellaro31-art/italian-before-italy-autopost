@@ -1797,6 +1797,155 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-05T00:39:13+00:00"
+    },
+    {
+      "id": "2026-12-05-s-quiz-volentieri",
+      "lesson_id": "IBI-L0048",
+      "type": "story",
+      "scheduled_utc": "2026-12-05T12:30:00Z",
+      "media": [
+        "2026-12-05-s-quiz-volentieri.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-05",
+      "asset_hashes": {
+        "2026-12-05-s-quiz-volentieri.jpg": "bc1f8df0866ce7d008b60794dab85546d136c48519b15d5459a26ba54c643dbb"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-05-c-cinema-plans",
+      "lesson_id": "IBI-L0049",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-05T13:10:00Z",
+      "media": [
+        "2026-12-05-c-cinema-plans-01.jpg",
+        "2026-12-05-c-cinema-plans-02.jpg",
+        "2026-12-05-c-cinema-plans-03.jpg",
+        "2026-12-05-c-cinema-plans-04.jpg",
+        "2026-12-05-c-cinema-plans-05.jpg",
+        "2026-12-05-c-cinema-plans-06.jpg",
+        "2026-12-05-c-cinema-plans-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-05-c-cinema-plans.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-05",
+      "asset_hashes": {
+        "2026-12-05-c-cinema-plans-01.jpg": "0e9c1102c2f7c6a66fce7e2c9e81cd26edee1ea98d3e86be668b4b7600da0b2e",
+        "2026-12-05-c-cinema-plans-02.jpg": "583f45ae8eb19f9d7243281a34461c897136e23337ebcdd3f7d933b06fe49f17",
+        "2026-12-05-c-cinema-plans-03.jpg": "2bc5d72d0230f3233b59b992cb56fc91b5c5f522cdc5857da57ecb2572adddaf",
+        "2026-12-05-c-cinema-plans-04.jpg": "07ed5ee8a2245522ec9251aae59eb3a6cbeea2c65b99ed2eb6ed7144d1fc1e20",
+        "2026-12-05-c-cinema-plans-05.jpg": "06fc75ed811ec3688e4db583a9ca8b079b991615309df6486da9bd8e927794ce",
+        "2026-12-05-c-cinema-plans-06.jpg": "91c9ed18f83f3b29246aa7d14ad4ae2d392dade7dfb34e4aaf968bdf521e5aa5",
+        "2026-12-05-c-cinema-plans-07.jpg": "5961db40569d47e2c16725007d9752fb2fcfc4a0ea51d1883ab712243ce5dcb4",
+        "caption": "633a7c8781d72a74ca718921f2a6f011357fdbdab624140f1f5c441fa385740d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-05-r-cinema-plans",
+      "lesson_id": "IBI-L0050",
+      "type": "reel",
+      "scheduled_utc": "2026-12-05T17:35:00Z",
+      "media": [
+        "2026-12-05-r-cinema-plans.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-05-r-cinema-plans.clean.txt",
+      "cover": "2026-12-05-r-cinema-plans-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-05",
+      "asset_hashes": {
+        "2026-12-05-r-cinema-plans.mp4": "11c9345d0024a55d4a0bcce7670b32258c17049d5f85baaed4379cdfdccb5f97",
+        "2026-12-05-r-cinema-plans-cover.jpg": "16dda98b9a120b008610175c9380002ee1efb8645318c8b6ea4ea2ceb1d3148b",
+        "caption": "f62129340a284b7995c9d30c96db9152e76976903e2ff826a79e45aa7c8bb862"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-05-r3-price-quiz",
+      "lesson_id": "IBI-L0051",
+      "type": "reel",
+      "scheduled_utc": "2026-12-05T20:10:00Z",
+      "media": [
+        "2026-12-05-r3-price-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-05-r3-price-quiz.clean.txt",
+      "cover": "2026-12-05-r3-price-quiz-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-05",
+      "asset_hashes": {
+        "2026-12-05-r3-price-quiz.mp4": "f1b0218bfd267c9ab2efe42645c39fbecc27bf184bb7170f99b0944ba5bf9ac9",
+        "2026-12-05-r3-price-quiz-cover.jpg": "15d37c80d8cf08c572e67e2ece5666c19fbeeb1ab714ca476a165f8c92ec948c",
+        "caption": "7211cf116815710bc98e258f45f40b15dd8198df20ef690eb5d13e9684378a5e"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-05-r-sound-quiz",
+      "lesson_id": "IBI-R1205",
+      "type": "reel",
+      "scheduled_utc": "2026-12-06T00:05:00Z",
+      "media": [
+        "2026-12-05-r-sound-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-05-r-sound-quiz.clean.txt",
+      "cover": "2026-12-05-r-sound-quiz-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-05",
+      "asset_hashes": {
+        "2026-12-05-r-sound-quiz.mp4": "03f772424d88601dfd1e8811d9e4dccb84e399b7b6d3ee2352c0a0d431389348",
+        "2026-12-05-r-sound-quiz-cover.jpg": "f412e26fa6b03c6850acaf6bcb29872b85864a41b198a0c5434774db00c0a2dc",
+        "caption": "fb84871ed8b48d1e72f63006c5af5e128df91e8502378a84cfc9c93d254e5739"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
