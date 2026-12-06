@@ -2040,12 +2040,13 @@
       "requires_published": null,
       "cap_exempt": null,
       "promo": false,
-      "status": "approved",
-      "container_id": null,
+      "status": "container_created",
+      "container_id": "17906110413395055",
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 0,
-      "last_error": null
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-06T17:39:01+00:00"
     },
     {
       "id": "2026-12-06-r3-clock-quiz",
