@@ -1951,6 +1951,155 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-06T00:39:06+00:00"
+    },
+    {
+      "id": "2026-12-06-s-quiz-a-presto",
+      "lesson_id": "IBI-L0052",
+      "type": "story",
+      "scheduled_utc": "2026-12-06T12:30:00Z",
+      "media": [
+        "2026-12-06-s-quiz-a-presto.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-06",
+      "asset_hashes": {
+        "2026-12-06-s-quiz-a-presto.jpg": "091586813ccb93026f5a2f5fc46379d818ac88e9f39fbc640508e62ee7a09a74"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-06-c-ways-to-say-goodbye",
+      "lesson_id": "IBI-L0053",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-06T13:10:00Z",
+      "media": [
+        "2026-12-06-c-ways-to-say-goodbye-01.jpg",
+        "2026-12-06-c-ways-to-say-goodbye-02.jpg",
+        "2026-12-06-c-ways-to-say-goodbye-03.jpg",
+        "2026-12-06-c-ways-to-say-goodbye-04.jpg",
+        "2026-12-06-c-ways-to-say-goodbye-05.jpg",
+        "2026-12-06-c-ways-to-say-goodbye-06.jpg",
+        "2026-12-06-c-ways-to-say-goodbye-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-06-c-ways-to-say-goodbye.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-06",
+      "asset_hashes": {
+        "2026-12-06-c-ways-to-say-goodbye-01.jpg": "195dc3f38862b20c9f1c32f5555f0e2cbb77d6afbd3ab184cf37643349eb965c",
+        "2026-12-06-c-ways-to-say-goodbye-02.jpg": "ed818dfd6b019c0aec4f6aaf2be4b9554280eee20bdafa3cdb2390462320daca",
+        "2026-12-06-c-ways-to-say-goodbye-03.jpg": "c9a5fde5448cfc1c7f06eec919f07cc54e66b77586ebc628de0502ca4a9e5386",
+        "2026-12-06-c-ways-to-say-goodbye-04.jpg": "523f7955d370aafb7cb546114de7203d9ac75ee0ee8294c6953082c35fdfcc69",
+        "2026-12-06-c-ways-to-say-goodbye-05.jpg": "658b981826f098b7d1cf1a7e4afb8c788979154d56056efc6d87a27be365a765",
+        "2026-12-06-c-ways-to-say-goodbye-06.jpg": "7c65fa0d58ae5dcf60c7b95b2357de4b5ed9fb156603aa24f2b07cc4a4b31b28",
+        "2026-12-06-c-ways-to-say-goodbye-07.jpg": "a968e3c990c07a2f47ad67be949df02024fe590c75c8443a3ff577e04297c879",
+        "caption": "9b7870e94c2f6d39ae97bf07ecc7670e060b031902190078c3c4a867ff1a0167"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-06-r-ways-to-say-goodbye",
+      "lesson_id": "IBI-L0054",
+      "type": "reel",
+      "scheduled_utc": "2026-12-06T17:35:00Z",
+      "media": [
+        "2026-12-06-r-ways-to-say-goodbye.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-06-r-ways-to-say-goodbye.clean.txt",
+      "cover": "2026-12-06-r-ways-to-say-goodbye-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-06",
+      "asset_hashes": {
+        "2026-12-06-r-ways-to-say-goodbye.mp4": "61185271109c732040c15e5bbb098c1e1bcce5b3b6676377dcceba24d896a185",
+        "2026-12-06-r-ways-to-say-goodbye-cover.jpg": "d136c25fd37604b7f71942d14f299a058f8ff65033226fa35563c03093060784",
+        "caption": "77429a79d4feced5a14a780e88fcd7222762c98d2ced004651e80b99d39dfaf2"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-06-r3-clock-quiz",
+      "lesson_id": "IBI-L0055",
+      "type": "reel",
+      "scheduled_utc": "2026-12-06T20:10:00Z",
+      "media": [
+        "2026-12-06-r3-clock-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-06-r3-clock-quiz.clean.txt",
+      "cover": "2026-12-06-r3-clock-quiz-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-06",
+      "asset_hashes": {
+        "2026-12-06-r3-clock-quiz.mp4": "d54de3e085d0132e15279aa68352fac50d79c0061ecbdca321c45d26bf5c01f4",
+        "2026-12-06-r3-clock-quiz-cover.jpg": "406f537957651bf4af5244c8ec361574a004cceb0b0e2d685579a02ab821e91a",
+        "caption": "e90991306ccdd2aed3903898481eac8a51f65f5efa9c48d793e5fef9f1878620"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-06-r-greetings-recap",
+      "lesson_id": "IBI-R1206",
+      "type": "reel",
+      "scheduled_utc": "2026-12-07T00:05:00Z",
+      "media": [
+        "2026-12-06-r-greetings-recap.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-06-r-greetings-recap.clean.txt",
+      "cover": "2026-12-06-r-greetings-recap-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-06",
+      "asset_hashes": {
+        "2026-12-06-r-greetings-recap.mp4": "84721852fdcc6c4a09f55da78eb79ce7bb676377eecc74a7a7d5a12248f309a1",
+        "2026-12-06-r-greetings-recap-cover.jpg": "054e73dc83816b746122470b696c2fb6059a08063f1bee6d3fddada35d5ea367",
+        "caption": "71264d478db079dd089d0e6786e4e8066f42580f8cd02487f22f95439e985bba"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
