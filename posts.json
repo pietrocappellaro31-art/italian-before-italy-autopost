@@ -2105,6 +2105,181 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-07T00:39:11+00:00"
+    },
+    {
+      "id": "2026-12-07-s-quiz-il-conto",
+      "lesson_id": "IBI-L0056",
+      "type": "story",
+      "scheduled_utc": "2026-12-07T12:30:00Z",
+      "media": [
+        "2026-12-07-s-quiz-il-conto.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-07",
+      "asset_hashes": {
+        "2026-12-07-s-quiz-il-conto.jpg": "3e7515cd851787085d7a8f64be66ea3be1af7bfcfc8cb9af1d62089454dc8c50"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-07-c-paying-the-bill",
+      "lesson_id": "IBI-L0057",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-07T13:10:00Z",
+      "media": [
+        "2026-12-07-c-paying-the-bill-01.jpg",
+        "2026-12-07-c-paying-the-bill-02.jpg",
+        "2026-12-07-c-paying-the-bill-03.jpg",
+        "2026-12-07-c-paying-the-bill-04.jpg",
+        "2026-12-07-c-paying-the-bill-05.jpg",
+        "2026-12-07-c-paying-the-bill-06.jpg",
+        "2026-12-07-c-paying-the-bill-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-07-c-paying-the-bill.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-07",
+      "asset_hashes": {
+        "2026-12-07-c-paying-the-bill-01.jpg": "2546a8223ff8b5cd50f6f03fd0b886cb58c83801a6702596b7da5512d8f0b1c3",
+        "2026-12-07-c-paying-the-bill-02.jpg": "a5488d44efb8b8dbcfcb9338665a3ee79762d600e06dbb2ce6bed0d31bd6e5d2",
+        "2026-12-07-c-paying-the-bill-03.jpg": "f280c8cf357565489dec3787ccb0743da02f870528c028c4216e46d5366c5a89",
+        "2026-12-07-c-paying-the-bill-04.jpg": "a5d7ab9d09745714a4c325f3019e312d1d76b8a4c482597378aba6671eb72246",
+        "2026-12-07-c-paying-the-bill-05.jpg": "f0247afa351fdf9208262822009403a07dc0e6fff113f0db9e8c4f200d057e7b",
+        "2026-12-07-c-paying-the-bill-06.jpg": "a8661f8a12a9d9961c8dafa9f1b7de4ca856cc75fcd35e3d48e5f7ab1e170790",
+        "2026-12-07-c-paying-the-bill-07.jpg": "affdb40334989304cfc48113b41f35bad0b124ba74f3f82efbded2c8dbe18f08",
+        "caption": "65c5e2bdc02c5c66fa39319a468c00cfdb7d034a9e07fee66a05d147f4390549"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-07-r-paying-the-bill",
+      "lesson_id": "IBI-L0058",
+      "type": "reel",
+      "scheduled_utc": "2026-12-07T17:35:00Z",
+      "media": [
+        "2026-12-07-r-paying-the-bill.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-07-r-paying-the-bill.clean.txt",
+      "cover": "2026-12-07-r-paying-the-bill-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-07",
+      "asset_hashes": {
+        "2026-12-07-r-paying-the-bill.mp4": "cb51894221f32853c0ace085ca04987b1d55d70798c9fcff9e279c0f90f0e59b",
+        "2026-12-07-r-paying-the-bill-cover.jpg": "f7007737f3093844f6d37691854fbfcf598b8be27c5f1fe17d15e6d79c3f91eb",
+        "caption": "91c6cfcb77560c16fd16e7072ee9e56e728663e21c5eb7d49fe611f2d4550a45"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-07-r3-directions-quiz",
+      "lesson_id": "IBI-L0059",
+      "type": "reel",
+      "scheduled_utc": "2026-12-07T20:10:00Z",
+      "media": [
+        "2026-12-07-r3-directions-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-07-r3-directions-quiz.clean.txt",
+      "cover": "2026-12-07-r3-directions-quiz-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-07",
+      "asset_hashes": {
+        "2026-12-07-r3-directions-quiz.mp4": "4db44af964e2cde9c884d6c487cb7db94f0725112bebb9d37c045ed5c290564c",
+        "2026-12-07-r3-directions-quiz-cover.jpg": "8ec24b0c8536cf2c8e97c0802664bd551554428ce4fe8b68a4cae50c56a86c8c",
+        "caption": "925f311e87b0a29a3ff5a5a49b017316d9c9c593d0e51f828f47796916781b03"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-07-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-12-07T23:30:00Z",
+      "media": [
+        "2026-12-07-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-07",
+      "asset_hashes": {
+        "2026-12-07-s-book.jpg": "4bc3abbc0949312a4e4b4887981395508163a5a6b3d6d7928de4ab5357133e01"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-07-r-money-ear-test",
+      "lesson_id": "IBI-R1207",
+      "type": "reel",
+      "scheduled_utc": "2026-12-08T00:05:00Z",
+      "media": [
+        "2026-12-07-r-money-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-07-r-money-ear-test.clean.txt",
+      "cover": "2026-12-07-r-money-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-07",
+      "asset_hashes": {
+        "2026-12-07-r-money-ear-test.mp4": "11cd0fb33e1100ce8476adf5c3ac0445c610ff88343782b1da6a7c38b9f462a1",
+        "2026-12-07-r-money-ear-test-cover.jpg": "c1ab0a8f0443cb7de545f34ca695641e6e6d4f2e7e93cf6705694c762237b175",
+        "caption": "57df79e8bc872f72fc087bda050b8b2e8b1febc54cec8073f03265ca9ae9a6b8"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
