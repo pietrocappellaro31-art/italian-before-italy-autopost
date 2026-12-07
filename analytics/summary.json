@@ -1,36 +1,36 @@
 {
- "generated_utc": "2026-12-06T18:42:43+00:00",
+ "generated_utc": "2026-12-07T09:46:27+00:00",
  "days": 7,
- "followers": 88,
- "followers_gained": null,
+ "followers": 90,
+ "followers_gained": 43,
  "by_type": {
   "reel": {
-   "reach": 123.3,
-   "views": 139.0,
+   "reach": 129.4,
+   "views": 146.8,
    "saved": 1.3,
-   "shares": 0.7,
-   "likes": 2.8,
+   "shares": 0.8,
+   "likes": 2.9,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.72,
-   "posts": 15
+   "score_pct": 1.55,
+   "posts": 16
   },
   "carousel": {
-   "reach": 7.6,
-   "views": 23.3,
+   "reach": 8.2,
+   "views": 25.2,
    "saved": 0.1,
    "shares": 0.1,
-   "likes": 0.1,
+   "likes": 0.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.39,
-   "posts": 13
+   "score_pct": 2.36,
+   "posts": 12
   },
   "story": {
-   "reach": 4.6,
-   "views": 6.0,
+   "reach": 5.1,
+   "views": 6.9,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -43,19 +43,19 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 89.3,
-   "views": 102.3,
-   "saved": 0.6,
+   "reach": 90.4,
+   "views": 103.7,
+   "saved": 0.7,
    "shares": 0.7,
-   "likes": 0.7,
+   "likes": 0.6,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.11,
+   "score_pct": 1.2,
    "posts": 9
   },
   "carousel": {
-   "reach": 7.4,
+   "reach": 7.2,
    "views": 15.1,
    "saved": 0.0,
    "shares": 0.0,
@@ -64,7 +64,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 8
+   "posts": 9
   },
   "story": {
    "reach": 0.0,
@@ -81,11 +81,11 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 6.9,
-   "views": 23.9,
+   "reach": 7.3,
+   "views": 24.7,
    "saved": 0.0,
    "shares": 0.0,
-   "likes": 0.0,
+   "likes": 0.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
@@ -93,56 +93,56 @@
    "posts": 7
   },
   "carousel 15:10": {
-   "reach": 8.5,
-   "views": 22.7,
+   "reach": 9.6,
+   "views": 26.0,
    "saved": 0.2,
    "shares": 0.2,
    "likes": 0.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 5.19,
-   "posts": 6
+   "score_pct": 5.67,
+   "posts": 5
   },
   "reel 12:35": {
-   "reach": 116.3,
-   "views": 131.0,
+   "reach": 127.0,
+   "views": 141.4,
    "saved": 0.7,
-   "shares": 0.7,
+   "shares": 0.9,
    "likes": 3.4,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.69,
+   "score_pct": 1.28,
    "posts": 7
   },
   "reel 15:10": {
-   "reach": 109.0,
-   "views": 126.0,
-   "saved": 1.0,
-   "shares": 0.0,
-   "likes": 0.0,
+   "reach": 126.5,
+   "views": 152.0,
+   "saved": 1.5,
+   "shares": 0.5,
+   "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.92,
-   "posts": 1
+   "score_pct": 1.5,
+   "posts": 2
   },
   "reel 19:05": {
-   "reach": 132.3,
-   "views": 148.9,
+   "reach": 132.7,
+   "views": 150.7,
    "saved": 1.9,
    "shares": 0.7,
-   "likes": 2.6,
+   "likes": 2.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.87,
+   "score_pct": 1.84,
    "posts": 7
   },
   "story 07:30": {
-   "reach": 4.6,
-   "views": 6.0,
+   "reach": 5.1,
+   "views": 6.9,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -175,29 +175,34 @@
   {
    "id": "2026-12-04-c-formal-or-informal",
    "title": "Formal or informal? Pick the right how are you and excuse me in Italian.",
-   "score_pct": 11.11,
-   "reach": 9
-  },
-  {
-   "id": "2026-12-06-r-ways-to-say-goodbye",
-   "title": "Formal or friendly? 4 ways to say goodbye in Italian, voiced by Pietro, a native speaker.",
-   "score_pct": 5.0,
-   "reach": 20
+   "score_pct": 8.33,
+   "reach": 12
   },
   {
    "id": "2026-12-05-r-sound-quiz",
    "title": "Can you hear it? 3 quick Italian sound quizzes, voiced by Pietro, a native speaker.",
-   "score_pct": 3.09,
-   "reach": 162
+   "score_pct": 2.66,
+   "reach": 188
   },
   {
    "id": "2026-12-04-r-formal-or-informal",
    "title": "Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro, a native speaker.",
    "score_pct": 2.4,
    "reach": 125
+  },
+  {
+   "id": "2026-12-03-r-making-plans",
+   "title": "Make plans in Italian with 3 short questions: tonight, tomorrow and the time. Voiced by Pi",
+   "score_pct": 2.33,
+   "reach": 129
   }
  ],
  "top_by_reach": [
+  {
+   "id": "2026-12-05-r-sound-quiz",
+   "title": "Can you hear it? 3 quick Italian sound quizzes, voiced by Pietro, a native speaker.",
+   "reach": 188
+  },
   {
    "id": "2026-12-02-r-gn-and-gli",
    "title": "Can you say gnocchi like an Italian? Hear GN and GLI, voiced by Pietro, a native speaker.",
@@ -209,28 +214,17 @@
    "reach": 162
   },
   {
-   "id": "2026-12-05-r-sound-quiz",
-   "title": "Can you hear it? 3 quick Italian sound quizzes, voiced by Pietro, a native speaker.",
-   "reach": 162
-  },
-  {
    "id": "2026-12-03-r-pope-or-dad",
    "title": "Pope or dad? In Italian, one accent decides. Hear final stress, voiced by Pietro, a native",
    "reach": 159
   },
   {
-   "id": "2026-11-30-r-left-right-straight",
-   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
-   "reach": 131
+   "id": "2026-12-06-r3-clock-quiz",
+   "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
+   "reach": 143
   }
  ],
  "bottom_by_score": [
-  {
-   "id": "2026-11-29-c-train-ticket-words",
-   "title": "Buying a train ticket in Italy? The words you need, from the ticket office to the platform",
-   "score_pct": 0.0,
-   "reach": 6
-  },
   {
    "id": "2026-11-30-c-excuse-me-three-ways",
    "title": "Mi scusi, scusa or permesso? Three ways to say excuse me in Italian, and when to use each.",
@@ -241,17 +235,16 @@
    "id": "2026-11-30-c-left-right-straight",
    "title": "Left, right, straight on: the Italian words you'll hear when you ask for directions.",
    "score_pct": 0.0,
-   "reach": 8
+   "reach": 9
+  },
+  {
+   "id": "2026-12-01-c-cafe-quiz",
+   "title": "Can you order at an Italian bar? 5 lines you'll hear and say at the counter, plus a quick ",
+   "score_pct": 0.0,
+   "reach": 11
   }
  ],
  "account_daily": {
-  "2026-11-30": {
-   "accounts_engaged": 3,
-   "profile_views": 19,
-   "reach": 223,
-   "total_interactions": 4,
-   "website_clicks": 0
-  },
   "2026-12-01": {
    "accounts_engaged": 8,
    "profile_views": 21,
@@ -293,19 +286,16 @@
    "reach": 397,
    "total_interactions": 24,
    "website_clicks": 1
+  },
+  "2026-12-07": {
+   "accounts_engaged": 12,
+   "profile_views": 30,
+   "reach": 385,
+   "total_interactions": 17,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
-  {
-   "id": "2026-11-29-r-train-ticket-dialogue",
-   "title": "Buy a train ticket in Italy, in 5 lines. Both parts voiced by Pietro, a native speaker.",
-   "slot": "19:05",
-   "seconds": 0,
-   "avg_watch_s": 5.9,
-   "pct_watched": null,
-   "skip_rate": 68.1,
-   "reach": 117
-  },
   {
    "id": "2026-11-30-r-excuse-me-three-ways",
    "title": "3 ways to say excuse me in Italian, and when to use each one. Voiced by Pietro, a native s",
@@ -381,9 +371,9 @@
    "title": "Pope or dad? In Italian, one accent decides. Hear final stress, voiced by Pietro, a native",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 16.0,
+   "avg_watch_s": 15.9,
    "pct_watched": null,
-   "skip_rate": 51.6,
+   "skip_rate": 51.9,
    "reach": 159
   },
   {
@@ -393,7 +383,7 @@
    "seconds": 0,
    "avg_watch_s": 7.8,
    "pct_watched": null,
-   "skip_rate": 72.6,
+   "skip_rate": 72.8,
    "reach": 125
   },
   {
@@ -403,7 +393,7 @@
    "seconds": 0,
    "avg_watch_s": 4.7,
    "pct_watched": null,
-   "skip_rate": 70.6,
+   "skip_rate": 70.9,
    "reach": 108
   },
   {
@@ -411,9 +401,9 @@
    "title": "Can you follow this Italian plan? 4 lines, from free time to the cinema. Both parts voiced",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.7,
+   "avg_watch_s": 4.8,
    "pct_watched": null,
-   "skip_rate": 75.2,
+   "skip_rate": 74.5,
    "reach": 101
   },
   {
@@ -421,30 +411,50 @@
    "title": "Can you hear it? 3 quick Italian sound quizzes, voiced by Pietro, a native speaker.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 7.7,
+   "avg_watch_s": 7.6,
    "pct_watched": null,
-   "skip_rate": 66.1,
-   "reach": 162
+   "skip_rate": 67.4,
+   "reach": 188
   },
   {
    "id": "2026-12-05-r3-price-quiz",
    "title": "Quant'\u00e8 or Com'\u00e8? Only one asks for the total at the till. Did you get it right?",
    "slot": "15:10",
    "seconds": 0,
-   "avg_watch_s": 4.7,
+   "avg_watch_s": 4.9,
    "pct_watched": null,
-   "skip_rate": 65.2,
-   "reach": 109
+   "skip_rate": 64.6,
+   "reach": 110
+  },
+  {
+   "id": "2026-12-06-r-greetings-recap",
+   "title": "Can you understand a first chat in Italian? 3 quick quizzes, voiced by Pietro, a native sp",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 7.2,
+   "pct_watched": null,
+   "skip_rate": 61.9,
+   "reach": 94
   },
   {
    "id": "2026-12-06-r-ways-to-say-goodbye",
    "title": "Formal or friendly? 4 ways to say goodbye in Italian, voiced by Pietro, a native speaker.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 3.9,
+   "avg_watch_s": 4.4,
    "pct_watched": null,
-   "skip_rate": 47.4,
-   "reach": 20
+   "skip_rate": 81.4,
+   "reach": 95
+  },
+  {
+   "id": "2026-12-06-r3-clock-quiz",
+   "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
+   "slot": "15:10",
+   "seconds": 0,
+   "avg_watch_s": 6.8,
+   "pct_watched": null,
+   "skip_rate": 63.3,
+   "reach": 143
   }
  ]
 }
