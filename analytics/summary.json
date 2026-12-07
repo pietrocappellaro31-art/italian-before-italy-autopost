@@ -1,36 +1,36 @@
 {
- "generated_utc": "2026-12-07T12:53:38+00:00",
+ "generated_utc": "2026-12-07T23:48:40+00:00",
  "days": 7,
- "followers": 92,
- "followers_gained": 45,
+ "followers": 99,
+ "followers_gained": 52,
  "by_type": {
   "reel": {
-   "reach": 130.7,
-   "views": 148.0,
-   "saved": 1.4,
-   "shares": 0.8,
-   "likes": 3.0,
+   "reach": 126.9,
+   "views": 143.2,
+   "saved": 1.3,
+   "shares": 0.6,
+   "likes": 2.8,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.57,
-   "posts": 16
+   "score_pct": 1.48,
+   "posts": 17
   },
   "carousel": {
-   "reach": 8.3,
-   "views": 25.5,
+   "reach": 7.9,
+   "views": 24.5,
    "saved": 0.1,
    "shares": 0.1,
    "likes": 0.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.36,
-   "posts": 12
+   "score_pct": 2.58,
+   "posts": 11
   },
   "story": {
-   "reach": 5.3,
-   "views": 7.0,
+   "reach": 6.4,
+   "views": 8.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -43,20 +43,20 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 90.4,
-   "views": 103.7,
+   "reach": 98.9,
+   "views": 113.8,
    "saved": 0.7,
-   "shares": 0.7,
-   "likes": 0.6,
+   "shares": 0.9,
+   "likes": 1.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.2,
+   "score_pct": 1.37,
    "posts": 9
   },
   "carousel": {
-   "reach": 7.2,
-   "views": 15.1,
+   "reach": 7.5,
+   "views": 17.2,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -64,7 +64,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 9
+   "posts": 10
   },
   "story": {
    "reach": 0.0,
@@ -82,7 +82,7 @@
  "by_slot": {
   "carousel 08:10": {
    "reach": 7.3,
-   "views": 24.7,
+   "views": 24.1,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.1,
@@ -93,44 +93,44 @@
    "posts": 7
   },
   "carousel 15:10": {
-   "reach": 9.8,
-   "views": 26.6,
+   "reach": 9.0,
+   "views": 25.2,
    "saved": 0.2,
    "shares": 0.2,
    "likes": 0.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 5.67,
-   "posts": 5
+   "score_pct": 7.08,
+   "posts": 4
   },
   "reel 12:35": {
-   "reach": 127.3,
-   "views": 141.7,
+   "reach": 124.4,
+   "views": 138.1,
    "saved": 0.7,
-   "shares": 0.9,
-   "likes": 3.4,
+   "shares": 0.6,
+   "likes": 3.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.27,
+   "score_pct": 1.05,
    "posts": 7
   },
   "reel 15:10": {
-   "reach": 133.5,
-   "views": 160.5,
-   "saved": 2.0,
-   "shares": 0.5,
-   "likes": 2.5,
+   "reach": 116.7,
+   "views": 136.0,
+   "saved": 1.3,
+   "shares": 0.7,
+   "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.73,
-   "posts": 2
+   "score_pct": 1.67,
+   "posts": 3
   },
   "reel 19:05": {
-   "reach": 133.3,
-   "views": 150.7,
+   "reach": 133.9,
+   "views": 151.3,
    "saved": 1.9,
    "shares": 0.7,
    "likes": 2.7,
@@ -141,8 +141,8 @@
    "posts": 7
   },
   "story 07:30": {
-   "reach": 5.3,
-   "views": 7.0,
+   "reach": 6.4,
+   "views": 8.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -153,8 +153,8 @@
    "posts": 7
   },
   "story 18:30": {
-   "reach": 3.7,
-   "views": 4.7,
+   "reach": 1.7,
+   "views": 2.7,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -185,19 +185,24 @@
    "reach": 188
   },
   {
-   "id": "2026-12-06-r3-clock-quiz",
-   "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
-   "score_pct": 2.55,
-   "reach": 157
-  },
-  {
    "id": "2026-12-04-r-formal-or-informal",
    "title": "Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro, a native speaker.",
    "score_pct": 2.4,
    "reach": 125
+  },
+  {
+   "id": "2026-12-03-r-making-plans",
+   "title": "Make plans in Italian with 3 short questions: tonight, tomorrow and the time. Voiced by Pi",
+   "score_pct": 2.33,
+   "reach": 129
   }
  ],
  "top_by_reach": [
+  {
+   "id": "2026-12-06-r3-clock-quiz",
+   "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
+   "reach": 190
+  },
   {
    "id": "2026-12-05-r-sound-quiz",
    "title": "Can you hear it? 3 quick Italian sound quizzes, voiced by Pietro, a native speaker.",
@@ -211,37 +216,32 @@
   {
    "id": "2026-12-01-r-cafe-quiz",
    "title": "Caf\u00e9 quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native ",
-   "reach": 162
+   "reach": 163
   },
   {
    "id": "2026-12-03-r-pope-or-dad",
    "title": "Pope or dad? In Italian, one accent decides. Hear final stress, voiced by Pietro, a native",
    "reach": 159
-  },
-  {
-   "id": "2026-12-06-r3-clock-quiz",
-   "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
-   "reach": 157
   }
  ],
  "bottom_by_score": [
-  {
-   "id": "2026-11-30-c-excuse-me-three-ways",
-   "title": "Mi scusi, scusa or permesso? Three ways to say excuse me in Italian, and when to use each.",
-   "score_pct": 0.0,
-   "reach": 13
-  },
-  {
-   "id": "2026-11-30-c-left-right-straight",
-   "title": "Left, right, straight on: the Italian words you'll hear when you ask for directions.",
-   "score_pct": 0.0,
-   "reach": 9
-  },
   {
    "id": "2026-12-01-c-cafe-quiz",
    "title": "Can you order at an Italian bar? 5 lines you'll hear and say at the counter, plus a quick ",
    "score_pct": 0.0,
    "reach": 11
+  },
+  {
+   "id": "2026-12-01-c-pharmacy-nearby",
+   "title": "Need a pharmacy in Italy? Ask for one in 6 words, and understand the answer.",
+   "score_pct": 0.0,
+   "reach": 9
+  },
+  {
+   "id": "2026-12-02-c-getting-around-recap",
+   "title": "Lost in Italy? Test yourself with 6 phrases to ask the way and follow the answer.",
+   "score_pct": 0.0,
+   "reach": 8
   }
  ],
  "account_daily": {
@@ -288,10 +288,10 @@
    "website_clicks": 1
   },
   "2026-12-07": {
-   "accounts_engaged": 12,
-   "profile_views": 35,
-   "reach": 406,
-   "total_interactions": 19,
+   "accounts_engaged": 16,
+   "profile_views": 46,
+   "reach": 563,
+   "total_interactions": 25,
    "website_clicks": 0
   }
  },
@@ -307,24 +307,14 @@
    "reach": 112
   },
   {
-   "id": "2026-11-30-r-left-right-straight",
-   "title": "Can you follow Italian directions? Left, right and straight on in 4 short lines. Voiced by",
-   "slot": "12:35",
-   "seconds": 0,
-   "avg_watch_s": 6.2,
-   "pct_watched": null,
-   "skip_rate": 80.6,
-   "reach": 131
-  },
-  {
    "id": "2026-12-01-r-cafe-quiz",
    "title": "Caf\u00e9 quiz: can you understand these 3 lines at an Italian bar? Voiced by Pietro, a native ",
    "slot": "19:05",
    "seconds": 0,
    "avg_watch_s": 9.5,
    "pct_watched": null,
-   "skip_rate": 66.9,
-   "reach": 162
+   "skip_rate": 66.5,
+   "reach": 163
   },
   {
    "id": "2026-12-01-r-pharmacy-dialogue",
@@ -403,8 +393,8 @@
    "seconds": 0,
    "avg_watch_s": 4.8,
    "pct_watched": null,
-   "skip_rate": 74.5,
-   "reach": 101
+   "skip_rate": 74.8,
+   "reach": 102
   },
   {
    "id": "2026-12-05-r-sound-quiz",
@@ -431,10 +421,10 @@
    "title": "Can you understand a first chat in Italian? 3 quick quizzes, voiced by Pietro, a native sp",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 7.1,
+   "avg_watch_s": 6.9,
    "pct_watched": null,
-   "skip_rate": 63.8,
-   "reach": 98
+   "skip_rate": 64.8,
+   "reach": 101
   },
   {
    "id": "2026-12-06-r-ways-to-say-goodbye",
@@ -453,8 +443,28 @@
    "seconds": 0,
    "avg_watch_s": 7.1,
    "pct_watched": null,
-   "skip_rate": 63.4,
-   "reach": 157
+   "skip_rate": 61.7,
+   "reach": 190
+  },
+  {
+   "id": "2026-12-07-r-paying-the-bill",
+   "title": "Can you ask for the bill in Italian? 3 lines for the end of a meal, voiced by Pietro, a na",
+   "slot": "12:35",
+   "seconds": 0,
+   "avg_watch_s": 6.4,
+   "pct_watched": null,
+   "skip_rate": 60.4,
+   "reach": 110
+  },
+  {
+   "id": "2026-12-07-r3-directions-quiz",
+   "title": "A sinistra: left or right? Take the directions quiz and check your answer.",
+   "slot": "15:10",
+   "seconds": 0,
+   "avg_watch_s": 3.8,
+   "pct_watched": null,
+   "skip_rate": 72.5,
+   "reach": 50
   }
  ]
 }
