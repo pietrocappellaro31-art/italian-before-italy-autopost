@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-07T11:44:24+00:00",
+ "generated_utc": "2026-12-07T12:53:38+00:00",
  "days": 7,
- "followers": 90,
- "followers_gained": 43,
+ "followers": 92,
+ "followers_gained": 45,
  "by_type": {
   "reel": {
-   "reach": 130.4,
-   "views": 147.7,
+   "reach": 130.7,
+   "views": 148.0,
    "saved": 1.4,
    "shares": 0.8,
    "likes": 3.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.58,
+   "score_pct": 1.57,
    "posts": 16
   },
   "carousel": {
-   "reach": 8.2,
+   "reach": 8.3,
    "views": 25.5,
    "saved": 0.1,
    "shares": 0.1,
@@ -93,7 +93,7 @@
    "posts": 7
   },
   "carousel 15:10": {
-   "reach": 9.6,
+   "reach": 9.8,
    "views": 26.6,
    "saved": 0.2,
    "shares": 0.2,
@@ -105,27 +105,27 @@
    "posts": 5
   },
   "reel 12:35": {
-   "reach": 127.1,
-   "views": 141.6,
+   "reach": 127.3,
+   "views": 141.7,
    "saved": 0.7,
    "shares": 0.9,
    "likes": 3.4,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.28,
+   "score_pct": 1.27,
    "posts": 7
   },
   "reel 15:10": {
-   "reach": 131.5,
-   "views": 158.5,
+   "reach": 133.5,
+   "views": 160.5,
    "saved": 2.0,
    "shares": 0.5,
    "likes": 2.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.76,
+   "score_pct": 1.73,
    "posts": 2
   },
   "reel 19:05": {
@@ -187,8 +187,8 @@
   {
    "id": "2026-12-06-r3-clock-quiz",
    "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
-   "score_pct": 2.61,
-   "reach": 153
+   "score_pct": 2.55,
+   "reach": 157
   },
   {
    "id": "2026-12-04-r-formal-or-informal",
@@ -221,7 +221,7 @@
   {
    "id": "2026-12-06-r3-clock-quiz",
    "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
-   "reach": 153
+   "reach": 157
   }
  ],
  "bottom_by_score": [
@@ -229,7 +229,7 @@
    "id": "2026-11-30-c-excuse-me-three-ways",
    "title": "Mi scusi, scusa or permesso? Three ways to say excuse me in Italian, and when to use each.",
    "score_pct": 0.0,
-   "reach": 12
+   "reach": 13
   },
   {
    "id": "2026-11-30-c-left-right-straight",
@@ -289,8 +289,8 @@
   },
   "2026-12-07": {
    "accounts_engaged": 12,
-   "profile_views": 32,
-   "reach": 397,
+   "profile_views": 35,
+   "reach": 406,
    "total_interactions": 19,
    "website_clicks": 0
   }
@@ -443,18 +443,18 @@
    "seconds": 0,
    "avg_watch_s": 4.4,
    "pct_watched": null,
-   "skip_rate": 81.6,
-   "reach": 96
+   "skip_rate": 81.7,
+   "reach": 97
   },
   {
    "id": "2026-12-06-r3-clock-quiz",
    "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
    "slot": "15:10",
    "seconds": 0,
-   "avg_watch_s": 7.0,
+   "avg_watch_s": 7.1,
    "pct_watched": null,
-   "skip_rate": 62.1,
-   "reach": 153
+   "skip_rate": 63.4,
+   "reach": 157
   }
  ]
 }
