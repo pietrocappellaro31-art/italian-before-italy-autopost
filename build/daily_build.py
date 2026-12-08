@@ -62,7 +62,7 @@ def lint_caption(text):
 EPOCH = "2026-11-22"
 CYCLE = ["blue", "white", "cream"]          # grid colour rotation, post after post (owner 26 Nov 2026)
 BEAT_MOODS = ["pop", "bounce", "lofi"]      # upbeat original music, rotated by day
-BOOK_VO = "Want to speak like this? Book an intro session with Pietro. Link in bio."   # voice.py makes "Pietro" audible
+BOOK_VO = "Book an intro session with Pietro. Link in bio."   # voice.py makes "Pietro" audible
 BOOK_CAPTION = "Book an intro session with Pietro: link in bio."
 
 
@@ -185,7 +185,12 @@ def lint_reel_standard(r):
         problems.append("Reel must start with a hook and end with a cta")
     hook = beats[0] if beats else {}
     if "Pietro" not in (hook.get("sub", "") + hook.get("vo", "")):
-        problems.append("hook must name the voice: 'Pietro, a native speaker' (sub or vo)")
+        problems.append("hook must name the voice: 'Pietro, a native speaker' (in the hook sub)")
+    # owner 7 Dec 2026: cold open (Pietro's Italian at second zero), then straight into a quiz
+    if not hook.get("clip"):
+        problems.append("cold open: the hook must play one of Pietro's clips from second zero (hook 'clip')")
+    if len(beats) > 1 and beats[1]["kind"] != "quiz":
+        problems.append("the beat after the hook must be a quiz (challenge first, then the answer and the meaning)")
     if "Pietro" not in r.get("caption", ""):
         problems.append("Reel caption must say it is voiced by Pietro, a native speaker")
     for i, b in enumerate(beats):
@@ -196,7 +201,7 @@ def lint_reel_standard(r):
                 problems.append(f"beat {i}: unknown picture '{nm}'")
         if b.get("option_icons") and len(b["option_icons"]) != len(b.get("options", [])):
             problems.append(f"beat {i}: option_icons must match options")
-        if b["kind"] in ("hook", "quiz", "turn", "cta") and not b.get("vo"):
+        if b["kind"] in ("quiz", "turn", "cta") and not b.get("vo"):
             problems.append(f"beat {i} ({b['kind']}) has no English narration (vo)")
         if b.get("vo"):
             try:
@@ -209,10 +214,8 @@ def lint_reel_standard(r):
         problems.append("Reel needs at least one quiz")
     if len(hook.get("title", "")) > 60:
         problems.append("hook title over 60 characters: make it punchier")
-    if len(hook.get("vo", "").split()) > HOOK_VO_WORDS:        # owner 3 Dec 2026: viewers leave after ~5 s
-        problems.append(f"hook narration over {HOOK_VO_WORDS} words: the first Italian must come within ~3 seconds")
-    if len(beats) > 1 and not beats[1].get("clip") and beats[1]["kind"] != "pair":
-        problems.append("the beat after the hook must play Pietro's voice (listen, quiz or pair with a clip)")
+    if hook.get("vo"):
+        problems.append("cold open: no narration on the hook (the title and Pietro's voice do the work)")
     if beats and beats[-1].get("book") and BOOK_CAPTION.lower() not in r.get("caption", "").lower():
         problems.append(f"booking Reel: caption must include '{BOOK_CAPTION}'")
     return problems
@@ -220,15 +223,20 @@ def lint_reel_standard(r):
 
 COMMENT_WORDS = ("comment",)
 HOOK_VO_WORDS = 12
-MAX_REEL_SECONDS = 38          # owner 3 Dec 2026: average watch time is ~5 s of 40 s; shorter Reels, target 25-35 s
-SLIDE_SECONDS = {"phrase": 3.6, "compare": 4.6, "quiz": 4.6, "answer": 3.4}
+MAX_REEL_SECONDS = 24          # owner 7 Dec 2026: skip rate 60-80%, ~6 s watched; short quiz Reels, target 15-20 s
+SHARE_LINE = "send this to"    # owner 7 Dec 2026: every Reel caption asks for a share
+SLIDE_SECONDS = {"phrase": 3.0, "compare": 3.8, "quiz": 4.0, "answer": 2.8}
 
 
 def lint_engagement(caption, kind):
-    """Owner 3 Dec 2026: every Reel and carousel caption asks for a comment (comments push reach)."""
+    """Owner 3 Dec 2026: every Reel and carousel caption asks for a comment; 7 Dec: every Reel asks for a share."""
+    problems = []
     if not any(w in caption.lower() for w in COMMENT_WORDS):
-        return [f"{kind} caption must ask for a comment (e.g. 'Write your answer in the comments: A or B?')"]
-    return []
+        problems.append(f"{kind} caption must ask for a comment (e.g. 'Write your answer in the comments: A or B?')")
+    if kind.startswith("reel") or kind == "carousel2":
+        if SHARE_LINE not in caption.lower():
+            problems.append(f"{kind} caption must ask for a share (e.g. 'Send this to the friend you're going to Italy with.')")
+    return problems
 
 
 def slide_reel_beats(c, files, media, hp, date):
@@ -238,7 +246,7 @@ def slide_reel_beats(c, files, media, hp, date):
     beans = "beans" if scenes_food(spec) else "letters"
     cover = next((s for s in slides if s["kind"] == "cover"), {})
     beats = [{"kind": "hook", "series": spec["series"], "title": hook["title"], "hl": hook["hl"],
-              "seconds": 2.4, "vo": hook["vo"], "pics": cover.get("pics", [])[:3], "particles": beans,
+              "seconds": 1.8, "vo": hook["vo"], "pics": cover.get("pics", [])[:3], "particles": beans,
               "seed": int(date[-2:]), "theme": hp["carousel2"], "mood": hp["mood3"], "flag": hp["flag3"],
               "pietro": True}]
     for k in ("cover", "sub", "backdrop"):
@@ -256,7 +264,7 @@ def slide_reel_beats(c, files, media, hp, date):
             b["vo"] = s["vo"]
         beats.append(b)
     any_vo = any(b.get("vo") for b in beats)
-    beats.append({"kind": "cta", "book": True, "vo": BOOK_VO, "seconds": 3.6, "particles": beans,
+    beats.append({"kind": "cta", "book": True, "vo": BOOK_VO, "seconds": 3.0, "particles": beans,
                   "credit": "English narration: AI voice" if any_vo else ""})
     return beats
 
@@ -276,6 +284,8 @@ def lint_slide_reel(c):
             problems.append(f"carousel2 needs hook.{k} (it becomes the 15:10 slide Reel)")
     if len(hook.get("title", "")) > 60:
         problems.append("slide Reel hook title over 60 characters")
+    if len(hook.get("vo", "").split()) > 8:
+        problems.append("slide Reel hook narration over 8 words: get to the first slide fast")
     vos = [hook.get("vo", "")] + [s.get("vo", "") for s in c["spec"]["slides"]]
     for v in filter(None, vos):
         try:

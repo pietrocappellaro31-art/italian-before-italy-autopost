@@ -520,7 +520,10 @@ def draw_beat(beat, t, dur, idx, n, level, img):
             bd = scenes.backdrop(BACKDROP, W, 700)
             img.paste(bd, (0, max(int(pics_y + 230), H - 760)), bd)
         if PIETRO_ON:
-            draw_pietro(img, t, 0.0, "hook", W // 2, H + 40, 820, enter=0.45)
+            if beat.get("clip"):                        # cold open: he is already speaking at frame 0
+                draw_pietro(img, t, level, "listen", W // 2, H + 40, 820, enter=0.0)
+            else:
+                draw_pietro(img, t, 0.0, "hook", W // 2, H + 40, 820, enter=0.45)
         if t > 0.3:
             sound_pill(img, t, dark, (pics_y + 150) if PIETRO_ON else 1440)
         if beat.get("art") == "cup":
@@ -700,6 +703,8 @@ def draw_beat(beat, t, dur, idx, n, level, img):
             bd = scenes.backdrop(BACKDROP, W, 700)
             img.paste(bd, (0, H - 620), bd)
         arch(d, W // 2, 700 if book else 760, 110, t / 0.9, hfg)
+        if beat.get("share", True):                     # owner 7 Dec 2026: shares reach non-followers
+            sticker(img, "Send this to your travel buddy", W // 2, 470, (t - 0.15) / 0.4, angle=-3, size=48)
         y = 880 if not book else 820
         text = beat.get("text") if not book else BOOK_TEXT
         if t > 0.4:
@@ -796,7 +801,10 @@ def main(argv):
                                            "default=nw=1:nk=1", vo_path], capture_output=True, text=True).stdout)
         if b["kind"] == "cta":
             b["_ai_vo"] = any_vo
-        lead = (0.3 + (vo_dur + 0.25 if vo_path else 0.0)) if b.get("clip") else 0.0
+        cold = b["kind"] == "hook" and b.get("clip")       # owner 7 Dec 2026: cold open, Italian at second zero
+        if cold and vo_path:
+            vo_path, vo_dur = None, 0.0
+        lead = (0.12 if cold else 0.3 + (vo_dur + 0.25 if vo_path else 0.0)) if b.get("clip") else 0.0
         env, cd = (clip_env(clip_path(clips, b['clip'])) if b.get("clip") else (None, 0.0))
         dur = lead + cd + b.get("hold", 0.8) if b.get("clip") else max(b["seconds"], vo_dur + 0.6)
         if b["kind"] == "quiz":
