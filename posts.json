@@ -2286,6 +2286,155 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-08T00:39:04+00:00"
+    },
+    {
+      "id": "2026-12-08-s-quiz-prenotare",
+      "lesson_id": "IBI-L0060",
+      "type": "story",
+      "scheduled_utc": "2026-12-08T12:30:00Z",
+      "media": [
+        "2026-12-08-s-quiz-prenotare.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-08",
+      "asset_hashes": {
+        "2026-12-08-s-quiz-prenotare.jpg": "1376323bdaa640af636e345c0f4b5b2ddc7c50830d3fb0c5dd7b16cd22e4c4f7"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-08-c-booking-a-table",
+      "lesson_id": "IBI-L0061",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-08T13:10:00Z",
+      "media": [
+        "2026-12-08-c-booking-a-table-01.jpg",
+        "2026-12-08-c-booking-a-table-02.jpg",
+        "2026-12-08-c-booking-a-table-03.jpg",
+        "2026-12-08-c-booking-a-table-04.jpg",
+        "2026-12-08-c-booking-a-table-05.jpg",
+        "2026-12-08-c-booking-a-table-06.jpg",
+        "2026-12-08-c-booking-a-table-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-08-c-booking-a-table.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-08",
+      "asset_hashes": {
+        "2026-12-08-c-booking-a-table-01.jpg": "b5d2b5bbe7c887ca0d0d074f7ae1cbff9c06a163a4566575fba561ffd04c9bfb",
+        "2026-12-08-c-booking-a-table-02.jpg": "7a7c99da3094aac946591729626b1a34cf2c4ae101e82d401cd62b9a23b1742d",
+        "2026-12-08-c-booking-a-table-03.jpg": "3483673e874c398cd96aa5705eb0570870e409a2c8dc4c51504e4e52c1969775",
+        "2026-12-08-c-booking-a-table-04.jpg": "140377ac85f31dfcd4dbd21b539707379231f41d2524173c72339767bc8751be",
+        "2026-12-08-c-booking-a-table-05.jpg": "485c5027fd466db8a9da50e084f161e6ea5435872ea9d468ffbf65b95a89fbc2",
+        "2026-12-08-c-booking-a-table-06.jpg": "63386362c805233b09747d314f76b8aa34fbcea658dff0780dc0e028cfd47b05",
+        "2026-12-08-c-booking-a-table-07.jpg": "b8634e9f8a4e4387e3db87eb1440e4e1d050730a65541ae43e0af8027b16af35",
+        "caption": "e8577347bccf95575dfc4d9fe1bd347e5be12f2dae2426a61f7fdfb2c193f10f"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-08-r-booking-christmas-eve",
+      "lesson_id": "IBI-L0062",
+      "type": "reel",
+      "scheduled_utc": "2026-12-08T17:35:00Z",
+      "media": [
+        "2026-12-08-r-booking-christmas-eve.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-08-r-booking-christmas-eve.clean.txt",
+      "cover": "2026-12-08-r-booking-christmas-eve-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-08",
+      "asset_hashes": {
+        "2026-12-08-r-booking-christmas-eve.mp4": "02093d16645b60c2ee0ea6e58504086c41ba5e6742fa4892a3e9ab80fef14622",
+        "2026-12-08-r-booking-christmas-eve-cover.jpg": "399795da472dcb11c9ce803cba832d4828c5ec37fb1b8eaa8b931904177f33c4",
+        "caption": "5cf2a12c974a312d5bcebe57f01eca0d7fbf83b61347728e319e041870e25065"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-08-r3-train-ticket-quiz",
+      "lesson_id": "IBI-L0063",
+      "type": "reel",
+      "scheduled_utc": "2026-12-08T20:10:00Z",
+      "media": [
+        "2026-12-08-r3-train-ticket-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-08-r3-train-ticket-quiz.clean.txt",
+      "cover": "2026-12-08-r3-train-ticket-quiz-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-08",
+      "asset_hashes": {
+        "2026-12-08-r3-train-ticket-quiz.mp4": "ac45cc51b537ea53c910f54944a7847a8e5201f7c016076fe56d7680ce287200",
+        "2026-12-08-r3-train-ticket-quiz-cover.jpg": "38d5ec89aff18c68eb6de78a865bcf669a2b2e36b585ed6e9bd41b5b1cf936ef",
+        "caption": "e6e22cd9e6b617e85a6a1b5d055b6f24320d58969b920ed2b24f1cf0596bf456"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-08-r-pharmacy-directions-quiz",
+      "lesson_id": "IBI-R1208",
+      "type": "reel",
+      "scheduled_utc": "2026-12-09T00:05:00Z",
+      "media": [
+        "2026-12-08-r-pharmacy-directions-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-08-r-pharmacy-directions-quiz.clean.txt",
+      "cover": "2026-12-08-r-pharmacy-directions-quiz-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-08",
+      "asset_hashes": {
+        "2026-12-08-r-pharmacy-directions-quiz.mp4": "68bc5c18e86ba9ee3e2b81a72bf6a8acbbfa514b6930e91d7a123fc5bb6d4c66",
+        "2026-12-08-r-pharmacy-directions-quiz-cover.jpg": "60ea5a73ac2b160ae9acf1abd7edcfe36041c4e4d9a54d894ad54d7a64821161",
+        "caption": "581393065e621a856b86058640a14b68c79ad2d06f9180dfc25f6085d6a68236"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
