@@ -2379,9 +2379,9 @@
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "caption text does not match its approved hash",
-      "last_attempt_utc": "2026-12-08T17:39:14+00:00"
+      "last_attempt_utc": "2026-12-08T20:39:00+00:00"
     },
     {
       "id": "2026-12-08-r3-train-ticket-quiz",
