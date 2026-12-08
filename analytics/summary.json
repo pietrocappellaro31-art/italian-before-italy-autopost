@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-08T11:51:15+00:00",
+ "generated_utc": "2026-12-08T12:53:38+00:00",
  "days": 7,
  "followers": 101,
  "followers_gained": 51,
  "by_type": {
   "reel": {
-   "reach": 126.0,
-   "views": 142.8,
+   "reach": 126.4,
+   "views": 143.1,
    "saved": 1.3,
    "shares": 0.7,
    "likes": 2.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.56,
+   "score_pct": 1.55,
    "posts": 17
   },
   "carousel": {
@@ -29,8 +29,8 @@
    "posts": 11
   },
   "story": {
-   "reach": 7.3,
-   "views": 9.9,
+   "reach": 6.4,
+   "views": 8.6,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -67,8 +67,8 @@
    "posts": 10
   },
   "story": {
-   "reach": 0.0,
-   "views": 0.0,
+   "reach": 0.9,
+   "views": 1.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -105,8 +105,8 @@
    "posts": 4
   },
   "reel 12:35": {
-   "reach": 124.7,
-   "views": 138.4,
+   "reach": 124.9,
+   "views": 138.6,
    "saved": 0.7,
    "shares": 0.6,
    "likes": 3.1,
@@ -118,7 +118,7 @@
   },
   "reel 15:10": {
    "reach": 132.7,
-   "views": 154.3,
+   "views": 154.7,
    "saved": 1.7,
    "shares": 0.7,
    "likes": 2.0,
@@ -129,20 +129,20 @@
    "posts": 3
   },
   "reel 19:05": {
-   "reach": 124.4,
-   "views": 142.3,
+   "reach": 125.3,
+   "views": 142.7,
    "saved": 1.7,
    "shares": 0.9,
    "likes": 2.6,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.01,
+   "score_pct": 1.98,
    "posts": 7
   },
   "story 07:30": {
-   "reach": 7.3,
-   "views": 9.9,
+   "reach": 6.4,
+   "views": 8.6,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -291,7 +291,7 @@
    "accounts_engaged": 7,
    "follows_and_unfollows": null,
    "profile_views": 24,
-   "reach": 300,
+   "reach": 303,
    "total_interactions": 11,
    "website_clicks": 0
   }
@@ -442,20 +442,20 @@
    "title": "Can you hear it? 3 quick restaurant and money quizzes, voiced by Pietro, a native speaker.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 5.3,
+   "avg_watch_s": 6.0,
    "pct_watched": null,
-   "skip_rate": 76.5,
-   "reach": 45
+   "skip_rate": 77.8,
+   "reach": 51
   },
   {
    "id": "2026-12-07-r-paying-the-bill",
    "title": "Can you ask for the bill in Italian? 3 lines for the end of a meal, voiced by Pietro, a na",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 6.4,
+   "avg_watch_s": 6.3,
    "pct_watched": null,
-   "skip_rate": 60.7,
-   "reach": 111
+   "skip_rate": 61.1,
+   "reach": 112
   },
   {
    "id": "2026-12-07-r3-directions-quiz",
@@ -464,7 +464,7 @@
    "seconds": 0,
    "avg_watch_s": 4.4,
    "pct_watched": null,
-   "skip_rate": 73,
+   "skip_rate": 72.3,
    "reach": 98
   }
  ]

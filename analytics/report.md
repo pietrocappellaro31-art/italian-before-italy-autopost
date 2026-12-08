@@ -1,22 +1,22 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-08T11:51 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-08T12:53 UTC)
 
 Followers: **101** (+51 in 7 days)
 
 ## By format (averages per post; previous period in brackets)
-- **reel**: 17 posts · reach 126 · views 143 · saves 1.3 · shares 0.7 · follows 0.0 · score 1.56%  
+- **reel**: 17 posts · reach 126 · views 143 · saves 1.3 · shares 0.7 · follows 0.0 · score 1.55%  
   (before: 10 posts · reach 100 · views 115 · saves 0.7 · shares 0.8 · follows 0.0 · score 1.32%)
 - **carousel**: 11 posts · reach 9 · views 27 · saves 0.1 · shares 0.1 · follows 0.0 · score 2.06%  
   (before: 10 posts · reach 8 · views 18 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
-- **story**: 7 posts · reach 7 · views 10 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
-  (before: 7 posts · reach 0 · views 0 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
+- **story**: 7 posts · reach 6 · views 9 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
+  (before: 7 posts · reach 1 · views 1 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 
 ## By time slot (ET)
 - carousel 08:10: 7 posts · reach 8 · views 26 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - carousel 15:10: 4 posts · reach 10 · views 27 · saves 0.2 · shares 0.2 · follows 0.0 · score 5.65%
-- reel 12:35: 7 posts · reach 125 · views 138 · saves 0.7 · shares 0.6 · follows 0.0 · score 1.05%
-- reel 15:10: 3 posts · reach 133 · views 154 · saves 1.7 · shares 0.7 · follows 0.0 · score 1.69%
-- reel 19:05: 7 posts · reach 124 · views 142 · saves 1.7 · shares 0.9 · follows 0.0 · score 2.01%
-- story 07:30: 7 posts · reach 7 · views 10 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- reel 12:35: 7 posts · reach 125 · views 139 · saves 0.7 · shares 0.6 · follows 0.0 · score 1.05%
+- reel 15:10: 3 posts · reach 133 · views 155 · saves 1.7 · shares 0.7 · follows 0.0 · score 1.69%
+- reel 19:05: 7 posts · reach 125 · views 143 · saves 1.7 · shares 0.9 · follows 0.0 · score 1.98%
+- story 07:30: 7 posts · reach 6 · views 9 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - story 18:30: 3 posts · reach 4 · views 5 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 
 ## Best posts (saves + shares per reach)
@@ -49,9 +49,9 @@ Average: 6.7 s watched
 - 6.9 s of 0 s · skip rate 64.8% · reach 101 · 19:05 · Can you understand a first chat in Italian? 3 quick quizzes, voiced by
 - 4.4 s of 0 s · skip rate 81.7% · reach 97 · 12:35 · Formal or friendly? 4 ways to say goodbye in Italian, voiced by Pietro
 - 7.1 s of 0 s · skip rate 61.7% · reach 190 · 15:10 · Can you read an Italian clock? Take the quiz: hours, noon and quarters
-- 5.3 s of 0 s · skip rate 76.5% · reach 45 · 19:05 · Can you hear it? 3 quick restaurant and money quizzes, voiced by Pietr
-- 6.4 s of 0 s · skip rate 60.7% · reach 111 · 12:35 · Can you ask for the bill in Italian? 3 lines for the end of a meal, vo
-- 4.4 s of 0 s · skip rate 73% · reach 98 · 15:10 · A sinistra: left or right? Take the directions quiz and check your ans
+- 6.0 s of 0 s · skip rate 77.8% · reach 51 · 19:05 · Can you hear it? 3 quick restaurant and money quizzes, voiced by Pietr
+- 6.3 s of 0 s · skip rate 61.1% · reach 112 · 12:35 · Can you ask for the bill in Italian? 3 lines for the end of a meal, vo
+- 4.4 s of 0 s · skip rate 72.3% · reach 98 · 15:10 · A sinistra: left or right? Take the directions quiz and check your ans
 
 ## Weakest
 - Can you order at an Italian bar? 5 lines you'll hear and say at the counter, plus a quick  · score 0.0% · reach 12
