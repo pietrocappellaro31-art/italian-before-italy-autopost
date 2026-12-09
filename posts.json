@@ -2585,10 +2585,10 @@
       "requires_published": null,
       "cap_exempt": null,
       "promo": true,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17906895249395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18103689398084205",
+      "published_at_utc": "2026-12-09T23:39:26+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-09T23:39:15+00:00"
