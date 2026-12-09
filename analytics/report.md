@@ -1,4 +1,4 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-09T12:42 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-09T12:53 UTC)
 
 Followers: **110** (+49 in 7 days)
 
@@ -14,7 +14,7 @@ Followers: **110** (+49 in 7 days)
 - carousel 08:10: 7 posts · reach 8 · views 28 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - carousel 15:10: 3 posts · reach 10 · views 30 · saves 0.3 · shares 0.3 · follows 0.0 · score 7.33%
 - reel 12:35: 6 posts · reach 127 · views 142 · saves 0.7 · shares 0.5 · follows 0.0 · score 0.94%
-- reel 15:10: 4 posts · reach 116 · views 135 · saves 1.2 · shares 0.5 · follows 0.0 · score 1.24%
+- reel 15:10: 4 posts · reach 117 · views 135 · saves 1.2 · shares 0.5 · follows 0.0 · score 1.24%
 - reel 19:05: 7 posts · reach 116 · views 131 · saves 1.3 · shares 0.9 · follows 0.0 · score 1.57%
 - story 07:30: 7 posts · reach 6 · views 8 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 - story 18:30: 3 posts · reach 6 · views 8 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
@@ -51,7 +51,7 @@ Average: 6.5 s watched
 - 6.3 s of 0 s · skip rate 61.7% · reach 114 · 12:35 · Can you ask for the bill in Italian? 3 lines for the end of a meal, vo
 - 4.4 s of 0 s · skip rate 71.4% · reach 103 · 15:10 · A sinistra: left or right? Take the directions quiz and check your ans
 - 5.8 s of 0 s · skip rate 59.1% · reach 44 · 19:05 · Sempre dritto: 1 Straight ahead or 2 Turn right? Type 1 or 2 in the co
-- 4.1 s of 0 s · skip rate 75.8% · reach 62 · 15:10 · You are coming back: 1 Andata e ritorno or 2 Solo andata? Type 1 or 2 
+- 4.0 s of 0 s · skip rate 77.4% · reach 63 · 15:10 · You are coming back: 1 Andata e ritorno or 2 Solo andata? Type 1 or 2 
 
 ## Weakest
 - Lost in Italy? Test yourself with 6 phrases to ask the way and follow the answer. · score 0.0% · reach 10
