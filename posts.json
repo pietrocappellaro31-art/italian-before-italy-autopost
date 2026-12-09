@@ -2529,12 +2529,13 @@
       "requires_published": null,
       "cap_exempt": null,
       "promo": false,
-      "status": "approved",
-      "container_id": null,
+      "status": "container_created",
+      "container_id": "17906837151395055",
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 0,
-      "last_error": null
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-09T17:39:12+00:00"
     },
     {
       "id": "2026-12-09-r3-introduce-yourself-quiz",
