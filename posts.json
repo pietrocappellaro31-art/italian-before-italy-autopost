@@ -2500,12 +2500,13 @@
       "requires_published": null,
       "cap_exempt": null,
       "promo": false,
-      "status": "approved",
-      "container_id": null,
+      "status": "container_created",
+      "container_id": "17906780358395055",
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 0,
-      "last_error": null
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-09T13:39:23+00:00"
     },
     {
       "id": "2026-12-09-r-price-or-time-ear-test",
