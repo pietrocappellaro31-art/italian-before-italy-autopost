@@ -2440,6 +2440,181 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-09T00:39:09+00:00"
+    },
+    {
+      "id": "2026-12-09-s-quiz-buon-natale",
+      "lesson_id": "IBI-L0064",
+      "type": "story",
+      "scheduled_utc": "2026-12-09T12:30:00Z",
+      "media": [
+        "2026-12-09-s-quiz-buon-natale.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-09",
+      "asset_hashes": {
+        "2026-12-09-s-quiz-buon-natale.jpg": "13e72fa18b6bedc8057e28bf5cb71eaa73db5561afed9db3f0fae48b5ddec223"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-09-c-price-or-time",
+      "lesson_id": "IBI-L0065",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-09T13:10:00Z",
+      "media": [
+        "2026-12-09-c-price-or-time-01.jpg",
+        "2026-12-09-c-price-or-time-02.jpg",
+        "2026-12-09-c-price-or-time-03.jpg",
+        "2026-12-09-c-price-or-time-04.jpg",
+        "2026-12-09-c-price-or-time-05.jpg",
+        "2026-12-09-c-price-or-time-06.jpg",
+        "2026-12-09-c-price-or-time-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-09-c-price-or-time.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-09",
+      "asset_hashes": {
+        "2026-12-09-c-price-or-time-01.jpg": "77eafca422c11d1408ac78961658f7102ff4feee3027289e257cceb734fb0033",
+        "2026-12-09-c-price-or-time-02.jpg": "52684b1409e5c14abd774e1615fd24290a033737d66c4f5790a1937afd6fbdec",
+        "2026-12-09-c-price-or-time-03.jpg": "a83c32bc7a6151aad7c16d80c33dff5811d97805c1a5e6887700ac79fb4d8566",
+        "2026-12-09-c-price-or-time-04.jpg": "1b5d8da4fb0791d57feb348f046776392c605a70e0d62f49b694a1ae80fecb9e",
+        "2026-12-09-c-price-or-time-05.jpg": "7ccc3c8bc54bd761594fee319df14e1d85c895ab8b9521b28857496a70c9a997",
+        "2026-12-09-c-price-or-time-06.jpg": "97e1a5c7c08ebe38ffa45e6116df40bf5d4606934645addb1324831faec9ab9c",
+        "2026-12-09-c-price-or-time-07.jpg": "d877a654cb9434c4afe648c1991a23346cbebd73742a14c48d7c31cf6848dff3",
+        "caption": "2f3d67d2817b98e0cda379513bde9227e8febeac3044bb01e080235080c8133c"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-09-r-price-or-time-ear-test",
+      "lesson_id": "IBI-R1209",
+      "type": "reel",
+      "scheduled_utc": "2026-12-09T17:35:00Z",
+      "media": [
+        "2026-12-09-r-price-or-time-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-09-r-price-or-time-ear-test.clean.txt",
+      "cover": "2026-12-09-r-price-or-time-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-09",
+      "asset_hashes": {
+        "2026-12-09-r-price-or-time-ear-test.mp4": "bf3c08b7b2ed03c4f1a4d15b294e443f5a7c9145f2ea9641e183a77a0f936412",
+        "2026-12-09-r-price-or-time-ear-test-cover.jpg": "529eca257f279f342cdb923ae7f150c25f51a6e17ae36a73285ece71dca92a67",
+        "caption": "a1a751eaceae030f2591cc67b8f96b3878cbd7efec94c2dfa05481d4534eb4ed"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-09-r3-introduce-yourself-quiz",
+      "lesson_id": "IBI-L0066",
+      "type": "reel",
+      "scheduled_utc": "2026-12-09T20:10:00Z",
+      "media": [
+        "2026-12-09-r3-introduce-yourself-quiz.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-09-r3-introduce-yourself-quiz.clean.txt",
+      "cover": "2026-12-09-r3-introduce-yourself-quiz-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-09",
+      "asset_hashes": {
+        "2026-12-09-r3-introduce-yourself-quiz.mp4": "e952ae1237b6601ced237d996727afc401e7811360a8fa57f1ee7c16ee023714",
+        "2026-12-09-r3-introduce-yourself-quiz-cover.jpg": "38de470d1cddfb50cccc7d0fb6b30255d3cfd466d0623518244b743059530cbf",
+        "caption": "25624810f87e0ee5595d375ebf974f10b660b20e4c0580f90cfb0708b0809f42"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-09-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-12-09T23:30:00Z",
+      "media": [
+        "2026-12-09-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-09",
+      "asset_hashes": {
+        "2026-12-09-s-book.jpg": "f497819d01fc0023b2ad83c2963d782884a348070e0113d5bdf1e33af3bbe6ba"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-09-r-christmas-wishes",
+      "lesson_id": "IBI-L0067",
+      "type": "reel",
+      "scheduled_utc": "2026-12-10T00:05:00Z",
+      "media": [
+        "2026-12-09-r-christmas-wishes.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-09-r-christmas-wishes.clean.txt",
+      "cover": "2026-12-09-r-christmas-wishes-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-09",
+      "asset_hashes": {
+        "2026-12-09-r-christmas-wishes.mp4": "dea4eb74d00b53e2ce1cded2655f64933305795c28e3eb779712d4d9d7dd1ff9",
+        "2026-12-09-r-christmas-wishes-cover.jpg": "7045ee58e64e9cf4e9efea79b1dad4caf3fda19912bb796b2a4fff2fb455b07b",
+        "caption": "b3268f84da97ea40483fcdd66c59bbbf0a3b7632ff030e6a23813ee752daefe6"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
