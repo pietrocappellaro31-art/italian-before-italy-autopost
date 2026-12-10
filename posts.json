@@ -2621,6 +2621,155 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-10T00:38:59+00:00"
+    },
+    {
+      "id": "2026-12-10-s-quiz-preferisco",
+      "lesson_id": "IBI-L0068",
+      "type": "story",
+      "scheduled_utc": "2026-12-10T12:30:00Z",
+      "media": [
+        "2026-12-10-s-quiz-preferisco.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-10",
+      "asset_hashes": {
+        "2026-12-10-s-quiz-preferisco.jpg": "a82b7e63f2107fb2e486954e32ddd3fddd5b7a2cce995e979e55cbf8fbdfbe0f"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-10-c-panettone-or-pandoro",
+      "lesson_id": "IBI-L0069",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-10T13:10:00Z",
+      "media": [
+        "2026-12-10-c-panettone-or-pandoro-01.jpg",
+        "2026-12-10-c-panettone-or-pandoro-02.jpg",
+        "2026-12-10-c-panettone-or-pandoro-03.jpg",
+        "2026-12-10-c-panettone-or-pandoro-04.jpg",
+        "2026-12-10-c-panettone-or-pandoro-05.jpg",
+        "2026-12-10-c-panettone-or-pandoro-06.jpg",
+        "2026-12-10-c-panettone-or-pandoro-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-10-c-panettone-or-pandoro.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-10",
+      "asset_hashes": {
+        "2026-12-10-c-panettone-or-pandoro-01.jpg": "be4176d3001fbc774bba2923b21fabe0bce2c73ab091302cb3dc556559aff0e4",
+        "2026-12-10-c-panettone-or-pandoro-02.jpg": "3b2995ac69fc1769a6c514085a0431dc4f9de1c5d6fcbc7e2347324419f37cf7",
+        "2026-12-10-c-panettone-or-pandoro-03.jpg": "54bd9fd8b3a0dc0f73d06e1270364f330e2dcf8118e968ef6abb00b16f0a02e8",
+        "2026-12-10-c-panettone-or-pandoro-04.jpg": "8c7d375612f0bba83210549983068fcea692f3462e41cf642499fb037066b259",
+        "2026-12-10-c-panettone-or-pandoro-05.jpg": "0fc725a8365d1c977436318a7fefe041c28f76cea451f486196d16d1d14f4fd0",
+        "2026-12-10-c-panettone-or-pandoro-06.jpg": "6a3f1fcde0b190d677975b6bbf8f52fee2a9ad93ee4e90d2896d7078f0023fda",
+        "2026-12-10-c-panettone-or-pandoro-07.jpg": "6a58b3197574a5f4fdb0f28748152822ee87b90961c3978f2eda2ceb087a6c66",
+        "caption": "b60e67123605267f0ebe531f1e034ed33298357b330ce9058b14028468287d3d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-10-r-panettone-or-pandoro",
+      "lesson_id": "IBI-R1210",
+      "type": "reel",
+      "scheduled_utc": "2026-12-10T17:35:00Z",
+      "media": [
+        "2026-12-10-r-panettone-or-pandoro.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-10-r-panettone-or-pandoro.clean.txt",
+      "cover": "2026-12-10-r-panettone-or-pandoro-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-10",
+      "asset_hashes": {
+        "2026-12-10-r-panettone-or-pandoro.mp4": "0cec13e3b603960c8a09879e39024abd67d8d7792ba9d3f0a36a40a563a37fd5",
+        "2026-12-10-r-panettone-or-pandoro-cover.jpg": "5aa9184f20a9d37ee904bfec14b8f6bb3dc0be3de3a79d9f52fe328ecf721dfa",
+        "caption": "585b098ad3202112e93058df403ff9d03fdafd6427268b88a79a480f3fc6b08c"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-10-r3-sete-or-sette",
+      "lesson_id": "IBI-L0070",
+      "type": "reel",
+      "scheduled_utc": "2026-12-10T20:10:00Z",
+      "media": [
+        "2026-12-10-r3-sete-or-sette.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-10-r3-sete-or-sette.clean.txt",
+      "cover": "2026-12-10-r3-sete-or-sette-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-10",
+      "asset_hashes": {
+        "2026-12-10-r3-sete-or-sette.mp4": "609ce83287c10137cb2fe01dd5c1f301b40ebe2b9786f36aa9d468660831a1d4",
+        "2026-12-10-r3-sete-or-sette-cover.jpg": "7d41eed4fcea8165f41d103a139feaa4482a28bea5d11cca028437eb10fe1164",
+        "caption": "264858a2757ee5213731bacf3f5304e7ccfc3bd16ee1b68bf585574b4fa16871"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-10-r-a-presto-ear-test",
+      "lesson_id": "IBI-L0071",
+      "type": "reel",
+      "scheduled_utc": "2026-12-11T00:05:00Z",
+      "media": [
+        "2026-12-10-r-a-presto-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-10-r-a-presto-ear-test.clean.txt",
+      "cover": "2026-12-10-r-a-presto-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-10",
+      "asset_hashes": {
+        "2026-12-10-r-a-presto-ear-test.mp4": "ac918fdc424bf67de753e8719841cd409de6353d71996ea263c9dbdb86e332d2",
+        "2026-12-10-r-a-presto-ear-test-cover.jpg": "dc92096c772983d065b276d361bb14740a6c4dc739a23209f373059c1cbb1249",
+        "caption": "c9ac103af6ca82d3b0ffd13d4f86f1943ec00063a7601974bb49c520b4ea4ed3"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
