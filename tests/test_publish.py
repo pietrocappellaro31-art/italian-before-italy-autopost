@@ -145,6 +145,16 @@ class Scheduling(Base):
         due, _ = publish.select_due(m, NOW)
         self.assertEqual([p["id"] for p in due], ["b", "s", "c", "r"])
 
+    def test_trials_have_their_own_allowance(self):
+        # owner 10 Dec 2026: 3 trial Reels a day on top of the regular posts
+        regular = [post(f"r{i}", "reel", f"2026-12-01T17:3{i}:00Z") for i in range(3)]
+        trials = [post(f"t{i}", "reel", f"2026-12-01T17:4{i}:00Z", trial=True) for i in range(4)]
+        due, _ = publish.select_due(manifest(*regular, *trials), NOW)
+        self.assertEqual([p["id"] for p in due], ["r0", "r1", "r2", "t0", "t1", "t2"])
+        m = manifest(*trials)
+        m["trials_paused"] = {"since": "x", "reason": "not eligible"}
+        self.assertEqual(publish.select_due(m, NOW)[0], [])
+
     def test_weekly_cap(self):
         done = [post(f"p{i}", "story", "2026-11-30T12:30:00Z", status="published", published_id=str(i),
                      published_at_utc="2026-11-30T13:00:00+00:00") for i in range(38)]
@@ -194,6 +204,23 @@ class Publishing(Base):
                      post("r", "reel", "2026-12-01T17:35:00Z"))
         self.assertEqual(self.run_publish(m, FakeGraph()), 0)
         self.assertTrue(all(p["status"] == "published" and p["published_id"] for p in m["posts"]))
+
+    def test_trial_params_and_ineligible_account_pauses_trials(self):
+        sent = []
+
+        class Graph(FakeGraph):
+            def __call__(self, path, params=None, method="GET"):
+                if path.endswith("/media") and params and params.get("trial_params"):
+                    sent.append(params)
+                    raise RuntimeError("The instagram account does not meet the trial reel follower requirement")
+                return super().__call__(path, params, method)
+
+        m = manifest(post("r", "reel", "2026-12-01T17:35:00Z"), post("t", "reel", "2026-12-01T17:36:00Z", trial=True))
+        self.assertEqual(self.run_publish(m, Graph()), 0)
+        self.assertEqual(m["posts"][0]["status"], "published")
+        self.assertEqual(m["posts"][1]["status"], "blocked")
+        self.assertIn("trials_paused", m)
+        self.assertNotIn("share_to_feed", sent[0])
 
     def test_account_mismatch_stops_everything(self):
         graph = FakeGraph(username="805scorelab")

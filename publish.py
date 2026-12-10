@@ -57,6 +57,8 @@ MAX_PER_FORMAT_PER_DAY = {"story": 1, "carousel": 2, "reel": 3}   # owner 3 Dec 
 MAX_PER_DAY = 5
 MAX_PER_WEEK = 38            # 35 regular + 3 booking Stories
 PROMO_DAY_TOTAL = 6          # a booking Story may be the 6th post of a day, at most 1 per day
+MAX_TRIALS_PER_DAY = 3       # owner 10 Dec 2026: trial Reels (shown only to non-followers), own allowance
+TRIAL_PARAMS = {"graduation_strategy": "MANUAL"}   # stays a trial unless Pietro shares it to his followers
 GRACE_HOURS = 8            # GitHub cron is unreliable (sister measured gaps of up to 10 h); after this, a slot is missed
 MAX_ATTEMPTS = 3           # then the entry is blocked and waits for a person
 
@@ -217,6 +219,8 @@ def validate_post(post):
         p.append("story needs exactly one JPEG")
     if kind == "story" and post.get("caption_file"):
         p.append("stories take no caption via the API")
+    if post.get("trial") and kind != "reel":
+        p.append("only Reels can be trial Reels")
     if kind == "reel":
         if len(media) != 1 or not media[0].lower().endswith(".mp4"):
             p.append("reel needs exactly one MP4")
@@ -261,7 +265,9 @@ def select_due(manifest, now):
     posts = manifest["posts"]
     by_id = {p["id"]: p for p in posts}
     today, week = eastern_day(now), eastern_week(now)
-    counted = [p for p in posts if counts_toward_caps(p)]
+    counted_all = [p for p in posts if counts_toward_caps(p)]
+    trial_today = sum(1 for p in counted_all if p.get("trial") and eastern_day(cap_time(p)) == today)
+    counted = [p for p in counted_all if not p.get("trial")]
     day_total = sum(1 for p in counted if eastern_day(cap_time(p)) == today)
     week_total = sum(1 for p in counted if eastern_week(cap_time(p)) == week)
     day_format = {f: sum(1 for p in counted if p["type"] == f and not p.get("promo")
@@ -287,6 +293,13 @@ def select_due(manifest, now):
         dep = post.get("requires_published")   # e.g. a quiz-answer Story needs its question Story live
         if dep and by_id.get(dep, {}).get("status") != "published":
             log(f"Holding {post['id']}: depends on {dep}, which is not published")
+            continue
+        if post.get("trial"):                            # trial Reel: its own allowance, never counted as a post
+            if post["type"] != "reel" or trial_today >= MAX_TRIALS_PER_DAY or manifest.get("trials_paused"):
+                log(f"Trial held: {post['id']}" + (" (trials paused)" if manifest.get("trials_paused") else ""))
+                continue
+            due.append(post)
+            trial_today += 1
             continue
         exempt = bool(post.get("cap_exempt"))            # owner-approved one-off; day and week caps still apply
         if post.get("promo"):                            # booking Story: own allowance, never a Reel or carousel
@@ -445,8 +458,11 @@ def create_container(ig_user_id, manifest, post):
             params["is_ai_generated"] = "true"
         return call_graph(f"{ig_user_id}/media", params, "POST")["id"]
     # reel: sister measured video_url as reliable (resumable refused some 40 s+ files, 16 Nov 2026)
-    params = {"media_type": "REELS", "video_url": media_url(manifest, post["media"][0]),
-              "caption": caption, "share_to_feed": "true"}
+    params = {"media_type": "REELS", "video_url": media_url(manifest, post["media"][0]), "caption": caption}
+    if post.get("trial"):
+        params["trial_params"] = json.dumps(TRIAL_PARAMS)
+    else:
+        params["share_to_feed"] = "true"
     if post.get("cover"):
         params["cover_url"] = media_url(manifest, post["cover"])
     if post.get("ai_generated"):
@@ -582,6 +598,14 @@ def run_publish(manifest, now, persist_fn=None):
             persist_fn(f"{post['id']} timeout")
             warn(f"  TIMEOUT: {error}")
         except Exception as error:
+            if post.get("trial") and post["status"] in ("approved", "retryable_error") and "trial" in str(error).lower():
+                # The account is not eligible for trial Reels (yet): pause trials, never touch regular posts.
+                post["status"] = "blocked"
+                post["last_error"] = redact(error)[:300]
+                manifest["trials_paused"] = {"since": now_iso(), "reason": redact(error)[:300]}
+                persist_fn(f"{post['id']} trial refused: trials paused")
+                warn(f"  TRIALS PAUSED: {redact(error)}")
+                continue
             failures += 1
             post["last_error"] = redact(error)[:300]
             if post["status"] == "publish_pending":

@@ -222,6 +222,10 @@ def lint_reel_standard(r):
 
 
 COMMENT_WORDS = ("comment",)
+# Owner 10 Dec 2026: 3 trial Reels a day (shown only to non-followers). Each is a copy of one of the day's Reels
+# with a DIFFERENT HOOK, so the hooks are A/B tested. Spec: "trial": {"title" (<= 60), "hl", "cover"?} on reel,
+# carousel2 and reel2. Nothing else to write; a missing "trial" just means no trial for that Reel.
+TRIAL_SLOTS = {"reel": "08:35", "carousel2": "15:35", "reel2": "18:35"}
 HOOK_VO_WORDS = 12
 MAX_REEL_SECONDS = 24          # owner 7 Dec 2026: skip rate 60-80%, ~6 s watched; short quiz Reels, target 15-20 s
 SHARE_LINE = "send this to"    # owner 7 Dec 2026: every Reel caption asks for a share
@@ -300,6 +304,48 @@ def lint_slide_reel(c):
     return problems
 
 
+def lint_trial(trial, original_title):
+    problems = []
+    if not trial.get("title") or not trial.get("hl"):
+        problems.append("trial needs a title and hl")
+    if len(trial.get("title", "")) > 60:
+        problems.append("trial title over 60 characters")
+    if trial.get("title", "").strip().lower() == (original_title or "").strip().lower():
+        problems.append("trial hook must differ from the original hook (that is the test)")
+    for w in trial.get("hl", "").split():
+        if w.lower().strip("?!.,") not in trial.get("title", "").lower():
+            problems.append(f"trial hl word '{w}' is not in its title")
+    return problems
+
+
+def build_trial(beats, trial, src_name, rkey, cap_text, clips, media, manifest, date, lesson, audio_kind, ai):
+    """Render the same Reel with a different hook and queue it as a trial Reel."""
+    import copy
+    tb = copy.deepcopy(beats)
+    tb[0]["title"], tb[0]["hl"] = trial["title"], trial["hl"]
+    tb[0].pop("cover", None)
+    if trial.get("cover"):
+        tb[0]["cover"] = trial["cover"]
+    name = src_name.replace(f"{date}-r3-", f"{date}-t3-").replace(f"{date}-r-", f"{date}-t{1 if rkey == 'reel' else 2}-")
+    lines = cap_text.strip().split("\n")
+    lines[0] = trial.get("line") or trial["title"]
+    cap = REPO / "build" / "captions" / f"{name}.clean.txt"
+    cap.write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
+    problems = lint_caption(cap.read_text())
+    if problems:
+        raise SystemExit(f"caption lint ({name}): {problems}")
+    with tempfile.TemporaryDirectory() as tmp:
+        pathlib.Path(tmp, "beats.json").write_text(json.dumps(tb, ensure_ascii=False))
+        run(["python3", BUILD / "reel_anim.py", pathlib.Path(tmp, "beats.json"), clips, pathlib.Path(tmp, "out")])
+        shutil.copy(pathlib.Path(tmp, "out", "reel.mp4"), media / f"{name}.mp4")
+        shutil.copy(pathlib.Path(tmp, "out", "cover.jpg"), media / f"{name}-cover.jpg")
+    run(["python3", BUILD / "schedule.py", "--type", "reel", "--id", name, "--lesson", lesson, "--date", date,
+         "--approval", f"AUTO-{date}", "--ai-generated", "true" if ai else "false", "--media", f"{name}.mp4",
+         "--cover", f"{name}-cover.jpg", "--caption", str(cap.relative_to(REPO)), "--audio-kind", audio_kind,
+         "--manifest", manifest, "--at", TRIAL_SLOTS[rkey], "--trial"])
+    return name
+
+
 def run(cmd):
     out = subprocess.run(cmd, cwd=REPO, capture_output=True, text=True)
     if out.returncode:
@@ -325,6 +371,10 @@ def build_slide_reel(c, name, cap, clips, media, hp, date, manifest):
         shutil.copy(tmp / "out" / "reel.mp4", media / f"{name}.mp4")
         shutil.copy(tmp / "out" / "cover.jpg", media / f"{name}-cover.jpg")
         shutil.copy(tmp / "out" / "contact-sheet.jpg", pathlib.Path("/tmp") / f"{name}-sheet.jpg")
+        trial_name = None
+        if c.get("trial"):
+            trial_name = "pending"
+            trial_beats = beats
     probe = run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height:format=duration",
                  "-of", "compact=p=0", media / f"{name}.mp4"])
     if "h264" not in probe or "aac" not in probe or "width=1080" not in probe:
@@ -333,6 +383,19 @@ def build_slide_reel(c, name, cap, clips, media, hp, date, manifest):
          "--approval", f"AUTO-{date}", "--ai-generated", "true" if narrate else "false", "--media", f"{name}.mp4",
          "--cover", f"{name}-cover.jpg", "--caption", str(cap.relative_to(REPO)),
          "--audio-kind", "approved_non_teaching", "--manifest", manifest, "--at", SECOND_SLOTS["carousel2"]])
+    if trial_name:
+        # slide images live in a temp dir that is gone: re-render the slides for the trial
+        with tempfile.TemporaryDirectory() as tmp2:
+            tmp2 = pathlib.Path(tmp2)
+            (tmp2 / "spec.json").write_text(json.dumps(c["spec"], ensure_ascii=False))
+            files = run(["python3", BUILD / "slides.py", "carousel", tmp2 / "spec.json", tmp2, name]).split()
+            beats = slide_reel_beats(c, files, tmp2, hp, date)
+            if not narrate:
+                for b in beats:
+                    b.pop("vo", None)
+                beats[-1]["credit"] = ""
+            return build_trial(beats, c["trial"], name, "carousel2", cap.read_text(), clips, media, manifest, date,
+                               c["lesson"], "approved_non_teaching", narrate)
 
 
 def main(argv):
@@ -374,8 +437,14 @@ def main(argv):
         cap = captions / f"{name}.clean.txt"
         cap.write_text(c["caption"].strip() + "\n", encoding="utf-8")
         if as_reel:
-            build_slide_reel(c, name, cap, clips, media, hp, date, manifest)
+            if c.get("trial"):
+                tp = lint_trial(c["trial"], c["hook"]["title"])
+                if tp:
+                    raise SystemExit(f"trial ({ckey}): {tp}")
+            t = build_slide_reel(c, name, cap, clips, media, hp, date, manifest)
             queued.append(name)
+            if t:
+                queued.append(t)
             continue
         with tempfile.TemporaryDirectory() as tmp:
             pathlib.Path(tmp, "spec.json").write_text(json.dumps(c["spec"], ensure_ascii=False))
@@ -396,6 +465,8 @@ def main(argv):
             outside = sorted(reel_clips(r) - allowed)
             if outside:
                 std.append(f"{rkey} uses clips outside its calendar lesson: {outside}")
+        if r.get("trial"):
+            std += [f"trial: {x}" for x in lint_trial(r["trial"], r["beats"][0].get("title"))]
         if std:
             raise SystemExit(f"Reel standard not met ({rkey}):\n  " + "\n  ".join(std))
         if any(b.get("vo") for b in r["beats"]) and not (os.environ.get("KOKORO_DIR") and os.environ.get("SHERPA_DIR")):
@@ -429,6 +500,9 @@ def main(argv):
              "--audio-kind", "native_recording", "--manifest", manifest]
             + (["--at", SECOND_SLOTS[rkey]] if rkey in SECOND_SLOTS else []))
         queued.append(name)
+        if r.get("trial"):
+            queued.append(build_trial(r["beats"], r["trial"], name, rkey, r["caption"], clips, media, manifest, date,
+                                      r["lesson"], "native_recording", any(b.get("vo") for b in r["beats"])))
 
     if hp["promo"] and day.get("promo", True):
         name = f"{date}-s-book"
