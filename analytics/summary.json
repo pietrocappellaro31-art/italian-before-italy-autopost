@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-11T03:22:25+00:00",
+ "generated_utc": "2026-12-11T12:54:03+00:00",
  "days": 7,
  "followers": 126,
- "followers_gained": 57,
+ "followers_gained": 50,
  "by_type": {
   "reel": {
-   "reach": 111.2,
-   "views": 126.5,
-   "saved": 1.1,
+   "reach": 116.3,
+   "views": 131.8,
+   "saved": 1.2,
    "shares": 0.6,
    "likes": 1.9,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.78,
+   "score_pct": 1.43,
    "posts": 19
   },
   "carousel": {
-   "reach": 10.1,
-   "views": 30.8,
+   "reach": 10.5,
+   "views": 31.1,
    "saved": 0.1,
    "shares": 0.0,
    "likes": 0.2,
@@ -29,8 +29,8 @@
    "posts": 8
   },
   "story": {
-   "reach": 9.1,
-   "views": 11.6,
+   "reach": 7.4,
+   "views": 9.7,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -56,7 +56,7 @@
   },
   "carousel": {
    "reach": 8.5,
-   "views": 24.0,
+   "views": 24.1,
    "saved": 0.0,
    "shares": 0.1,
    "likes": 0.1,
@@ -67,8 +67,8 @@
    "posts": 13
   },
   "story": {
-   "reach": 2.1,
-   "views": 3.0,
+   "reach": 3.9,
+   "views": 4.9,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -81,8 +81,8 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 9.7,
-   "views": 29.1,
+   "reach": 10.1,
+   "views": 29.6,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.3,
@@ -105,44 +105,44 @@
    "posts": 1
   },
   "reel 12:35": {
-   "reach": 106.8,
-   "views": 122.2,
+   "reach": 108.2,
+   "views": 123.2,
    "saved": 0.8,
    "shares": 0.5,
    "likes": 2.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.25,
+   "score_pct": 1.24,
    "posts": 6
   },
   "reel 15:10": {
-   "reach": 122.5,
-   "views": 138.0,
+   "reach": 124.5,
+   "views": 140.3,
    "saved": 1.2,
    "shares": 0.5,
    "likes": 1.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.24,
+   "score_pct": 1.22,
    "posts": 6
   },
   "reel 19:05": {
-   "reach": 105.3,
-   "views": 120.3,
-   "saved": 1.3,
+   "reach": 116.3,
+   "views": 131.9,
+   "saved": 1.4,
    "shares": 0.9,
    "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.7,
+   "score_pct": 1.77,
    "posts": 7
   },
   "story 07:30": {
-   "reach": 9.1,
-   "views": 11.6,
+   "reach": 7.4,
+   "views": 9.7,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -167,16 +167,16 @@
  },
  "top_by_score": [
   {
-   "id": "2026-12-10-r-a-presto-ear-test",
-   "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
-   "score_pct": 10.34,
-   "reach": 29
-  },
-  {
    "id": "2026-12-04-c-formal-or-informal",
    "title": "Formal or informal? Pick the right how are you and excuse me in Italian.",
    "score_pct": 7.69,
    "reach": 13
+  },
+  {
+   "id": "2026-12-10-r-a-presto-ear-test",
+   "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
+   "score_pct": 3.85,
+   "reach": 104
   },
   {
    "id": "2026-12-05-r-sound-quiz",
@@ -187,8 +187,8 @@
   {
    "id": "2026-12-09-r-price-or-time-ear-test",
    "title": "Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments.",
-   "score_pct": 2.59,
-   "reach": 116
+   "score_pct": 2.56,
+   "reach": 117
   },
   {
    "id": "2026-12-04-r-formal-or-informal",
@@ -209,6 +209,11 @@
    "reach": 189
   },
   {
+   "id": "2026-12-10-r3-sete-or-sette",
+   "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
+   "reach": 131
+  },
+  {
    "id": "2026-12-04-r-formal-or-informal",
    "title": "Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro, a native speaker.",
    "reach": 126
@@ -216,12 +221,7 @@
   {
    "id": "2026-12-09-r-christmas-wishes",
    "title": "Which did you hear: 1 Buon Natale! or 2 Buone feste! Type 1 or 2 in the comments.",
-   "reach": 123
-  },
-  {
-   "id": "2026-12-10-r3-sete-or-sette",
-   "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
-   "reach": 122
+   "reach": 124
   }
  ],
  "bottom_by_score": [
@@ -245,13 +245,6 @@
   }
  ],
  "account_daily": {
-  "2026-12-04": {
-   "accounts_engaged": 13,
-   "profile_views": 35,
-   "reach": 337,
-   "total_interactions": 15,
-   "website_clicks": 0
-  },
   "2026-12-05": {
    "accounts_engaged": 13,
    "profile_views": 37,
@@ -296,6 +289,14 @@
    "reach": 564,
    "total_interactions": 28,
    "website_clicks": 4
+  },
+  "2026-12-11": {
+   "accounts_engaged": 16,
+   "follows_and_unfollows": null,
+   "profile_views": 47,
+   "reach": 424,
+   "total_interactions": 20,
+   "website_clicks": 3
   }
  },
  "reels_watch": [
@@ -414,10 +415,10 @@
    "title": "Sempre dritto: 1 Straight ahead or 2 Turn right? Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 7.6,
+   "avg_watch_s": 7.5,
    "pct_watched": null,
-   "skip_rate": 61.4,
-   "reach": 60
+   "skip_rate": 62.1,
+   "reach": 61
   },
   {
    "id": "2026-12-08-r3-train-ticket-quiz",
@@ -426,28 +427,28 @@
    "seconds": 0,
    "avg_watch_s": 5.8,
    "pct_watched": null,
-   "skip_rate": 74.7,
-   "reach": 88
+   "skip_rate": 75,
+   "reach": 89
   },
   {
    "id": "2026-12-09-r-christmas-wishes",
    "title": "Which did you hear: 1 Buon Natale! or 2 Buone feste! Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 6.4,
+   "avg_watch_s": 6.5,
    "pct_watched": null,
-   "skip_rate": 53.3,
-   "reach": 123
+   "skip_rate": 52.8,
+   "reach": 124
   },
   {
    "id": "2026-12-09-r-price-or-time-ear-test",
    "title": "Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.9,
+   "avg_watch_s": 4.8,
    "pct_watched": null,
-   "skip_rate": 72,
-   "reach": 116
+   "skip_rate": 72.3,
+   "reach": 117
   },
   {
    "id": "2026-12-09-r3-introduce-yourself-quiz",
@@ -456,18 +457,18 @@
    "seconds": 0,
    "avg_watch_s": 4.3,
    "pct_watched": null,
-   "skip_rate": 69.9,
-   "reach": 118
+   "skip_rate": 69.6,
+   "reach": 120
   },
   {
    "id": "2026-12-10-r-a-presto-ear-test",
    "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 6.0,
+   "avg_watch_s": 5.8,
    "pct_watched": null,
-   "skip_rate": 44.4,
-   "reach": 29
+   "skip_rate": 63.2,
+   "reach": 104
   },
   {
    "id": "2026-12-10-r-panettone-or-pandoro",
@@ -476,18 +477,18 @@
    "seconds": 0,
    "avg_watch_s": 4.9,
    "pct_watched": null,
-   "skip_rate": 61.5,
-   "reach": 100
+   "skip_rate": 63.3,
+   "reach": 107
   },
   {
    "id": "2026-12-10-r3-sete-or-sette",
    "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
    "slot": "15:10",
    "seconds": 0,
-   "avg_watch_s": 5.6,
+   "avg_watch_s": 5.4,
    "pct_watched": null,
-   "skip_rate": 58.3,
-   "reach": 122
+   "skip_rate": 58.9,
+   "reach": 131
   }
  ]
 }
