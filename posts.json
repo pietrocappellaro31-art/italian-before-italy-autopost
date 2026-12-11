@@ -2897,7 +2897,7 @@
       "cap_exempt": null,
       "promo": false,
       "trial": false,
-      "status": "container_created",
+      "status": "publish_pending",
       "container_id": "17907357975395055",
       "published_id": null,
       "published_at_utc": null,
