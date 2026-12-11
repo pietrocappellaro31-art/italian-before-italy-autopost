@@ -2775,6 +2775,274 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-11T00:39:13+00:00"
+    },
+    {
+      "id": "2026-12-11-s-quiz-arrivederla",
+      "lesson_id": "IBI-L0072",
+      "type": "story",
+      "scheduled_utc": "2026-12-11T12:30:00Z",
+      "media": [
+        "2026-12-11-s-quiz-arrivederla.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-s-quiz-arrivederla.jpg": "2e1b74192a4105221733fdc6981b30ea73685298ca463948f03712acc183354a"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-c-formal-or-informal-2",
+      "lesson_id": "IBI-L0073",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-11T13:10:00Z",
+      "media": [
+        "2026-12-11-c-formal-or-informal-2-01.jpg",
+        "2026-12-11-c-formal-or-informal-2-02.jpg",
+        "2026-12-11-c-formal-or-informal-2-03.jpg",
+        "2026-12-11-c-formal-or-informal-2-04.jpg",
+        "2026-12-11-c-formal-or-informal-2-05.jpg",
+        "2026-12-11-c-formal-or-informal-2-06.jpg",
+        "2026-12-11-c-formal-or-informal-2-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-11-c-formal-or-informal-2.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-c-formal-or-informal-2-01.jpg": "517425799b27c3dd5c39b39c47dc04cc586c41ceb81199f894be8a23d07e92aa",
+        "2026-12-11-c-formal-or-informal-2-02.jpg": "9a3404903ad692f699e353182a9ac956adaba58a8ec9e5a14c0ae01a7fd34db2",
+        "2026-12-11-c-formal-or-informal-2-03.jpg": "5409c12287b2a5c83f9602443ecb3429006cd003ed7067389ab8c98769a7344b",
+        "2026-12-11-c-formal-or-informal-2-04.jpg": "3d7e24e5d851b1d68a4c17cf6e378572a5dc4fdd09b8dd7df15017732b89effa",
+        "2026-12-11-c-formal-or-informal-2-05.jpg": "e6d10c761557d8513983d0bd9037f87131070e4825d4bbff1813496d6229a6c1",
+        "2026-12-11-c-formal-or-informal-2-06.jpg": "5e20f71b5c5eea25608e97bf9d950cad391df912911e64695a73dab588d1e8b6",
+        "2026-12-11-c-formal-or-informal-2-07.jpg": "5033e10d178aba0a49518cc7157beb83556f2117c83d57d7665ae585d51e38a9",
+        "caption": "b7e7b68e8561196f8684fabe6d84398f45b50bea26a0c097add48b5386884c16"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-t1-mi-scusi-ear-test",
+      "lesson_id": "IBI-R1211",
+      "type": "reel",
+      "scheduled_utc": "2026-12-11T13:35:00Z",
+      "media": [
+        "2026-12-11-t1-mi-scusi-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-11-t1-mi-scusi-ear-test.clean.txt",
+      "cover": "2026-12-11-t1-mi-scusi-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-t1-mi-scusi-ear-test.mp4": "3ab62b0f8e617d228a1a2f63554ae311ebab91f0a2490981ae86ae73bb6ae86b",
+        "2026-12-11-t1-mi-scusi-ear-test-cover.jpg": "638abf00fd89f5ccbeac572304af5d840b37bd509dc5803a074444c3a22087af",
+        "caption": "adb1936a86cc4302a2fc5e70aca2920115508949c33c7f2d94fc54dca2b6d03d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-r-mi-scusi-ear-test",
+      "lesson_id": "IBI-R1211",
+      "type": "reel",
+      "scheduled_utc": "2026-12-11T17:35:00Z",
+      "media": [
+        "2026-12-11-r-mi-scusi-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-11-r-mi-scusi-ear-test.clean.txt",
+      "cover": "2026-12-11-r-mi-scusi-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-r-mi-scusi-ear-test.mp4": "95c9bd95d6f48d8b9910ebb09e7287d76fff331258238a1c5a5a86be4af89a17",
+        "2026-12-11-r-mi-scusi-ear-test-cover.jpg": "d36acdfcdcfb0af6bc6e1286d61f8e01fae0b4b18b52a761856725e7fb6dbe96",
+        "caption": "baccabe123d628296924f45d373d4528026f99428a119b18488d28aa22248cfe"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-r3-counter-or-table",
+      "lesson_id": "IBI-L0074",
+      "type": "reel",
+      "scheduled_utc": "2026-12-11T20:10:00Z",
+      "media": [
+        "2026-12-11-r3-counter-or-table.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-11-r3-counter-or-table.clean.txt",
+      "cover": "2026-12-11-r3-counter-or-table-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-r3-counter-or-table.mp4": "19fb43eb5caf8c31027afc7dddfd0e6f8adca365bae1a515351b8549d2580473",
+        "2026-12-11-r3-counter-or-table-cover.jpg": "64b69cea13bf3d9e62ad9f3b37204be6bf88ba0a5dcdd87443505cbc024f2a30",
+        "caption": "d5734982dd9ab6242fd5965e76418fdca5093131b8aa5049351954064cf3fdff"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-t3-counter-or-table",
+      "lesson_id": "IBI-L0074",
+      "type": "reel",
+      "scheduled_utc": "2026-12-11T20:35:00Z",
+      "media": [
+        "2026-12-11-t3-counter-or-table.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-11-t3-counter-or-table.clean.txt",
+      "cover": "2026-12-11-t3-counter-or-table-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-t3-counter-or-table.mp4": "70cf01d554ef16f125a641c060d1f387e6918bdab033c8e14f41c76d8118e415",
+        "2026-12-11-t3-counter-or-table-cover.jpg": "a6ffc39b770c05aead824771122813dfb80e494de44b96b295998a3ed1575196",
+        "caption": "d934e3a5c7eaa107a76ff6958a0e54d07530f33e56d55c1bf3f9c5504738c3fa"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-12-11T23:30:00Z",
+      "media": [
+        "2026-12-11-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-s-book.jpg": "38422ff8a167f7dc8cb98ebbd7bde7d9940d19c75c04216fdecc2233e3fcc827"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "trial": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-t2-christmas-eve-ear-test",
+      "lesson_id": "IBI-L0075",
+      "type": "reel",
+      "scheduled_utc": "2026-12-11T23:35:00Z",
+      "media": [
+        "2026-12-11-t2-christmas-eve-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-11-t2-christmas-eve-ear-test.clean.txt",
+      "cover": "2026-12-11-t2-christmas-eve-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-t2-christmas-eve-ear-test.mp4": "2ff5e5acc2e6645a1449163703bbdc3dc488b71b2545ccc4aaef71d50f7b39aa",
+        "2026-12-11-t2-christmas-eve-ear-test-cover.jpg": "80d2f18e4287b6d5b46cb80387dba10315f6b9019684f3af0556a223f3a4eff4",
+        "caption": "0bcffba14b49df55a47087882ab49fd6424d9579ff9bd2b691c9f5392d3d0888"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": true,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-11-r-christmas-eve-ear-test",
+      "lesson_id": "IBI-L0075",
+      "type": "reel",
+      "scheduled_utc": "2026-12-12T00:05:00Z",
+      "media": [
+        "2026-12-11-r-christmas-eve-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-11-r-christmas-eve-ear-test.clean.txt",
+      "cover": "2026-12-11-r-christmas-eve-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-11",
+      "asset_hashes": {
+        "2026-12-11-r-christmas-eve-ear-test.mp4": "fe9c7d53c4611dc351299545c76090d20f8eff9b6aaae8f1afa884ee15bfc190",
+        "2026-12-11-r-christmas-eve-ear-test-cover.jpg": "9a1df2d5a8b057ac0e9fd1a8d3b380e95d3fb7a868a850eb75b374190c49dfc5",
+        "caption": "40bd5f6af3db728d21e0142d35fa69ed9f4aa2ab54ee8ca0d32a001b3b39dc89"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
