@@ -2961,9 +2961,9 @@
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "Graph API 400 on 17841471851627616/media: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"L'account Instagram non soddisfa i requisiti di prova per i follower per creare reel d",
-      "last_attempt_utc": "2026-12-11T20:40:11+00:00"
+      "last_attempt_utc": "2026-12-11T23:39:26+00:00"
     },
     {
       "id": "2026-12-11-s-book",
