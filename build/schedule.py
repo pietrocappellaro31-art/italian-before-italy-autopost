@@ -56,6 +56,7 @@ def main(argv=None):
     ap.add_argument("--cap-exempt", help="reason, e.g. 'owner approved 2 Reels on 22 Nov in chat'")
     ap.add_argument("--promo", action="store_true", help="booking Story (owner decision 26 Nov: Mon/Wed/Fri 18:30)")
     ap.add_argument("--trial", action="store_true", help="trial Reel (owner 10 Dec 2026), shown only to non-followers")
+    ap.add_argument("--experiment", help="design-lab block id, e.g. D07 (owner 10 Dec 2026)")
     ap.add_argument("--manifest", default=str(REPO / "posts.json"))
     a = ap.parse_args(argv)
 
@@ -82,7 +83,7 @@ def main(argv=None):
             same.append(post["id"])
     if a.trial and a.type != "reel":
         sys.exit("--trial is only for Reels")
-    if not a.cap_exempt and len(same) >= (1 if a.promo else 3 if a.trial else per_day[a.type]):
+    if not a.cap_exempt and len(same) >= (1 if a.promo else 4 if a.trial else per_day[a.type]):
         sys.exit(f"{a.type} already planned for {day}: {', '.join(same)}")
 
     hashes = {}
@@ -103,7 +104,7 @@ def main(argv=None):
         "audio_kind": a.audio_kind if a.type == "reel" else "none",
         "ai_generated": a.ai_generated == "true", "approval_id": a.approval,
         "asset_hashes": hashes, "requires_published": a.requires,
-        "cap_exempt": a.cap_exempt, "promo": a.promo, "trial": a.trial, "status": "approved", "container_id": None, "published_id": None,
+        "cap_exempt": a.cap_exempt, "promo": a.promo, "trial": a.trial, "experiment": a.experiment, "status": "approved", "container_id": None, "published_id": None,
         "published_at_utc": None, "attempts": 0, "last_error": None,
     }
     manifest["posts"].append(entry)

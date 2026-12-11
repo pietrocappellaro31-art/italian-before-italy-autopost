@@ -34,7 +34,12 @@ HANDLE = "@italianbeforeitaly"
 PURE = (255, 255, 255)
 # Grid rotation (owner 26 Nov 2026): every post is blue, white or cream. Hook/cta use the hero colour.
 THEMES = {"blue": {"hero": BLUE, "body": CREAM}, "white": {"hero": PURE, "body": PURE},
-          "cream": {"hero": CREAM, "body": CREAM}}
+          "cream": {"hero": CREAM, "body": CREAM},
+          # design-lab palettes (owner 10 Dec 2026: the daily design-experiment trial Reel only)
+          "night": {"hero": (22, 24, 38), "body": (22, 24, 38)},
+          "pop": {"hero": (255, 208, 48), "body": PURE},
+          "terra": {"hero": (176, 74, 50), "body": CREAM}}
+STYLE = {}              # design-lab style of this Reel (beats[0]["style"]); empty = the house design
 THEME = "blue"
 BOOK_TEXT = "Want to speak like this? Book an intro session with Pietro"
 
@@ -43,8 +48,12 @@ def bg_for(kind):
     return THEMES[THEME]["hero" if kind in ("hook", "cta") else "body"]
 
 
+def lum(c):
+    return (0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]) / 255
+
+
 def is_dark(kind):
-    return bg_for(kind) == BLUE
+    return lum(bg_for(kind)) < 0.45
 
 
 def tint(bg, k=0.04):
@@ -417,7 +426,7 @@ def make_cover(beat):
     """Profile-grid cover (owner 28 Nov): one template for every Reel so the grid reads as a series.
     Everything that matters sits inside the 3:4 centre: label, huge title with gold keyword, Pietro in the scene."""
     bg = bg_for("hook")
-    dark = bg == BLUE
+    dark = lum(bg) < 0.45
     fg = CREAM if dark else BLUE
     img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
@@ -509,7 +518,8 @@ def draw_beat(beat, t, dur, idx, n, level, img):
     if kind == "hook":
         k = pop(t / 0.35)
         tag(d, beat["series"], min(t / 0.25, 1), CREAM if dark else BLUE, BLUE if dark else CREAM)
-        y = hook_title(d, beat["title"], beat.get("hl", ""), M, 330, t, hfg, hdim, dark)
+        y = hook_title(d, beat["title"], beat.get("hl", ""), M, 600 if STYLE.get("title") == "center" else 330,
+                       t, hfg, hdim, dark)
         sub_end = y
         if beat.get("sub"):                            # same position on every frame (no jump when it appears)
             sub_end = y + 20 + len(wrap(d, beat["sub"], font(SANS, 46), W - 2 * M)) * 46 * 1.2
@@ -584,7 +594,7 @@ def draw_beat(beat, t, dur, idx, n, level, img):
                 icons.paste_icon(img, "mouth", W - 260, 1330, 210, (t - 0.3) / 0.4, t, wiggle=True)
     elif kind == "meaning":
         tag(d, "What it means", t / 0.4, BLUE, CREAM)
-        y = text_block(d, beat["it"], font(SERIF, 72, 600), M, 330, W - 2 * M, BLUE)
+        y = text_block(d, beat["it"], font(SERIF, 72, 600), M, 330, W - 2 * M, fg)
         d.line([M, y + 30, M + 180 * ease(t / 0.5), y + 30], fill=GOLD, width=6)
         y = words_reveal(d, beat["en"], font(SANS_SB, 60), M, y + 70, W - 2 * M, t - 0.3, 0.16, NAVY, RULE)
         if beat.get("art") == "cup":
@@ -622,7 +632,7 @@ def draw_beat(beat, t, dur, idx, n, level, img):
             pics_row(img, beat["pics"][:2], W // 2, 1420, 150, t, 0.4)
     elif kind == "quiz":
         tag(d, "Quiz", t / 0.4, GOLD, NAVY)
-        text_block(d, beat["q"], font(SERIF, 76, 600), M, 300, W - 2 * M, BLUE)
+        text_block(d, beat["q"], font(SERIF, 76, 600), M, 300, W - 2 * M, fg)
         reveal = beat["_reveal"]
         opts = beat["options"]
         card_w = (W - 2 * M) // 2 - 15
@@ -733,7 +743,7 @@ def draw_beat(beat, t, dur, idx, n, level, img):
                                 fill=(255, 255, 255))
             for k, ln in enumerate(lines):
                 d.text((W / 2 - d.textlength(ln, font=cf) / 2, cy + k * 40), ln, font=cf, fill=NAVY)
-    if PIETRO_ON:                                    # handle top-right, clear of the character
+    if PIETRO_ON or BACKDROP or STYLE:               # handle top-right, clear of the character and the scene
         f = font(SANS, 30)
         # in clear space: right side of the label row, below the progress bar (never on the blue lines)
         label = (beat.get("series") or beat.get("label") or "") if kind != "cta" else ""
@@ -776,12 +786,20 @@ def loudnorm_filter(src):
 
 def main(argv):
     beats = json.loads(pathlib.Path(argv[1]).read_text())
-    global THEME, PIETRO_ON
-    THEME = beats[0].get("theme", "blue")
-    PIETRO_ON = beats[0].get("pietro", True)
+    global THEME, PIETRO_ON, STYLE
+    STYLE = beats[0].get("style") or {}
+    THEME = STYLE.get("palette") or beats[0].get("theme", "blue")
+    PIETRO_ON = STYLE.get("pietro", beats[0].get("pietro", True))
     global BACKDROP
     BACKDROP = beats[0].get("backdrop") or scenes.pick(" ".join(str(beats[0].get(k, "")) for k in
                                                                 ("series", "title", "sub", "vo")))
+    if STYLE.get("scene") is False:
+        BACKDROP = None
+    pace = float(STYLE.get("pace", 1.0))
+    if pace != 1.0:                                   # design lab: a faster cut
+        for b in beats:
+            for k, default in (("hold", 0.8), ("think", 2.0), ("after", 2.3)):
+                b[k] = round(b.get(k, default) * pace, 2)
     if THEME not in THEMES:
         raise SystemExit(f"unknown theme {THEME}")
     clips, out = pathlib.Path(argv[2]), pathlib.Path(argv[3])

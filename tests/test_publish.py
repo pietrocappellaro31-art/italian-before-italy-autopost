@@ -148,12 +148,20 @@ class Scheduling(Base):
     def test_trials_have_their_own_allowance(self):
         # owner 10 Dec 2026: 3 trial Reels a day on top of the regular posts
         regular = [post(f"r{i}", "reel", f"2026-12-01T17:3{i}:00Z") for i in range(3)]
-        trials = [post(f"t{i}", "reel", f"2026-12-01T17:4{i}:00Z", trial=True) for i in range(4)]
+        trials = [post(f"t{i}", "reel", f"2026-12-01T17:4{i}:00Z", trial=True) for i in range(5)]
         due, _ = publish.select_due(manifest(*regular, *trials), NOW)
-        self.assertEqual([p["id"] for p in due], ["r0", "r1", "r2", "t0", "t1", "t2"])
+        self.assertEqual([p["id"] for p in due], ["r0", "r1", "r2", "t0", "t1", "t2", "t3"])   # 3 hook + 1 design
         m = manifest(*trials)
         m["trials_paused"] = {"since": "x", "reason": "not eligible"}
         self.assertEqual(publish.select_due(m, NOW)[0], [])
+
+    def test_design_lab_plan(self):
+        import json, pathlib
+        plan = json.loads((pathlib.Path(publish.__file__).parent / "build" / "design_lab.json").read_text())
+        blocks = plan["blocks"]
+        self.assertEqual(len(blocks), 30)
+        self.assertEqual((blocks[0]["from"], blocks[-1]["to"]), ("2026-12-12", "2027-03-11"))
+        self.assertEqual([b["design"] for b in blocks if not b["style"]], ["D01", "D15", "D30"])
 
     def test_weekly_cap(self):
         done = [post(f"p{i}", "story", "2026-11-30T12:30:00Z", status="published", published_id=str(i),

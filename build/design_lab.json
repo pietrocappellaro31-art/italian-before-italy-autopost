@@ -1,0 +1,378 @@
+{
+ "about": "Design lab (owner 10 Dec 2026): one extra trial Reel a day, the 12:35 lesson Reel in Pietro's voice re-rendered in this 3-day block's design, published at 19:36 to non-followers only. 90 days, 30 blocks; D01, D15 and D30 are the house design as a control. Analyse by block and by dimension.",
+ "slot": "19:36",
+ "blocks": [
+  {
+   "design": "D01",
+   "from": "2026-12-12",
+   "to": "2026-12-14",
+   "label": "control: house design",
+   "style": {}
+  },
+  {
+   "design": "D02",
+   "from": "2026-12-15",
+   "to": "2026-12-17",
+   "label": "brand blue, no cartoon, no scene, normal pace, title top",
+   "style": {
+    "palette": "blue",
+    "pietro": false,
+    "scene": false,
+    "pace": 1.0,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D03",
+   "from": "2026-12-18",
+   "to": "2026-12-20",
+   "label": "brand blue, cartoon Pietro, no scene, fast cut, title center",
+   "style": {
+    "palette": "blue",
+    "pietro": true,
+    "scene": false,
+    "pace": 0.7,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D04",
+   "from": "2026-12-21",
+   "to": "2026-12-23",
+   "label": "night, cartoon Pietro, scene, fast cut, title top",
+   "style": {
+    "palette": "night",
+    "pietro": true,
+    "scene": true,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D05",
+   "from": "2026-12-24",
+   "to": "2026-12-26",
+   "label": "terracotta, cartoon Pietro, no scene, normal pace, title center",
+   "style": {
+    "palette": "terra",
+    "pietro": true,
+    "scene": false,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D06",
+   "from": "2026-12-27",
+   "to": "2026-12-29",
+   "label": "brand blue, no cartoon, no scene, normal pace, title center",
+   "style": {
+    "palette": "blue",
+    "pietro": false,
+    "scene": false,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D07",
+   "from": "2026-12-30",
+   "to": "2027-01-01",
+   "label": "terracotta, no cartoon, scene, fast cut, title center",
+   "style": {
+    "palette": "terra",
+    "pietro": false,
+    "scene": true,
+    "pace": 0.7,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D08",
+   "from": "2027-01-02",
+   "to": "2027-01-04",
+   "label": "terracotta, cartoon Pietro, no scene, fast cut, title top",
+   "style": {
+    "palette": "terra",
+    "pietro": true,
+    "scene": false,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D09",
+   "from": "2027-01-05",
+   "to": "2027-01-07",
+   "label": "brand blue, no cartoon, scene, fast cut, title top",
+   "style": {
+    "palette": "blue",
+    "pietro": false,
+    "scene": true,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D10",
+   "from": "2027-01-08",
+   "to": "2027-01-10",
+   "label": "brand blue, no cartoon, scene, normal pace, title center",
+   "style": {
+    "palette": "blue",
+    "pietro": false,
+    "scene": true,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D11",
+   "from": "2027-01-11",
+   "to": "2027-01-13",
+   "label": "pop yellow, no cartoon, no scene, normal pace, title center",
+   "style": {
+    "palette": "pop",
+    "pietro": false,
+    "scene": false,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D12",
+   "from": "2027-01-14",
+   "to": "2027-01-16",
+   "label": "pop yellow, cartoon Pietro, scene, fast cut, title center",
+   "style": {
+    "palette": "pop",
+    "pietro": true,
+    "scene": true,
+    "pace": 0.7,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D13",
+   "from": "2027-01-17",
+   "to": "2027-01-19",
+   "label": "night, cartoon Pietro, no scene, normal pace, title center",
+   "style": {
+    "palette": "night",
+    "pietro": true,
+    "scene": false,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D14",
+   "from": "2027-01-20",
+   "to": "2027-01-22",
+   "label": "night, no cartoon, scene, fast cut, title center",
+   "style": {
+    "palette": "night",
+    "pietro": false,
+    "scene": true,
+    "pace": 0.7,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D15",
+   "from": "2027-01-23",
+   "to": "2027-01-25",
+   "label": "control: house design",
+   "style": {}
+  },
+  {
+   "design": "D16",
+   "from": "2027-01-26",
+   "to": "2027-01-28",
+   "label": "pop yellow, cartoon Pietro, no scene, fast cut, title top",
+   "style": {
+    "palette": "pop",
+    "pietro": true,
+    "scene": false,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D17",
+   "from": "2027-01-29",
+   "to": "2027-01-31",
+   "label": "brand blue, cartoon Pietro, scene, fast cut, title top",
+   "style": {
+    "palette": "blue",
+    "pietro": true,
+    "scene": true,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D18",
+   "from": "2027-02-01",
+   "to": "2027-02-03",
+   "label": "pop yellow, cartoon Pietro, scene, normal pace, title center",
+   "style": {
+    "palette": "pop",
+    "pietro": true,
+    "scene": true,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D19",
+   "from": "2027-02-04",
+   "to": "2027-02-06",
+   "label": "pop yellow, no cartoon, no scene, fast cut, title center",
+   "style": {
+    "palette": "pop",
+    "pietro": false,
+    "scene": false,
+    "pace": 0.7,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D20",
+   "from": "2027-02-07",
+   "to": "2027-02-09",
+   "label": "brand blue, cartoon Pietro, no scene, normal pace, title top",
+   "style": {
+    "palette": "blue",
+    "pietro": true,
+    "scene": false,
+    "pace": 1.0,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D21",
+   "from": "2027-02-10",
+   "to": "2027-02-12",
+   "label": "terracotta, no cartoon, scene, fast cut, title top",
+   "style": {
+    "palette": "terra",
+    "pietro": false,
+    "scene": true,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D22",
+   "from": "2027-02-13",
+   "to": "2027-02-15",
+   "label": "night, cartoon Pietro, scene, normal pace, title center",
+   "style": {
+    "palette": "night",
+    "pietro": true,
+    "scene": true,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D23",
+   "from": "2027-02-16",
+   "to": "2027-02-18",
+   "label": "pop yellow, cartoon Pietro, no scene, normal pace, title top",
+   "style": {
+    "palette": "pop",
+    "pietro": true,
+    "scene": false,
+    "pace": 1.0,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D24",
+   "from": "2027-02-19",
+   "to": "2027-02-21",
+   "label": "night, no cartoon, scene, fast cut, title top",
+   "style": {
+    "palette": "night",
+    "pietro": false,
+    "scene": true,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D25",
+   "from": "2027-02-22",
+   "to": "2027-02-24",
+   "label": "night, no cartoon, scene, normal pace, title center",
+   "style": {
+    "palette": "night",
+    "pietro": false,
+    "scene": true,
+    "pace": 1.0,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D26",
+   "from": "2027-02-25",
+   "to": "2027-02-27",
+   "label": "terracotta, cartoon Pietro, scene, fast cut, title top",
+   "style": {
+    "palette": "terra",
+    "pietro": true,
+    "scene": true,
+    "pace": 0.7,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D27",
+   "from": "2027-02-28",
+   "to": "2027-03-02",
+   "label": "night, no cartoon, no scene, normal pace, title top",
+   "style": {
+    "palette": "night",
+    "pietro": false,
+    "scene": false,
+    "pace": 1.0,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D28",
+   "from": "2027-03-03",
+   "to": "2027-03-05",
+   "label": "brand blue, no cartoon, no scene, fast cut, title center",
+   "style": {
+    "palette": "blue",
+    "pietro": false,
+    "scene": false,
+    "pace": 0.7,
+    "title": "center"
+   }
+  },
+  {
+   "design": "D29",
+   "from": "2027-03-06",
+   "to": "2027-03-08",
+   "label": "terracotta, cartoon Pietro, scene, normal pace, title top",
+   "style": {
+    "palette": "terra",
+    "pietro": true,
+    "scene": true,
+    "pace": 1.0,
+    "title": "top"
+   }
+  },
+  {
+   "design": "D30",
+   "from": "2027-03-09",
+   "to": "2027-03-11",
+   "label": "control: house design",
+   "style": {}
+  }
+ ]
+}

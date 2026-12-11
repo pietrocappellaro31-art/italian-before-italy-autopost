@@ -85,15 +85,20 @@ def main(argv):
     manifest = publish.load_manifest()
     by_id = {p["id"]: p for p in manifest["posts"]}
     now = datetime.now(timezone.utc)
-    rows, prev = [], []
+    rows, prev, all_rows = [], [], []
     for pid, rec in data.get("posts", {}).items():
         post = by_id.get(pid)
         if not post:
             continue
         when = publish.utc(rec.get("published_utc") or rec["scheduled_utc"])
-        row = {"id": pid, "type": rec["type"], "m": rec.get("metrics", {}), "slot": slot(post),
+        row = {"id": pid, "type": "trial reel" if post.get("trial") else rec["type"], "m": rec.get("metrics", {}),
+               "slot": slot(post),
                "title": first_line(post), "promo": rec.get("promo"), "when": when,
-               "dur": duration(post) if rec["type"] == "reel" and now - when <= timedelta(days=days) else None}
+               "experiment": post.get("experiment"),
+               "dur": duration(post) if rec["type"] == "reel" and (now - when <= timedelta(days=days)
+                                                                   or post.get("experiment")) else None}
+        if post.get("experiment"):
+            all_rows.append(row)
         if now - when <= timedelta(days=days):
             rows.append(row)
         elif now - when <= timedelta(days=2 * days):
@@ -158,6 +163,32 @@ def main(argv):
                       + (f" ({w['pct_watched']:.0f}%)" if w["pct_watched"] is not None else "")
                       + (f" · skip rate {w['skip_rate']}%" if w.get("skip_rate") is not None else "")
                       + f" · reach {w['reach']} · {w['slot']} · {w['title'][:70]}")
+    lab = {}
+    for r in all_rows:                                  # design lab (owner 10 Dec 2026): whole history, by block
+        if r.get("experiment"):
+            lab.setdefault(r["experiment"], []).append(r)
+    if lab:
+        plan = json.loads((ROOT / "build" / "design_lab.json").read_text())
+        label = {b["design"]: b["label"] for b in plan["blocks"]}
+        md += ["", "## Design lab (trial Reels, non-followers only; all blocks so far)",
+               "| Block | Design | Reels | Avg reach | Avg watch s | % watched | Shares | Saves |", "|---|---|---|---|---|---|---|---|"]
+        summary["design_lab"] = {}
+        for k in sorted(lab):
+            rs = lab[k]
+            reach = sum(num(r["m"], "reach") for r in rs) / len(rs)
+            ws = [watch(r) for r in rs if watch(r)[0]]
+            avg_w = sum(w[0] for w in ws) / len(ws) if ws else None
+            pcts = [w[1] for w in ws if w[1] is not None]
+            pct = sum(pcts) / len(pcts) if pcts else None
+            sh = sum(num(r["m"], "shares") for r in rs)
+            sv = sum(num(r["m"], "saved") for r in rs)
+            summary["design_lab"][k] = {"label": label.get(k, ""), "reels": len(rs), "avg_reach": round(reach, 1),
+                                        "avg_watch_s": round(avg_w, 1) if avg_w else None,
+                                        "pct_watched": round(pct, 1) if pct else None, "shares": sh, "saves": sv}
+            md.append(f"| {k} | {label.get(k, '')} | {len(rs)} | {reach:.0f} | "
+                      f"{avg_w:.1f}" if avg_w else f"| {k} | {label.get(k, '')} | {len(rs)} | {reach:.0f} | -")
+            md[-1] += f" | {pct:.0f}%" if pct else " | -"
+            md[-1] += f" | {sh} | {sv} |"
     md += ["", "## Weakest"] + [f"- {r['title']} · score {100 * score(r['m']):.1f}% · reach {num(r['m'], 'reach')}"
                                 for r in bottom]
     (ROOT / "analytics" / "report.md").write_text("\n".join(md) + "\n")

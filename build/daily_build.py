@@ -226,6 +226,20 @@ COMMENT_WORDS = ("comment",)
 # with a DIFFERENT HOOK, so the hooks are A/B tested. Spec: "trial": {"title" (<= 60), "hl", "cover"?} on reel,
 # carousel2 and reel2. Nothing else to write; a missing "trial" just means no trial for that Reel.
 TRIAL_SLOTS = {"reel": "08:35", "carousel2": "15:35", "reel2": "18:35"}
+# Owner 10 Dec 2026: DESIGN LAB, one MORE trial Reel a day for 90 days (12 Dec 2026 to 11 Mar 2027): the 12:35
+# lesson Reel in Pietro's voice re-rendered in the design of the current 3-day block (build/design_lab.json:
+# palette, cartoon on/off, scene on/off, pace, title position; D01/D15/D30 = house design as control). Automatic,
+# nothing to write in the spec. Adds to the regular posts and the 3 hook trials; replaces nothing.
+DESIGN_LAB = BUILD / "design_lab.json"
+
+
+def design_block(date):
+    if not DESIGN_LAB.exists():
+        return None
+    for b in json.loads(DESIGN_LAB.read_text())["blocks"]:
+        if b["from"] <= date <= b["to"]:
+            return b
+    return None
 HOOK_VO_WORDS = 12
 MAX_REEL_SECONDS = 24          # owner 7 Dec 2026: skip rate 60-80%, ~6 s watched; short quiz Reels, target 15-20 s
 SHARE_LINE = "send this to"    # owner 7 Dec 2026: every Reel caption asks for a share
@@ -343,6 +357,29 @@ def build_trial(beats, trial, src_name, rkey, cap_text, clips, media, manifest, 
          "--approval", f"AUTO-{date}", "--ai-generated", "true" if ai else "false", "--media", f"{name}.mp4",
          "--cover", f"{name}-cover.jpg", "--caption", str(cap.relative_to(REPO)), "--audio-kind", audio_kind,
          "--manifest", manifest, "--at", TRIAL_SLOTS[rkey], "--trial"])
+    return name
+
+
+def build_design_trial(r, block, src_name, clips, media, manifest, date):
+    """Design lab: the same Reel (same hook, same voice) in this block's design, queued as a trial at 19:36."""
+    import copy
+    beats = copy.deepcopy(r["beats"])
+    beats[0]["style"] = block["style"]
+    beats[0]["seed"] = int(beats[0].get("seed", 1)) + 101          # fresh motion even for the control blocks
+    name = src_name.replace(f"{date}-r-", f"{date}-t4-")
+    cap = REPO / "build" / "captions" / f"{name}.clean.txt"
+    cap.write_text(r["caption"].strip() + "\n", encoding="utf-8")
+    with tempfile.TemporaryDirectory() as tmp:
+        pathlib.Path(tmp, "beats.json").write_text(json.dumps(beats, ensure_ascii=False))
+        run(["python3", BUILD / "reel_anim.py", pathlib.Path(tmp, "beats.json"), clips, pathlib.Path(tmp, "out")])
+        shutil.copy(pathlib.Path(tmp, "out", "reel.mp4"), media / f"{name}.mp4")
+        shutil.copy(pathlib.Path(tmp, "out", "cover.jpg"), media / f"{name}-cover.jpg")
+    slot = json.loads(DESIGN_LAB.read_text())["slot"]
+    run(["python3", BUILD / "schedule.py", "--type", "reel", "--id", name, "--lesson", r["lesson"], "--date", date,
+         "--approval", f"AUTO-{date}", "--ai-generated", "true" if any(b.get("vo") for b in beats) else "false",
+         "--media", f"{name}.mp4", "--cover", f"{name}-cover.jpg", "--caption", str(cap.relative_to(REPO)),
+         "--audio-kind", "native_recording", "--manifest", manifest, "--at", slot, "--trial",
+         "--experiment", block["design"]])
     return name
 
 
@@ -503,6 +540,9 @@ def main(argv):
         if r.get("trial"):
             queued.append(build_trial(r["beats"], r["trial"], name, rkey, r["caption"], clips, media, manifest, date,
                                       r["lesson"], "native_recording", any(b.get("vo") for b in r["beats"])))
+        block = design_block(date) if rkey == "reel" else None
+        if block:
+            queued.append(build_design_trial(r, block, name, clips, media, manifest, date))
 
     if hp["promo"] and day.get("promo", True):
         name = f"{date}-s-book"
