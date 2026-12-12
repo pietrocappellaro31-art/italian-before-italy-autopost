@@ -3052,6 +3052,193 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-12T00:39:35+00:00"
+    },
+    {
+      "id": "2026-12-12-s-quiz-tanti-auguri",
+      "lesson_id": "IBI-L0076",
+      "type": "story",
+      "scheduled_utc": "2026-12-12T12:30:00Z",
+      "media": [
+        "2026-12-12-s-quiz-tanti-auguri.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-12",
+      "asset_hashes": {
+        "2026-12-12-s-quiz-tanti-auguri.jpg": "ffa45c82ea5748cc3a51aaa0534067d860dfa17d1bcfde51a6d7e46bd1cf98b7"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-12-c-christmas-wishes-answer-back",
+      "lesson_id": "IBI-L0077",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-12T13:10:00Z",
+      "media": [
+        "2026-12-12-c-christmas-wishes-answer-back-01.jpg",
+        "2026-12-12-c-christmas-wishes-answer-back-02.jpg",
+        "2026-12-12-c-christmas-wishes-answer-back-03.jpg",
+        "2026-12-12-c-christmas-wishes-answer-back-04.jpg",
+        "2026-12-12-c-christmas-wishes-answer-back-05.jpg",
+        "2026-12-12-c-christmas-wishes-answer-back-06.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-12-c-christmas-wishes-answer-back.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-12",
+      "asset_hashes": {
+        "2026-12-12-c-christmas-wishes-answer-back-01.jpg": "1d1444e646cd9e5f5d8acaf0ee711c2c6d1d25bf09022b853d17d2a5052837ac",
+        "2026-12-12-c-christmas-wishes-answer-back-02.jpg": "6c2069ec8f11178ab25606f588a7ea229230d66042b02efb24b750bb5673a344",
+        "2026-12-12-c-christmas-wishes-answer-back-03.jpg": "50ab75397f09ddea6e3c9eacf38e1be768dd36f551d4060a0436ffffdfc8a56e",
+        "2026-12-12-c-christmas-wishes-answer-back-04.jpg": "803b96332754b47a4dc52325aebcc975bd74e6bffd0948e8c60c039d362b12dc",
+        "2026-12-12-c-christmas-wishes-answer-back-05.jpg": "aab713537b93f45438077f89e61f0178cbbf3af0e6772d2fdd67379d30b24636",
+        "2026-12-12-c-christmas-wishes-answer-back-06.jpg": "6304d983a79e9ef47e039bfe3c5caa592222852be72d38031998114c504eae34",
+        "caption": "d3dfce7a868c6534fbce9dafa2f8e954e9593046753d882db3b72097dec7d3b0"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-12-r-buone-feste-ear-test",
+      "lesson_id": "IBI-R1212",
+      "type": "reel",
+      "scheduled_utc": "2026-12-12T17:35:00Z",
+      "media": [
+        "2026-12-12-r-buone-feste-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-12-r-buone-feste-ear-test.clean.txt",
+      "cover": "2026-12-12-r-buone-feste-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-12",
+      "asset_hashes": {
+        "2026-12-12-r-buone-feste-ear-test.mp4": "f54bc6bd5e8aef1cfa70e4fe9e1e29e61173bb3d0317bd94bffc9196141f8860",
+        "2026-12-12-r-buone-feste-ear-test-cover.jpg": "71814fe84f110081e9fe2c9d36704bcc11524d2411432984a84663c77f7a8a2e",
+        "caption": "6354fdc32e5cb0b54429747e10252358751674ca4b0e33827e2803e13d3b1a97"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-12-r3-papa-or-papa",
+      "lesson_id": "IBI-L0078",
+      "type": "reel",
+      "scheduled_utc": "2026-12-12T20:10:00Z",
+      "media": [
+        "2026-12-12-r3-papa-or-papa.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-12-r3-papa-or-papa.clean.txt",
+      "cover": "2026-12-12-r3-papa-or-papa-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-12",
+      "asset_hashes": {
+        "2026-12-12-r3-papa-or-papa.mp4": "1202f392663f2ce59d7b135322d8f8be44eb057f31875219ab1b0a739a3148c8",
+        "2026-12-12-r3-papa-or-papa-cover.jpg": "88056468af9f37db0adb9a9c77a66bd5f514ae21f853a0a936f077964fc20e13",
+        "caption": "d0d533a3548fe8a8ce62c8cdda6f478256ba7165d5341442181c259fc490521f"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-12-r-card-or-cash-ear-test",
+      "lesson_id": "IBI-L0079",
+      "type": "reel",
+      "scheduled_utc": "2026-12-13T00:05:00Z",
+      "media": [
+        "2026-12-12-r-card-or-cash-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-12-r-card-or-cash-ear-test.clean.txt",
+      "cover": "2026-12-12-r-card-or-cash-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-12",
+      "asset_hashes": {
+        "2026-12-12-r-card-or-cash-ear-test.mp4": "bd9b58a1ef5c60c6af40c7e1916d2a1e2059cfa44da0e44c4ef8d0822fba14e8",
+        "2026-12-12-r-card-or-cash-ear-test-cover.jpg": "a86e976e5032cd6e988e4dbe41739a4da5612e0e510cd8d79d5ebcc9672bebbf",
+        "caption": "c6b18e32bea1421175553da4c600572600fc3b0cb277ee1f927b9e79769387fe"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-12-t4-buone-feste-ear-test",
+      "lesson_id": "IBI-R1212",
+      "type": "reel",
+      "scheduled_utc": "2026-12-13T00:36:00Z",
+      "media": [
+        "2026-12-12-t4-buone-feste-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-12-t4-buone-feste-ear-test.clean.txt",
+      "cover": "2026-12-12-t4-buone-feste-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-12",
+      "asset_hashes": {
+        "2026-12-12-t4-buone-feste-ear-test.mp4": "b53c0090273f6a509891c1b2e62d23c1edcd6a77074b98e4f297c91f2bf31485",
+        "2026-12-12-t4-buone-feste-ear-test-cover.jpg": "71814fe84f110081e9fe2c9d36704bcc11524d2411432984a84663c77f7a8a2e",
+        "caption": "6354fdc32e5cb0b54429747e10252358751674ca4b0e33827e2803e13d3b1a97"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": true,
+      "experiment": "D01",
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
