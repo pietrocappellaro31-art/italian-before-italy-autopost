@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-12T03:18:32+00:00",
+ "generated_utc": "2026-12-12T12:53:55+00:00",
  "days": 7,
- "followers": 130,
+ "followers": 133,
  "followers_gained": 54,
  "by_type": {
   "reel": {
-   "reach": 111.7,
-   "views": 126.8,
+   "reach": 113.8,
+   "views": 129.2,
    "saved": 1.0,
    "shares": 0.6,
    "likes": 1.9,
@@ -18,12 +18,12 @@
   },
   "carousel": {
    "reach": 10.6,
-   "views": 29.9,
+   "views": 30.6,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.1,
    "comments": 0.0,
-   "follows": 0.0,
+   "follows": 0.1,
    "profile_visits": 0.0,
    "score_pct": 0.0,
    "posts": 7
@@ -55,15 +55,15 @@
    "posts": 14
   },
   "carousel": {
-   "reach": 9.3,
-   "views": 27.1,
+   "reach": 9.4,
+   "views": 27.2,
    "saved": 0.1,
    "shares": 0.1,
-   "likes": 0.1,
+   "likes": 0.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.57,
+   "score_pct": 2.04,
    "posts": 14
   },
   "story": {
@@ -82,18 +82,18 @@
  "by_slot": {
   "carousel 08:10": {
    "reach": 10.6,
-   "views": 29.9,
+   "views": 30.6,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.1,
    "comments": 0.0,
-   "follows": 0.0,
+   "follows": 0.1,
    "profile_visits": 0.0,
    "score_pct": 0.0,
    "posts": 7
   },
   "reel 12:35": {
-   "reach": 110.0,
+   "reach": 110.2,
    "views": 126.3,
    "saved": 0.7,
    "shares": 0.7,
@@ -105,8 +105,8 @@
    "posts": 6
   },
   "reel 15:10": {
-   "reach": 122.4,
-   "views": 138.0,
+   "reach": 122.6,
+   "views": 138.1,
    "saved": 1.0,
    "shares": 0.4,
    "likes": 1.9,
@@ -117,11 +117,11 @@
    "posts": 7
   },
   "reel 19:05": {
-   "reach": 102.4,
-   "views": 116.0,
+   "reach": 108.1,
+   "views": 122.9,
    "saved": 1.3,
    "shares": 0.6,
-   "likes": 1.6,
+   "likes": 1.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
@@ -141,8 +141,8 @@
    "posts": 7
   },
   "story 18:30": {
-   "reach": 6.7,
-   "views": 8.3,
+   "reach": 9.0,
+   "views": 11.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -233,13 +233,6 @@
   }
  ],
  "account_daily": {
-  "2026-12-05": {
-   "accounts_engaged": 13,
-   "profile_views": 37,
-   "reach": 305,
-   "total_interactions": 16,
-   "website_clicks": 1
-  },
   "2026-12-06": {
    "accounts_engaged": 20,
    "profile_views": 37,
@@ -285,6 +278,14 @@
    "reach": 639,
    "total_interactions": 34,
    "website_clicks": 3
+  },
+  "2026-12-12": {
+   "accounts_engaged": 10,
+   "follows_and_unfollows": null,
+   "profile_views": 41,
+   "reach": 283,
+   "total_interactions": 16,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
@@ -463,10 +464,10 @@
    "title": "Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 3.2,
+   "avg_watch_s": 5.6,
    "pct_watched": null,
-   "skip_rate": 84.2,
-   "reach": 20
+   "skip_rate": 68.9,
+   "reach": 60
   },
   {
    "id": "2026-12-11-r-mi-scusi-ear-test",
@@ -476,7 +477,7 @@
    "avg_watch_s": 4.4,
    "pct_watched": null,
    "skip_rate": 69.5,
-   "reach": 115
+   "reach": 116
   },
   {
    "id": "2026-12-11-r3-counter-or-table",
@@ -485,8 +486,8 @@
    "seconds": 0,
    "avg_watch_s": 4.0,
    "pct_watched": null,
-   "skip_rate": 79.8,
-   "reach": 102
+   "skip_rate": 79,
+   "reach": 103
   }
  ]
 }

@@ -1,22 +1,22 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-12T03:18 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-12T12:53 UTC)
 
-Followers: **130** (+54 in 7 days)
+Followers: **133** (+54 in 7 days)
 
 ## By format (averages per post; previous period in brackets)
-- **reel**: 20 posts · reach 112 · views 127 · saves 1.0 · shares 0.6 · follows 0.0 · score 1.22%  
+- **reel**: 20 posts · reach 114 · views 129 · saves 1.0 · shares 0.6 · follows 0.0 · score 1.22%  
   (before: 14 posts · reach 128 · views 144 · saves 1.1 · shares 0.6 · follows 0.0 · score 1.32%)
-- **carousel**: 7 posts · reach 11 · views 30 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
-  (before: 14 posts · reach 9 · views 27 · saves 0.1 · shares 0.1 · follows 0.0 · score 1.57%)
+- **carousel**: 7 posts · reach 11 · views 31 · saves 0.0 · shares 0.0 · follows 0.1 · score 0.0%  
+  (before: 14 posts · reach 9 · views 27 · saves 0.1 · shares 0.1 · follows 0.0 · score 2.04%)
 - **story**: 7 posts · reach 9 · views 12 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
   (before: 7 posts · reach 4 · views 5 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 
 ## By time slot (ET)
-- carousel 08:10: 7 posts · reach 11 · views 30 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- carousel 08:10: 7 posts · reach 11 · views 31 · saves 0.0 · shares 0.0 · follows 0.1 · score 0.0%
 - reel 12:35: 6 posts · reach 110 · views 126 · saves 0.7 · shares 0.7 · follows 0.0 · score 1.22%
-- reel 15:10: 7 posts · reach 122 · views 138 · saves 1.0 · shares 0.4 · follows 0.0 · score 1.04%
-- reel 19:05: 7 posts · reach 102 · views 116 · saves 1.3 · shares 0.6 · follows 0.0 · score 1.39%
+- reel 15:10: 7 posts · reach 123 · views 138 · saves 1.0 · shares 0.4 · follows 0.0 · score 1.04%
+- reel 19:05: 7 posts · reach 108 · views 123 · saves 1.3 · shares 0.6 · follows 0.0 · score 1.39%
 - story 07:30: 7 posts · reach 9 · views 12 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
-- story 18:30: 3 posts · reach 7 · views 8 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- story 18:30: 3 posts · reach 9 · views 11 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 
 ## Best posts (saves + shares per reach)
 1. Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments. · score 3.6% · reach 111
@@ -33,7 +33,7 @@ Followers: **130** (+54 in 7 days)
 5. Piacere! 1 Nice to meet you or 2 See you soon? Type 1 or 2 in the comments. · reach 121
 
 ## Reel retention (average watch time; % of the Reel watched)
-Average: 5.5 s watched
+Average: 5.6 s watched
 - 4.8 s of 0 s · skip rate 74.8% · reach 102 · 12:35 · Can you follow this Italian plan? 4 lines, from free time to the cinem
 - 7.6 s of 0 s · skip rate 67.5% · reach 189 · 19:05 · Can you hear it? 3 quick Italian sound quizzes, voiced by Pietro, a na
 - 4.9 s of 0 s · skip rate 64.9% · reach 111 · 15:10 · Quant'è or Com'è? Only one asks for the total at the till. Did you get
@@ -51,9 +51,9 @@ Average: 5.5 s watched
 - 5.7 s of 0 s · skip rate 64.3% · reach 111 · 19:05 · Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the c
 - 4.8 s of 0 s · skip rate 63.7% · reach 111 · 12:35 · Panettone or pandoro? Which one does he pick: 1 Panettone or 2 Pandoro
 - 5.5 s of 0 s · skip rate 58.8% · reach 138 · 15:10 · Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the com
-- 3.2 s of 0 s · skip rate 84.2% · reach 20 · 19:05 · Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in 
-- 4.4 s of 0 s · skip rate 69.5% · reach 115 · 12:35 · Which did you hear: 1 Mi scusi. or 2 Scusa.? Type 1 or 2 in the commen
-- 4.0 s of 0 s · skip rate 79.8% · reach 102 · 15:10 · Al banco o al tavolo? 1 At the counter or at a table? or 2 Coffee or t
+- 5.6 s of 0 s · skip rate 68.9% · reach 60 · 19:05 · Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in 
+- 4.4 s of 0 s · skip rate 69.5% · reach 116 · 12:35 · Which did you hear: 1 Mi scusi. or 2 Scusa.? Type 1 or 2 in the commen
+- 4.0 s of 0 s · skip rate 79% · reach 103 · 15:10 · Al banco o al tavolo? 1 At the counter or at a table? or 2 Coffee or t
 
 ## Weakest
 - Can you say yes to a plan in Italian? Ask, suggest the cinema, and answer. · score 0.0% · reach 10
