@@ -3045,10 +3045,10 @@
       "cap_exempt": null,
       "promo": false,
       "trial": false,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17907420723395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "17961390054401763",
+      "published_at_utc": "2026-12-12T00:40:39+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-12T00:39:35+00:00"
