@@ -1,70 +1,70 @@
 {
- "generated_utc": "2026-12-11T16:21:35+00:00",
+ "generated_utc": "2026-12-12T03:18:32+00:00",
  "days": 7,
- "followers": 126,
- "followers_gained": 50,
+ "followers": 130,
+ "followers_gained": 54,
  "by_type": {
   "reel": {
-   "reach": 116.8,
-   "views": 132.5,
-   "saved": 1.2,
+   "reach": 111.7,
+   "views": 126.8,
+   "saved": 1.0,
    "shares": 0.6,
    "likes": 1.9,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.42,
-   "posts": 19
+   "score_pct": 1.22,
+   "posts": 20
   },
   "carousel": {
-   "reach": 10.5,
-   "views": 30.2,
-   "saved": 0.1,
+   "reach": 10.6,
+   "views": 29.9,
+   "saved": 0.0,
    "shares": 0.0,
    "likes": 0.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.96,
-   "posts": 8
+   "score_pct": 0.0,
+   "posts": 7
   },
   "story": {
-   "reach": 7.4,
-   "views": 9.7,
+   "reach": 8.9,
+   "views": 12.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.1,
+   "profile_visits": 0.4,
    "score_pct": 0.0,
    "posts": 7
   }
  },
  "by_type_previous": {
   "reel": {
-   "reach": 120.2,
-   "views": 135.0,
-   "saved": 1.0,
-   "shares": 0.5,
-   "likes": 1.7,
+   "reach": 128.4,
+   "views": 143.9,
+   "saved": 1.1,
+   "shares": 0.6,
+   "likes": 2.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.17,
-   "posts": 13
+   "score_pct": 1.32,
+   "posts": 14
   },
   "carousel": {
-   "reach": 8.9,
-   "views": 25.7,
-   "saved": 0.0,
+   "reach": 9.3,
+   "views": 27.1,
+   "saved": 0.1,
    "shares": 0.1,
-   "likes": 0.2,
+   "likes": 0.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.1,
-   "posts": 13
+   "score_pct": 1.57,
+   "posts": 14
   },
   "story": {
    "reach": 3.9,
@@ -81,8 +81,8 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 10.1,
-   "views": 28.6,
+   "reach": 10.6,
+   "views": 29.9,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.1,
@@ -92,69 +92,57 @@
    "score_pct": 0.0,
    "posts": 7
   },
-  "carousel 15:10": {
-   "reach": 13.0,
-   "views": 42.0,
-   "saved": 1.0,
-   "shares": 0.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 7.69,
-   "posts": 1
-  },
   "reel 12:35": {
-   "reach": 108.8,
-   "views": 123.8,
-   "saved": 0.8,
-   "shares": 0.5,
-   "likes": 2.2,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 1.23,
-   "posts": 6
-  },
-  "reel 15:10": {
-   "reach": 124.8,
-   "views": 140.8,
-   "saved": 1.2,
-   "shares": 0.5,
-   "likes": 1.7,
+   "reach": 110.0,
+   "views": 126.3,
+   "saved": 0.7,
+   "shares": 0.7,
+   "likes": 2.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 1.22,
    "posts": 6
   },
-  "reel 19:05": {
-   "reach": 116.9,
-   "views": 132.7,
-   "saved": 1.4,
-   "shares": 0.9,
-   "likes": 2.0,
+  "reel 15:10": {
+   "reach": 122.4,
+   "views": 138.0,
+   "saved": 1.0,
+   "shares": 0.4,
+   "likes": 1.9,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.75,
+   "score_pct": 1.04,
+   "posts": 7
+  },
+  "reel 19:05": {
+   "reach": 102.4,
+   "views": 116.0,
+   "saved": 1.3,
+   "shares": 0.6,
+   "likes": 1.6,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 1.39,
    "posts": 7
   },
   "story 07:30": {
-   "reach": 7.4,
-   "views": 9.7,
+   "reach": 8.9,
+   "views": 12.4,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.1,
+   "profile_visits": 0.4,
    "score_pct": 0.0,
    "posts": 7
   },
   "story 18:30": {
-   "reach": 8.3,
-   "views": 11.0,
+   "reach": 6.7,
+   "views": 8.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -167,16 +155,10 @@
  },
  "top_by_score": [
   {
-   "id": "2026-12-04-c-formal-or-informal",
-   "title": "Formal or informal? Pick the right how are you and excuse me in Italian.",
-   "score_pct": 7.69,
-   "reach": 13
-  },
-  {
    "id": "2026-12-10-r-a-presto-ear-test",
    "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
-   "score_pct": 3.74,
-   "reach": 107
+   "score_pct": 3.6,
+   "reach": 111
   },
   {
    "id": "2026-12-05-r-sound-quiz",
@@ -191,10 +173,16 @@
    "reach": 118
   },
   {
-   "id": "2026-12-04-r-formal-or-informal",
-   "title": "Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro, a native speaker.",
-   "score_pct": 2.38,
-   "reach": 126
+   "id": "2026-12-06-r3-clock-quiz",
+   "title": "Can you read an Italian clock? Take the quiz: hours, noon and quarters.",
+   "score_pct": 2.08,
+   "reach": 192
+  },
+  {
+   "id": "2026-12-06-r-ways-to-say-goodbye",
+   "title": "Formal or friendly? 4 ways to say goodbye in Italian, voiced by Pietro, a native speaker.",
+   "score_pct": 2.02,
+   "reach": 99
   }
  ],
  "top_by_reach": [
@@ -211,17 +199,17 @@
   {
    "id": "2026-12-10-r3-sete-or-sette",
    "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
-   "reach": 132
-  },
-  {
-   "id": "2026-12-04-r-formal-or-informal",
-   "title": "Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro, a native speaker.",
-   "reach": 126
+   "reach": 138
   },
   {
    "id": "2026-12-09-r-christmas-wishes",
    "title": "Which did you hear: 1 Buon Natale! or 2 Buone feste! Type 1 or 2 in the comments.",
-   "reach": 125
+   "reach": 126
+  },
+  {
+   "id": "2026-12-09-r3-introduce-yourself-quiz",
+   "title": "Piacere! 1 Nice to meet you or 2 See you soon? Type 1 or 2 in the comments.",
+   "reach": 121
   }
  ],
  "bottom_by_score": [
@@ -291,35 +279,15 @@
    "website_clicks": 4
   },
   "2026-12-11": {
-   "accounts_engaged": 17,
+   "accounts_engaged": 21,
    "follows_and_unfollows": null,
-   "profile_views": 50,
-   "reach": 429,
-   "total_interactions": 21,
+   "profile_views": 65,
+   "reach": 639,
+   "total_interactions": 34,
    "website_clicks": 3
   }
  },
  "reels_watch": [
-  {
-   "id": "2026-12-04-r-formal-or-informal",
-   "title": "Formal or informal? 3 quick quizzes to test your ear, voiced by Pietro, a native speaker.",
-   "slot": "19:05",
-   "seconds": 0,
-   "avg_watch_s": 7.7,
-   "pct_watched": null,
-   "skip_rate": 73.2,
-   "reach": 126
-  },
-  {
-   "id": "2026-12-04-r-telling-the-time",
-   "title": "Tell the time in Italian: one question, three answers. Voiced by Pietro, a native speaker.",
-   "slot": "12:35",
-   "seconds": 0,
-   "avg_watch_s": 4.6,
-   "pct_watched": null,
-   "skip_rate": 71.2,
-   "reach": 109
-  },
   {
    "id": "2026-12-05-r-cinema-plans",
    "title": "Can you follow this Italian plan? 4 lines, from free time to the cinema. Both parts voiced",
@@ -437,8 +405,8 @@
    "seconds": 0,
    "avg_watch_s": 6.5,
    "pct_watched": null,
-   "skip_rate": 53.2,
-   "reach": 125
+   "skip_rate": 53.6,
+   "reach": 126
   },
   {
    "id": "2026-12-09-r-price-or-time-ear-test",
@@ -467,8 +435,8 @@
    "seconds": 0,
    "avg_watch_s": 5.7,
    "pct_watched": null,
-   "skip_rate": 64.2,
-   "reach": 107
+   "skip_rate": 64.3,
+   "reach": 111
   },
   {
    "id": "2026-12-10-r-panettone-or-pandoro",
@@ -477,8 +445,8 @@
    "seconds": 0,
    "avg_watch_s": 4.8,
    "pct_watched": null,
-   "skip_rate": 64.3,
-   "reach": 110
+   "skip_rate": 63.7,
+   "reach": 111
   },
   {
    "id": "2026-12-10-r3-sete-or-sette",
@@ -487,8 +455,38 @@
    "seconds": 0,
    "avg_watch_s": 5.5,
    "pct_watched": null,
-   "skip_rate": 58,
-   "reach": 132
+   "skip_rate": 58.8,
+   "reach": 138
+  },
+  {
+   "id": "2026-12-11-r-christmas-eve-ear-test",
+   "title": "Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in the comments.",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 3.2,
+   "pct_watched": null,
+   "skip_rate": 84.2,
+   "reach": 20
+  },
+  {
+   "id": "2026-12-11-r-mi-scusi-ear-test",
+   "title": "Which did you hear: 1 Mi scusi. or 2 Scusa.? Type 1 or 2 in the comments.",
+   "slot": "12:35",
+   "seconds": 0,
+   "avg_watch_s": 4.4,
+   "pct_watched": null,
+   "skip_rate": 69.5,
+   "reach": 115
+  },
+  {
+   "id": "2026-12-11-r3-counter-or-table",
+   "title": "Al banco o al tavolo? 1 At the counter or at a table? or 2 Coffee or tea? Type 1 or 2 in t",
+   "slot": "15:10",
+   "seconds": 0,
+   "avg_watch_s": 4.0,
+   "pct_watched": null,
+   "skip_rate": 79.8,
+   "reach": 102
   }
  ]
 }
