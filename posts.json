@@ -3176,10 +3176,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17907653808395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18082383182725017",
+      "published_at_utc": "2026-12-12T20:40:00+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-12T20:39:18+00:00"
