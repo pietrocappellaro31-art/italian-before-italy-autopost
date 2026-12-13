@@ -3207,10 +3207,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17907681588395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18141267934636345",
+      "published_at_utc": "2026-12-13T00:40:10+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-13T00:39:23+00:00"
