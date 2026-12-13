@@ -90,14 +90,14 @@ def house_plan(date):
 def apply_house_plan(day):
     hp = house_plan(day["date"])
     for key in ("carousel", "carousel2"):
-        if key in day:
+        if key in day and "spec" in day[key]:
             day[key]["spec"]["theme"] = hp[key]
             for sl in day[key]["spec"]["slides"]:          # cartoon Pietro is always on (owner 26-28 Nov)
                 sl.pop("pietro", None)
     if "story" in day:
         day["story"]["spec"]["theme"] = hp["story"]
     for key, mood, book, flag in (("reel", "mood", "book", "flag"), ("reel2", "mood2", "book2", "flag2")):
-        if key in day:
+        if key in day and "beats" in day[key]:            # motion Reels carry their own look (brand.json)
             beats = day[key]["beats"]
             beats[0]["theme"], beats[0]["mood"] = hp[key], hp[mood]
             beats[0]["flag"] = hp[flag]
@@ -158,7 +158,7 @@ def lint_graphics(day):
     import icons
     problems = []
     for key in ("carousel", "carousel2"):
-        if key not in day:
+        if key not in day or "spec" not in day[key]:
             continue
         for i, sl in enumerate(day[key]["spec"]["slides"]):
             if sl["kind"] in ("cover", "phrase", "list", "compare") and not sl.get("pics"):
@@ -383,6 +383,123 @@ def build_design_trial(r, block, src_name, clips, media, manifest, date):
     return name
 
 
+# ------------------------------------------------------------------------------------------- motion standard
+# Owner 13 Dec 2026 (23:35): the motion engine (build/motion/, brand.json) is THE standard for every Reel from
+# now on: word-by-word captions in the channel's colours, living background, stage scenes (listen, quiz, chat,
+# list, arrows, circles, cup, stamp), context sound effects, the "Follow for more" outro, -14 LUFS, captions file,
+# automated QC. A Reel spec with "motion": {...} is rendered by it; the old cartoon renderer stays only for older
+# specs. The 15:10 Reel is carousel2's "motion" script (narration only, no Italian audio).
+MOTION = BUILD / "motion"
+BOOK_LINE = "Book an intro session with Pietro."
+
+
+def motion_clips(script):
+    out = []
+    for b in script["beats"]:
+        v = b["visual"]
+        if v.get("clip"):
+            out.append((v["clip"], v.get("text")))
+        for m in v.get("messages", []):
+            out.append((m["clip"], m["text"]))
+    return out
+
+
+def lint_motion(script, allowed, manifest_texts, voice_ok=True):
+    sys.path.insert(0, str(BUILD))
+    import voice
+    problems = []
+    beats = script.get("beats") or []
+    if len(beats) < 3:
+        problems.append("motion: at least 3 beats (hook, body, booking)")
+        return problems
+    if len(beats[0]["say"].split()) > 7:
+        problems.append("motion: the hook line is at most 7 words (one phrase that stops the scroll in 2 s)")
+    if BOOK_LINE.lower() not in beats[-1]["say"].lower():
+        problems.append(f"motion: the last beat must say '{BOOK_LINE} Link in bio.' (the engine adds 'Follow for more.')")
+    for i, b in enumerate(beats):
+        for key in ("say", "reveal_say"):
+            line = b.get(key) if key == "say" else b["visual"].get(key)
+            if line and voice_ok:
+                try:
+                    voice.check_english(line)
+                    voice.check_speakable(line)
+                except Exception as e:                  # the narrator speaks English only, and every word
+                    problems.append(f"motion beat {i + 1} {key}: {e}")
+        if b["visual"]["type"] == "list" and len(b["say"].split()) < 2 * len(b["visual"].get("items", [])):
+            problems.append(f"motion beat {i + 1}: a list beat must narrate its items (about 2+ words per item), "
+                            "or the list plays in silence (QC voice-gap limit 1.2 s)")
+        if b["visual"]["type"] not in ("cup", "chat", "list", "arrows", "circles", "stamp", "listen", "quiz"):
+            problems.append(f"motion beat {i + 1}: unknown scene {b['visual']['type']}")
+    for cid, txt in motion_clips(script):
+        if allowed is not None and cid not in allowed:
+            problems.append(f"motion: clip {cid} is outside this Reel's lesson")
+        if cid not in manifest_texts:
+            problems.append(f"motion: unknown clip {cid}")
+        elif txt is not None and txt != manifest_texts[cid]:
+            problems.append(f"motion: on-screen text for {cid} must be exactly '{manifest_texts[cid]}'")
+    return problems
+
+
+def build_motion(script, name, caption, clips, media, manifest, date, lesson, at, audio_kind, trial=None, trial_at=None,
+                 series_counter=None):
+    """Render a Reel with the motion engine, check its QC, queue it (and its hook trial)."""
+    import copy
+    sys.path.insert(0, str(MOTION))
+    import engine
+    queued = []
+    sp_state = MOTION / "series_state.json"                   # episode numbers per series, stable on rebuild
+    st = json.loads(sp_state.read_text()) if sp_state.exists() else {"next": {}, "by_id": {}}
+    ser = script.get("series", "cafe")
+    if name not in st["by_id"]:
+        st["by_id"][name] = st["next"].get(ser, 1)
+        st["next"][ser] = st["by_id"][name] + 1
+    script["episode"] = st["by_id"][name]
+    if f"{date}-r3-" in name:
+        script["flag"] = True                                   # Italian flag on the 15:10 Reel's cover
+    if not os.environ.get("IBI_DRY_EPISODES"):
+        sp_state.write_text(json.dumps(st, indent=1, sort_keys=True) + "\n")
+    for b in script["beats"]:                                  # the passport stamp shows the post's year
+        if b["visual"]["type"] == "stamp":
+            b["visual"].setdefault("year", date[:4])
+    jobs = [(script, name, at, False)]
+    if trial:
+        ts = copy.deepcopy(script)
+        ts["beats"][0]["say"], ts["beats"][0]["show"] = trial["say"], trial.get("show", trial["say"])
+        tname = name.replace(f"{date}-r3-", f"{date}-t3-").replace(f"{date}-r-", f"{date}-t{1 if at == '12:35' else 2}-")
+        jobs.append((ts, tname, trial_at, True))
+    for sc, nm, slot, is_trial in jobs:
+        with tempfile.TemporaryDirectory() as tmp:
+            sp = pathlib.Path(tmp, "script.json")
+            sp.write_text(json.dumps(sc, ensure_ascii=False))
+            qc = engine.render(str(sp), clips, str(pathlib.Path(tmp, "out")))
+            if not qc["passed"]:
+                bad = {k: v for k, v in qc["checks"].items() if not v["ok"]}
+                raise SystemExit(f"motion QC failed for {nm}: {json.dumps(bad)}")
+            shutil.copy(pathlib.Path(tmp, "out", "reel.mp4"), media / f"{nm}.mp4")
+            shutil.copy(pathlib.Path(tmp, "out", "cover.jpg"), media / f"{nm}-cover.jpg")
+            shutil.copy(pathlib.Path(tmp, "out", "captions.srt"), pathlib.Path("/tmp") / f"{nm}.srt")
+        cap_text = caption
+        if is_trial:
+            lines = caption.strip().split("\n")
+            lines[0] = trial.get("line") or trial["say"]
+            cap_text = "\n".join(lines)
+        cap = REPO / "build" / "captions" / f"{nm}.clean.txt"
+        cap.write_text(cap_text.strip() + "\n", encoding="utf-8")
+        run(["python3", BUILD / "schedule.py", "--type", "reel", "--id", nm, "--lesson", lesson, "--date", date,
+             "--approval", f"AUTO-{date}", "--ai-generated", "true", "--media", f"{nm}.mp4", "--cover", f"{nm}-cover.jpg",
+             "--caption", str(cap.relative_to(REPO)), "--audio-kind", audio_kind, "--manifest", manifest,
+             "--at", slot] + (["--trial"] if is_trial else []))
+        queued.append(nm)
+    return queued
+
+
+def manifest_texts(clips_dir):
+    m = json.loads((pathlib.Path(clips_dir).resolve().parent / "clip-manifest.json").read_text())
+    cl = m.get("clips", m)
+    items = cl.items() if isinstance(cl, dict) else [(c["id"], c) for c in cl]
+    return {k: v["text"] for k, v in items}
+
+
 def run(cmd):
     out = subprocess.run(cmd, cwd=REPO, capture_output=True, text=True)
     if out.returncode:
@@ -464,6 +581,17 @@ def main(argv):
         if ckey not in day:
             continue
         c = day[ckey]
+        if ckey == "carousel2" and c.get("motion"):
+            std = lint_motion(c["motion"], set(), manifest_texts(clips)) + lint_caption(c["caption"]) \
+                + lint_engagement(c["caption"], ckey)
+            if BOOK_CAPTION.lower() not in c["caption"].lower():
+                std.append(f"Reel caption must include '{BOOK_CAPTION}'")
+            if std:
+                raise SystemExit(f"15:10 motion Reel standard not met:\n  " + "\n  ".join(std))
+            queued += build_motion(c["motion"], f"{date}-r3-{c['id_slug']}", c["caption"], clips, media, manifest,
+                                   date, c["lesson"], SECOND_SLOTS["carousel2"], "approved_non_teaching",
+                                   c.get("trial"), TRIAL_SLOTS["carousel2"])
+            continue
         as_reel = ckey == "carousel2" and c.get("as_reel", True)
         name = f"{date}-{'r3' if as_reel else 'c'}-{c['id_slug']}"
         problems = lint_caption(c["caption"]) + lint_engagement(c["caption"], ckey)
@@ -496,6 +624,21 @@ def main(argv):
         if rkey not in day:
             continue
         r = day[rkey]
+        if r.get("motion"):
+            name = f"{date}-r-{r['id_slug']}"
+            allowed = calendar_clips(clips, date)[0 if rkey == "reel" else 1]
+            std = lint_motion(r["motion"], allowed, manifest_texts(clips)) + lint_caption(r["caption"]) \
+                + lint_engagement(r["caption"], rkey)
+            if BOOK_CAPTION.lower() not in r["caption"].lower():
+                std.append(f"Reel caption must include '{BOOK_CAPTION}'")
+            if r.get("trial") and not r["trial"].get("say"):
+                std.append("trial on a motion Reel needs a new hook line: {\"say\", \"show\"}")
+            if std:
+                raise SystemExit(f"Reel standard not met ({rkey}):\n  " + "\n  ".join(std))
+            queued += build_motion(r["motion"], name, r["caption"], clips, media, manifest, date, r["lesson"],
+                                   SECOND_SLOTS.get(rkey, "12:35"), "native_recording", r.get("trial"),
+                                   TRIAL_SLOTS[rkey])
+            continue
         std = lint_reel_standard(r) + lint_engagement(r.get("caption", ""), rkey)
         allowed = calendar_clips(clips, date)[0 if rkey == "reel" else 1]
         if allowed is not None:                            # each Reel uses only its calendar lesson's clips

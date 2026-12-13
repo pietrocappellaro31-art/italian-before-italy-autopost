@@ -304,19 +304,21 @@ def build_timeline(script, clips_dir, work):
         say_words = say.split()
         if [w for w, _ in toks] != say_words:
             raise SystemExit(f"beat {bi + 1}: show must be the spoken words (say) with *stars* only")
-        cur = t
-        for ch in chunks(toks):
-            text = " ".join(w for w, _ in ch)
-            wav = pathlib.Path(work, f"n{len(phrases):02d}.wav")
-            voice.narrate(text, str(wav))
-            a = trim(to48k(wav, pathlib.Path(work, "tmp.f32")))
-            i = int(cur * SR)
-            voice_track[i:i + len(a)] += a
-            wt = word_times(a, [w for w, _ in ch])
-            ph = {"beat": bi, "words": [{"w": w, "emph": e, "t": cur + s, "end": cur + en}
-                                         for (w, e), (s, en) in zip(ch, wt)], "end": cur + len(a) / SR}
-            phrases.append(ph)
-            cur = ph["end"] + 0.14
+        def speak(toks_, cur):
+            for ch in chunks(toks_):
+                text = " ".join(w for w, _ in ch)
+                wav = pathlib.Path(work, f"n{len(phrases):02d}.wav")
+                voice.narrate(text, str(wav))
+                a = trim(to48k(wav, pathlib.Path(work, "tmp.f32")))
+                i = int(cur * SR)
+                voice_track[i:i + len(a)] += a
+                wt = word_times(a, [w for w, _ in ch])
+                ph = {"beat": bi, "words": [{"w": w, "emph": e, "t": cur + s, "end": cur + en}
+                                             for (w, e), (s, en) in zip(ch, wt)], "end": cur + len(a) / SR}
+                phrases.append(ph)
+                cur = ph["end"] + 0.14
+            return cur
+        cur = speak(toks, t)
         b["narration_end"] = cur
         v = beat["visual"]
         scene_end = cur
@@ -354,6 +356,30 @@ def build_timeline(script, clips_dir, work):
             closing = prev.get("type") == "circles" and v["gap"] < prev.get("gap", 9999)
             events.append(("swell_up" if closing else "swell_down", b["start"]))
             scene_end = max(scene_end, b["start"] + 1.4)
+        if v["type"] in ("listen", "quiz") and v.get("clip"):
+            clip = trim(to48k(pathlib.Path(clips_dir, v["clip"] + ".flac"), pathlib.Path(work, "tmp.f32")), 0.04)
+            at = cur + 0.1
+            i = int(at * SR)
+            voice_track[i:i + len(clip)] += clip
+            v["_clip"] = (at - b["start"], at - b["start"] + len(clip) / SR)
+            events.append(("card_in" if v["type"] == "listen" else "swoop_up", at - 0.25))
+            scene_end = max(scene_end, at + len(clip) / SR)
+        if v["type"] == "listen":
+            v["_en_at"] = scene_end - b["start"] + 0.1
+            scene_end = scene_end + 1.0
+        if v["type"] == "quiz":
+            think = v.get("think", 0.9)
+            start_think = scene_end + 0.1
+            for kk in range(int(round(think / 0.5))):
+                events.append(("tick", start_think + kk * 0.5))
+            v["_reveal"] = start_think + think - b["start"]
+            events.append(("reveal", b["start"] + v["_reveal"]))
+            scene_end = start_think + think + 0.6
+            if v.get("reveal_say"):                       # the narrator says the answer as it lights up
+                rt = tokens(v.get("reveal_show", v["reveal_say"]))
+                if [w for w, _ in rt] != v["reveal_say"].split():
+                    raise SystemExit(f"beat {bi + 1}: reveal_show must be reveal_say with *stars* only")
+                scene_end = speak(rt, start_think + think + 0.15) + 0.2
         if v["type"] == "stamp" and not (beats and beats[-1]["visual"]["type"] == "stamp"):
             v["_lock"] = b["start"] + 0.95
             events.append(("lock", v["_lock"]))
@@ -413,7 +439,7 @@ def layout_phrase(ph, hook):
             x += ww + space
         for i, pw in enumerate(row):                  # pop may grow into at most 80% of the gap to each neighbour
             gap = space * 0.8
-            pw["room"] = 1 + 2 * gap / max(1.0, pw["ww"]) if len(row) > 1 else 1.35
+            pw["room"] = 1 + 0.9 * space / max(1.0, pw["ww"]) if len(row) > 1 else 1.35
         placed += row
     return placed
 
@@ -719,8 +745,120 @@ def scene_stamp(cv, lt, v, st, lock_lt):
         for i, ch in enumerate(txt):                      # letters around the band between the rings
             ang = math.radians(-150 + i * (120 / max(1, len(txt) - 1)))
             put_text(cv, ch, "headline", 34, ACC, cx + 228 * math.cos(ang), cy + 228 * math.sin(ang) - 22, a, anchor="c")
-        put_text(cv, v.get("center", "IBI"), "emphasis", 120, EMPH, cx, cy - 78, a, anchor="c")
-        put_text(cv, "2026", "semibold", 34, ACC, cx, cy + 70, a, anchor="c")
+        ctr = v.get("center", "IBI")
+        px = fit_px(ctr, "emphasis", 120, 300, 56)            # stays inside the inner ring (r 205)
+        put_text(cv, ctr, "emphasis", px, EMPH, cx, cy - 78 + (120 - px) * 0.45, a, anchor="c")
+        put_text(cv, str(v.get("year") or __import__("datetime").date.today().year), "semibold", 34, ACC,
+                 cx, cy + 70, a, anchor="c")
+
+
+def wave_bars(cv, lt, x, y, active, color, n=9):
+    for i in range(n):
+        hgt = 14 + (46 * abs(math.sin(lt * 9 + i * 0.8)) if active else 6)
+        m = rr_mask(12, hgt, 6)
+        blend_mask(cv, m, color, x + i * 22, y - hgt / 2)
+
+
+def fit_px(txt, kind, px, maxw, minpx=34):
+    while px > minpx and font(kind, px).getlength(txt) > maxw:
+        px -= 2
+    return px
+
+
+def wrap_lines(txt, kind, px, maxw):
+    lines, cur = [], ""
+    for word in txt.split():
+        trial = (cur + " " + word).strip()
+        if cur and font(kind, px).getlength(trial) > maxw:
+            lines.append(cur)
+            cur = word
+        else:
+            cur = trial
+    return lines + [cur]
+
+
+def scene_listen(cv, lt, v, st):
+    """Pietro's recorded line: the exact Italian, a live waveform while he speaks, then its English."""
+    w, h = SWH
+    c0, c1 = v.get("_clip", (0.1, 1.5))
+    k = clamp((lt - (c0 - 0.25)) / 0.35)
+    s = ease_out_back(k, 1.6)
+    px = 64
+    lines = wrap_lines(v["text"], "emphasis", px, w - 120)
+    ch = 150 + 80 * len(lines)
+    cy = h * 0.42
+    m = scaled(rr_mask(w - 20, ch, 40), max(0.05, s))
+    blend_mask(cv, m, CARD, w / 2 - m.shape[1] / 2, cy - m.shape[0] / 2, clamp(k * 3))
+    blend_mask(cv, scaled(rr_mask(w - 20, ch, 40, False, 3), max(0.05, s)), ACC, w / 2 - m.shape[1] / 2,
+               cy - m.shape[0] / 2, clamp(k * 3))
+    if k > 0.5:
+        a = clamp((k - 0.5) * 3)
+        put_text(cv, v.get("label", "Pietro, native speaker"), "semibold", 30, SEC, 60, cy - ch / 2 + 34, a)
+        wave_bars(cv, lt, w - 260, cy - ch / 2 + 54, c0 <= lt <= c1, ACC)
+        for li, ln in enumerate(lines):
+            put_text(cv, ln, "emphasis", px, EMPH, w / 2, cy - ch / 2 + 100 + li * 80, a, anchor="c")
+    en_at = v.get("_en_at", c1 + 0.1)
+    if v.get("en") and lt > en_at:
+        e = clamp((lt - en_at) / 0.3)
+        put_text(cv, "= " + v["en"], "headline", fit_px("= " + v["en"], "headline", 48, w - 60), TEXT, w / 2,
+                 cy + ch / 2 + 40 - 30 * (1 - ease_out(e)), e, anchor="c")
+
+
+def scene_quiz(cv, lt, v, st):
+    """Challenge first: options, Pietro's clip, a short countdown, then the answer lights up with its meaning."""
+    w, h = SWH
+    opts = v["options"]
+    rev = v.get("_reveal", 3.0)
+    n = len(opts)
+    gap = 26
+    ow = (w - gap * (n - 1)) / n if n <= 2 else w
+    oh = 170 if n <= 2 else 110
+    for i, o in enumerate(opts):
+        k = clamp((lt - 0.1 - i * 0.12) / 0.35)
+        s = ease_out_back(k, 1.6)
+        if n <= 2:
+            x, y = i * (ow + gap), h * 0.18
+        else:
+            x, y = 0, h * 0.06 + i * (oh + 22)
+        right = i == v["answer"]
+        revealed = lt >= rev
+        fill = ACC if (revealed and right) else CARD
+        m = scaled(rr_mask(ow, oh, 36), max(0.05, s))
+        op = clamp(k * 3) * (0.45 if revealed and not right else 1)
+        blend_mask(cv, m, fill, x + (ow - m.shape[1]) / 2, y + (oh - m.shape[0]) / 2, op)
+        blend_mask(cv, scaled(rr_mask(ow, oh, 36, False, 3), max(0.05, s)), ACC, x + (ow - m.shape[1]) / 2,
+                   y + (oh - m.shape[0]) / 2, op)
+        kind = "emphasis" if v.get("italian_options", True) else "headline"
+        px = fit_px(o, kind, 60 if n <= 2 else 50, ow - 50)
+        if k > 0.5:
+            put_text(cv, o, kind, px, ONACC if (revealed and right) else TEXT, x + ow / 2, y + oh / 2 - px * 0.62,
+                     op, anchor="c")
+        if revealed and right:
+            p = clamp((lt - rev) / 0.3)
+
+            def tick_(m_, kk, p=p, x=x, y=y):
+                pts = np.array([[x + ow - 70, y + 30], [x + ow - 52, y + 50], [x + ow - 22, y + 14]])
+                seg = p * 2
+                q = [pts[0], pts[0] + (pts[1] - pts[0]) * clamp(seg)]
+                if seg > 1:
+                    q.append(pts[1] + (pts[2] - pts[1]) * clamp(seg - 1))
+                cv2.polylines(m_, [(np.array(q) * kk).astype(np.int32)], False, 255, int(8 * kk), cv2.LINE_AA)
+            blend_mask(cv, shape_mask(w, h, tick_), ONACC, 0, 0)
+    c0, c1 = v.get("_clip", (None, None))
+    if c0 is not None:
+        wave_bars(cv, lt, w / 2 - 99, h * 0.58 if n <= 2 else h * 0.74, c0 <= lt <= c1, ACC)
+    if lt < rev and c1 is not None and lt > c1:            # countdown ring
+        q = clamp((lt - c1) / max(0.1, rev - c1))
+
+        def ring(m_, kk, q=q):
+            cv2.ellipse(m_, (int(w / 2 * kk), int(h * 0.80 * kk)), (int(44 * kk), int(44 * kk)), -90, 0, 360 * (1 - q),
+                        255, int(8 * kk), cv2.LINE_AA)
+        blend_mask(cv, shape_mask(w, h, ring), EMPH, 0, 0)
+    if lt >= rev and v.get("explain"):
+        e = clamp((lt - rev - 0.2) / 0.3)
+        lines = wrap_lines(v["explain"], "headline", 44, w - 40)
+        for li, ln in enumerate(lines):
+            put_text(cv, ln, "headline", 44, TEXT, w / 2, h * 0.74 + li * 56 - 24 * (1 - ease_out(e)), e, anchor="c")
 
 
 # ----------------------------------------------------------------------------------------------- stage camera
@@ -765,7 +903,7 @@ class Outro:
         self.cx, self.cy = CX, 900
         self.btn = (self.cx - 180 - 135, self.cy + 150, 270, 84)       # follow button (x, y, w, h)
 
-    def draw_card(self, u):
+    def draw_card(self, u, hide_avatar=False):
         cw, ch = self.card_w, self.card_h
         cv = np.zeros((ch + 40, cw + 40, 4), np.float32)
         blend_mask(cv, rr_mask(cw, ch, 44), CARD, 16, 16)
@@ -775,8 +913,10 @@ class Outro:
         ring = shape_mask(av.shape[1] + 20, av.shape[0] + 20,
                           lambda m, k: cv2.circle(m, (int((av.shape[1] / 2 + 10) * k), int((av.shape[0] / 2 + 10) * k)),
                                                   int((av.shape[1] / 2 + 6) * k), 255, int(6 * k), cv2.LINE_AA))
-        self._paste(cv, av, ax, ay)
+        if not hide_avatar:
+            self._paste(cv, av, ax, ay)
         blend_mask(cv, ring, ACC, ax - 10, ay - 10)
+        self.av_local = (ax + av.shape[1] / 2, ay + av.shape[0] / 2)
         tx = ax + av.shape[1] + 40
         put_text(cv, BRAND["channel"]["display_name"], "headline", 44, TEXT, tx, 66)
         put_text(cv, BRAND["channel"]["handle"], "semibold", 32, SEC, tx, 126)
@@ -814,7 +954,7 @@ class Outro:
         if u < 2.10:
             if u >= 1.75:
                 fade = 1 - clamp((u - 1.75) / 0.35)
-                cv = self.draw_card(1.75)
+                cv = self.draw_card(1.75, hide_avatar=True)
                 ch, cw = cv.shape[:2]
                 bxl, byl = self.btn_local
                 bsx, bsy = self.btn_screen
@@ -840,6 +980,8 @@ class Outro:
             a = out[..., 3:]
             img[:] = img * (1 - a) + out[..., :3]
             self.btn_screen = (bsx, bsy)
+            axl, ayl = self.av_local
+            self.av_screen = (A[0, 0] * axl + A[0, 2], A[1, 1] * ayl + A[1, 2], A[0, 0])
             if 0.95 <= u <= 1.6:                                   # finger dot press + accent ripple
                 press = 1 - 0.25 * math.sin(math.pi * clamp((u - 0.95) / 0.2))
                 dot = shape_mask(90, 90, lambda m, k: cv2.circle(m, (int(45 * k), int(45 * k)), int(30 * press * k), 255,
@@ -878,21 +1020,23 @@ class Outro:
         hy = pcy - hs * 0.62
         put_text(img, BRAND["channel"]["handle"], "headline", hs, ONACC, hx, hy, 1.0, anchor="l" if e2 < 0.5 else "c")
         # avatar arc jump (~260 px high) landing on the left end of the pill
-        j = clamp((u - 1.80) / 0.40)
+        j = clamp((u - 1.75) / 0.45)
         if e2 < 0.6:
-            sx, sy = CX - 300, 640
+            sx, sy, sc0 = getattr(self, "av_screen", (CX - 300, 640, 1.9))
             ex_, ey_ = pcx - pw / 2 + 95, pcy
             ax = sx + (ex_ - sx) * j
             ay = sy + (ey_ - sy) * j - 260 * math.sin(math.pi * j)
             av = self.avatar
-            s = 0.75
+            s = sc0 + (0.75 - sc0) * ease_out(j)
             avs = cv2.resize(av, (int(av.shape[1] * s), int(av.shape[0] * s)), interpolation=cv2.INTER_AREA)
             a = avs[..., 3:] * (1 - clamp(e2 / 0.6))
             h_, w_ = avs.shape[:2]
             X, Y = int(ax - w_ / 2), int(ay - h_ / 2)
-            if 0 <= X and 0 <= Y and X + w_ <= W and Y + h_ <= H:
-                reg = img[Y:Y + h_, X:X + w_]
-                reg[:] = reg * (1 - a) + avs[..., :3] * (1 - clamp(e2 / 0.6))
+            x0, y0, x1, y1 = max(0, X), max(0, Y), min(W, X + w_), min(H, Y + h_)
+            if x1 > x0 and y1 > y0:                      # clipped at the frame edge, never skipped
+                sub = (slice(y0 - Y, y1 - Y), slice(x0 - X, x1 - X))
+                reg = img[y0:y1, x0:x1]
+                reg[:] = reg * (1 - a[sub]) + avs[sub][..., :3] * (1 - clamp(e2 / 0.6))
         if u >= 2.75 and e >= 0.75:                               # gated on the expansion
             f = clamp((u - 2.75) / 0.65)
             put_text(img, "FOLLOW FOR MORE", "headline", 58, ONACC, CX, 760, ease_out(f), anchor="c", tracking=8)
@@ -934,15 +1078,22 @@ def render(script_path, clips_dir, out_dir, stills=False):
         beats = tl["beats"]
         nframes = int(math.ceil(total * FPS))
         if stills:
-            chat_b = next(b for b in beats if b["visual"]["type"] == "chat")
-            list_b = next(b for b in beats if b["visual"]["type"] == "list")
+            chat_b = next((b for b in beats if b["visual"]["type"] == "chat"), None)
+            list_b = next((b for b in beats if b["visual"]["type"] == "list"), None)
             zoom_t = next(ph["exit"] + 0.11 for ph in tl["phrases"] if ph["zoom"])
-            stills_at = {"1-hook": tl["phrases"][0]["words"][-1]["t"] + 0.35,
-                         "2-chat-typing": chat_b["visual"]["_times"][0]["pop"] - 0.25,
-                         "3-list-mid-scroll": list_b["start"] + 0.5 + 1.0 * 0.9 + 0.17,
-                         "4-zoom-through": zoom_t,
+            stills_at = {"1-hook": tl["phrases"][0]["words"][-1]["t"] + 0.35, "4-zoom-through": zoom_t,
                          "5-outro-tap": tl["outro"] + 1.02, "6-outro-1.9": tl["outro"] + 1.9,
                          "7-outro-full": tl["outro"] + 3.0}
+            if chat_b:
+                stills_at["2-chat-typing"] = chat_b["visual"]["_times"][0]["pop"] - 0.25
+            if list_b:
+                stills_at["3-list-mid-scroll"] = list_b["start"] + 0.5 + 1.0 * 0.9 + 0.17
+            for b in beats:
+                if b["visual"]["type"] == "quiz" and "_reveal" in b["visual"]:
+                    stills_at.setdefault("8-quiz-reveal", b["start"] + b["visual"]["_reveal"] + 0.6)
+                    stills_at.setdefault("8-quiz-countdown", b["start"] + b["visual"]["_reveal"] - 0.5)
+                if b["visual"]["type"] == "listen" and "_clip" in b["visual"]:
+                    stills_at.setdefault("9-listen", b["start"] + b["visual"]["_clip"][1] + 0.6)
             (out / "stills").mkdir(exist_ok=True)
         enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                                 "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
@@ -1001,6 +1152,10 @@ def render(script_path, clips_dir, out_dir, stills=False):
                 elif typ == "circles":
                     prev = beats[j - 1]["visual"] if same_prev else None
                     scene_circles(cvs, lt, v, {"circles_prev": prev})
+                elif typ == "listen":
+                    scene_listen(cvs, lt, v, state)
+                elif typ == "quiz":
+                    scene_quiz(cvs, lt, v, state)
                 elif typ == "stamp":
                     k = j
                     while k > 0 and beats[k - 1]["visual"]["type"] == "stamp":
@@ -1050,7 +1205,7 @@ def mix_audio(tl, work, script):
     b_rms = np.sqrt(np.mean(bed ** 2)) or 1
     bed *= (v_rms * 10 ** (-12 / 20)) / b_rms                      # music bed 12 dB under the voice
     fx = np.zeros(n, np.float32)
-    names = {"boom": sfx.boom(), "ding": sfx.ding(), "ding_hi": sfx.ding(2093.0, 0.7), "swoop_up": sfx.swoop(True),
+    names = {"tick": sfx.tick(), "reveal": sfx.reveal(), "card_in": sfx.card_in(), "boom": sfx.boom(), "ding": sfx.ding(), "ding_hi": sfx.ding(2093.0, 0.7), "swoop_up": sfx.swoop(True),
              "pen": sfx.pen_tick(), "zip": sfx.zip_(), "swell_up": sfx.swell(True), "swell_down": sfx.swell(False),
              "lock": sfx.lock_click(), "soft_swell": sfx.soft_swell(), "click": sfx.click(), "whoosh": sfx.whoosh(),
              "chime": sfx.chime()}
@@ -1208,6 +1363,13 @@ def make_cover(script, tl, path, s_acc):
         y += px * 1.18
     av = avatar_image(300)
     Outro._paste(img_rgba := np.dstack([img, np.ones(img.shape[:2] + (1,), np.float32)]), av, int(W / 2 - 150), int(bot - 520))
+    if script.get("flag"):                         # waving Italian flag beside him (15:10 Reel, owner 28 Nov / 3 Dec)
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+        import scenes
+        fl = scenes.flag(300).convert("RGBA")
+        fa = np.asarray(fl, np.float32) / 255.0
+        fa[..., :3] *= fa[..., 3:] * 255                       # premultiplied, like the avatar
+        Outro._paste(img_rgba, fa, int(W / 2 + 170), int(bot - 500))
     img = img_rgba[..., :3]
     put_text(img, BRAND["channel"]["handle"], "semibold", 40, SEC, W / 2, bot - 170, anchor="c")
     Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).save(path, quality=92)
@@ -1230,7 +1392,12 @@ def run_qc(out, tl, script, safe_log, audio_qc):
     srt = (out / "captions.srt").read_text(encoding="utf-8")
     cue_ok = all(len(line.split()) <= 6 for line in srt.splitlines() if line and not line[0].isdigit())
     srt_words = [w for line in srt.splitlines() if line and not line[0].isdigit() for w in line.split()]
-    spoken = " ".join([b["say"] for b in script["beats"]][:-1] + [script["beats"][-1]["say"] + " Follow for more."]).split()
+    parts = []
+    for i, b in enumerate(script["beats"]):
+        parts.append(b["say"] + (" Follow for more." if i == len(script["beats"]) - 1 else ""))
+        if b["visual"].get("reveal_say"):
+            parts.append(b["visual"]["reveal_say"])
+    spoken = " ".join(parts).split()
     c["captions_file"] = {"ok": cue_ok and srt_words == spoken, "cues_max_6_words": cue_ok,
                           "matches_narration": srt_words == spoken}
     shown = [w["w"] for ph in tl["phrases"] for w in ph["words"]]

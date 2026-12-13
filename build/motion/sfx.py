@@ -144,3 +144,22 @@ def place(track, sound, at, gain=1.0):
     j = min(len(track), i + len(sound))
     if j > i:
         track[i:j] += sound[: j - i] * gain
+
+
+def tick():
+    """Quiz countdown: a soft wooden tick."""
+    t = _t(0.08)
+    x = np.sin(2 * np.pi * 1700 * t) * np.exp(-t * 90) + 0.4 * np.sin(2 * np.pi * 900 * t) * np.exp(-t * 60)
+    return _norm(x, 0.35)
+
+
+def reveal():
+    """Quiz answer revealed: bright pluck up a fifth."""
+    t = _t(0.7)
+    x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in ((880, 6), (1318.5, 5), (1760, 7)))
+    return _norm(x * _env(len(t), 0.004, 0, 4), 0.5)
+
+
+def card_in():
+    """Listen card arriving: short airy swell."""
+    return swell(True, 0.35)

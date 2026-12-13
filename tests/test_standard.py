@@ -65,5 +65,29 @@ class Standard(unittest.TestCase):
         self.assertFalse(hp["flag"] or hp["flag2"])
 
 
+MOTION = {"series": "quiz", "beats": [
+    {"say": "Polite or casual? Listen first.", "show": "x", "visual": {"type": "listen", "clip": "IBI-A", "text": "Come sta?", "en": "x"}},
+    {"say": "Which one is for a friend?", "show": "x", "visual": {"type": "quiz", "options": ["Come sta?", "Come stai?"],
+                                                                     "answer": 1, "clip": "IBI-B"}},
+    {"say": "Book an intro session with Pietro. Link in bio.", "show": "x", "visual": {"type": "stamp"}}]}
+
+
+class MotionStandard(unittest.TestCase):
+    def test_good_motion_passes(self):
+        self.assertEqual(daily_build.lint_motion(MOTION, {"IBI-A", "IBI-B"}, {"IBI-A": "Come sta?", "IBI-B": "Come stai?"}), [])
+
+    def test_motion_rules(self):
+        import copy
+        bad = copy.deepcopy(MOTION)
+        bad["beats"][0]["say"] = "This is a very long hook that keeps going on"
+        bad["beats"][0]["visual"]["text"] = "Come sta"
+        bad["beats"][2]["say"] = "Follow me."
+        bad["beats"].insert(2, {"say": "Three.", "show": "x", "visual": {"type": "list", "items": ["a", "b", "c"]}})
+        p = "\n".join(daily_build.lint_motion(bad, {"IBI-A"}, {"IBI-A": "Come sta?", "IBI-B": "Come stai?"}))
+        for s in ("at most 7 words", "exactly 'Come sta?'", "Book an intro session", "outside this Reel's lesson",
+                  "narrate its items"):
+            self.assertIn(s, p)
+
+
 if __name__ == "__main__":
     unittest.main()
