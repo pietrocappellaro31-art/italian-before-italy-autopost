@@ -3371,10 +3371,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17907915840395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18133009381870050",
+      "published_at_utc": "2026-12-13T20:40:15+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-13T20:39:28+00:00"
