@@ -1040,9 +1040,10 @@ def mix_audio(tl, work, script):
     n = int(total * SR) + SR // 2
     v = np.zeros(n, np.float32)
     v[:min(n, len(tl["voice"]))] = tl["voice"][:n]
-    seed = int(script.get("episode", 1)) * 7 + 3
-    bed = music.beat_score(total + 1, mood=script.get("mood", "lofi"), seed=seed)
+    track = pick_track(script)
+    bed = render_track(track, total + 1)
     bed = np.asarray(bed if bed.ndim == 1 else bed.mean(axis=1), np.float32)[:n]
+    tl["music"] = track
     bed = np.pad(bed, (0, max(0, n - len(bed))))
     act = np.abs(v) > 0.02
     v_rms = np.sqrt(np.mean(v[act] ** 2)) if act.any() else 0.1
@@ -1092,6 +1093,67 @@ def mix_audio(tl, work, script):
         if run_ > longest:
             longest, at = run_, (first + i - run_) / SR
     return {"longest_voice_gap_s": round(longest / SR, 2), "gap_at_s": round(at, 2)}
+
+
+# ----------------------------------------------------------------------------------------------- music library
+# Owner 13 Dec 2026: "vary with the music". Until licensed tracks are added (audio/music/ in the private repo with
+# their licence, see LICENSED below), the library is the channel's own composed music in many distinct versions:
+# 3 generators x moods x melodic seeds. Never the same track twice in a row, least-used first, and each use starts
+# at a fresh section of the piece.
+LIB = {"cafe": [("beat", "lofi"), ("beat", "pop"), ("score", "caffe"), ("piano", "piano"), ("piano", "piano2")],
+       "travel": [("beat", "pop"), ("beat", "bounce"), ("score", "piazza"), ("piano", "piano2")],
+       "quiz": [("beat", "bounce"), ("beat", "pop"), ("score", "lab"), ("beat", "lofi")]}
+SEEDS = (1, 2, 3, 4)
+STATE = HERE / "music_state.json"
+
+
+def catalogue(series):
+    licensed = []
+    lic_dir = pathlib.Path(os.environ.get("IBI_MUSIC_DIR", ""))
+    if lic_dir.name and lic_dir.exists():                 # licensed library, if the owner adds one
+        meta = json.loads((lic_dir / "library.json").read_text())
+        licensed = [f"lic:{t['file']}" for t in meta["tracks"] if series in t.get("series", [series])]
+    own = [f"{g}:{m}:{sd}" for g, m in LIB.get(series, LIB["cafe"]) for sd in SEEDS]
+    return licensed + own
+
+
+def pick_track(script):
+    series = script.get("series", "cafe")
+    st = json.loads(STATE.read_text()) if STATE.exists() else {"last": None, "uses": {}}
+    cands = [c for c in catalogue(series) if c != st["last"]]
+    if script.get("music"):
+        cands = [script["music"]] if script["music"] != st["last"] else cands
+    import zlib
+    key = lambda c: (st["uses"].get(c, 0), zlib.crc32(f"{c}|{script.get('episode', 1)}".encode()))
+    track = min(cands, key=key)
+    n = st["uses"].get(track, 0)
+    offset = 2.0 + (n * 13.7) % 34                         # a fresh section each time it is used
+    st["uses"][track] = n + 1
+    st["last"] = track
+    if not script.get("_dry"):
+        STATE.write_text(json.dumps(st, indent=1))
+    return {"id": track, "offset": round(offset, 1)}
+
+
+def render_track(track, seconds):
+    import music
+    kind, *rest = track["id"].split(":")
+    off = track["offset"]
+    if kind == "lic":
+        src = pathlib.Path(os.environ["IBI_MUSIC_DIR"], rest[0])
+        with tempfile.TemporaryDirectory() as w:
+            x = to48k(src, pathlib.Path(w, "m.f32"))
+        start = int(min(off, max(0, len(x) / SR - seconds - 1)) * SR)
+        return x[start:start + int(seconds * SR)]
+    mood, seed = rest[0], int(rest[1])
+    if kind == "beat":
+        x = music.beat_score(seconds + off, mood=mood, seed=seed)
+    elif kind == "score":
+        x = music.score(seconds + off, mood=mood, seed=seed)
+    else:
+        x = music.piano_score(seconds + off, mood=mood, seed=seed)
+    x = np.asarray(x if np.ndim(x) == 1 else np.mean(x, axis=1), np.float32)
+    return x[int(off * SR):]
 
 
 def write_srt(tl, path):
@@ -1185,8 +1247,13 @@ def run_qc(out, tl, script, safe_log, audio_qc):
                    "video": f"{vs['codec_name']} {vs['width']}x{vs['height']} {fps:.0f}fps",
                    "audio": f"{au['codec_name']} {au['sample_rate']} Hz {au['channels']}ch", "size_mb": round(size_mb, 1)}
     c["narrator_locked"] = {"ok": BRAND["narrator"]["voice"] == "af_heart", "voice": "Kokoro af_heart @ 0.9"}
-    c["music"] = {"ok": True, "source": "composed bed (owner rule: original music only)",
-                  "seed": int(script.get("episode", 1)) * 7 + 3}
+    prev = json.loads(STATE.read_text()).get("prev_video") if STATE.exists() else None
+    c["music"] = {"ok": tl["music"]["id"] != prev, "track": tl["music"]["id"], "offset_s": tl["music"]["offset"],
+                  "previous_video_track": prev}
+    if STATE.exists():
+        stt = json.loads(STATE.read_text())
+        stt["prev_video"] = tl["music"]["id"]
+        STATE.write_text(json.dumps(stt, indent=1))
     qc["passed"] = all(v["ok"] for v in c.values())
     qc["duration_s"] = round(tl["total"], 2)
     return qc
