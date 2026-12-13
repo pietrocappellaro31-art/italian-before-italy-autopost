@@ -230,6 +230,20 @@ class Publishing(Base):
         self.assertIn("trials_paused", m)
         self.assertNotIn("share_to_feed", sent[0])
 
+    def test_localised_trial_refusal_pauses_trials(self):
+        class Graph(FakeGraph):
+            def __call__(self, path, params=None, method="GET"):
+                if path.endswith("/media") and params and params.get("trial_params"):
+                    raise RuntimeError('Graph API 400: {"error":{"code":10,"error_subcode":2207081,'
+                                       '"error_user_msg":"L\'account Instagram non soddisfa i requisiti di prova"}}')
+                return super().__call__(path, params, method)
+
+        m = manifest(post("r", "reel", "2026-12-01T17:35:00Z"), post("t", "reel", "2026-12-01T17:36:00Z", trial=True))
+        self.assertEqual(self.run_publish(m, Graph()), 0)
+        self.assertEqual(m["posts"][0]["status"], "published")
+        self.assertEqual(m["posts"][1]["status"], "blocked")
+        self.assertIn("trials_paused", m)
+
     def test_account_mismatch_stops_everything(self):
         graph = FakeGraph(username="805scorelab")
         m = manifest(post("c", "carousel", "2026-12-01T13:10:00Z"))

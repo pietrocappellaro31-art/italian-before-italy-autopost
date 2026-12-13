@@ -540,7 +540,8 @@ def main(argv):
         if r.get("trial"):
             queued.append(build_trial(r["beats"], r["trial"], name, rkey, r["caption"], clips, media, manifest, date,
                                       r["lesson"], "native_recording", any(b.get("vo") for b in r["beats"])))
-        block = design_block(date) if rkey == "reel" else None
+        paused = json.loads(pathlib.Path(manifest).read_text()).get("trials_paused")
+        block = design_block(date) if rkey == "reel" and not paused else None
         if block:
             queued.append(build_design_trial(r, block, name, clips, media, manifest, date))
 

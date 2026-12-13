@@ -598,7 +598,9 @@ def run_publish(manifest, now, persist_fn=None):
             persist_fn(f"{post['id']} timeout")
             warn(f"  TIMEOUT: {error}")
         except Exception as error:
-            if post.get("trial") and post["status"] in ("approved", "retryable_error") and "trial" in str(error).lower():
+            # Meta may localise the message (e.g. Italian "requisiti di prova"); subcode 2207081 is the trial refusal.
+            if post.get("trial") and post["status"] in ("approved", "retryable_error") and (
+                    "trial" in str(error).lower() or "2207081" in str(error)):
                 # The account is not eligible for trial Reels (yet): pause trials, never touch regular posts.
                 post["status"] = "blocked"
                 post["last_error"] = redact(error)[:300]

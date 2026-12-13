@@ -3238,13 +3238,176 @@
       "promo": false,
       "trial": true,
       "experiment": "D01",
-      "status": "retryable_error",
+      "status": "blocked",
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
       "attempts": 1,
       "last_error": "Graph API 400 on 17841471851627616/media: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"L'account Instagram non soddisfa i requisiti di prova per i follower per creare reel d",
       "last_attempt_utc": "2026-12-13T00:40:12+00:00"
+    },
+    {
+      "id": "2026-12-13-s-quiz-solo-andata",
+      "lesson_id": "IBI-L0080",
+      "type": "story",
+      "scheduled_utc": "2026-12-13T12:30:00Z",
+      "media": [
+        "2026-12-13-s-quiz-solo-andata.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-13",
+      "asset_hashes": {
+        "2026-12-13-s-quiz-solo-andata.jpg": "453cb24f2d0e278b0025448b25c0895a4bd11032da1f6e5bf13692654ee85dac"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-13-c-train-station-recap",
+      "lesson_id": "IBI-L0081",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-13T13:10:00Z",
+      "media": [
+        "2026-12-13-c-train-station-recap-01.jpg",
+        "2026-12-13-c-train-station-recap-02.jpg",
+        "2026-12-13-c-train-station-recap-03.jpg",
+        "2026-12-13-c-train-station-recap-04.jpg",
+        "2026-12-13-c-train-station-recap-05.jpg",
+        "2026-12-13-c-train-station-recap-06.jpg",
+        "2026-12-13-c-train-station-recap-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-13-c-train-station-recap.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-13",
+      "asset_hashes": {
+        "2026-12-13-c-train-station-recap-01.jpg": "3f3acbf0d3e1c881a257f964fd7fe4cceed009af88a2a384bd90d3fb5ec6ea36",
+        "2026-12-13-c-train-station-recap-02.jpg": "d0a9a75fce4b590c518fb7736701aa6f089be038ac3db6752e174cde45728756",
+        "2026-12-13-c-train-station-recap-03.jpg": "23ea994a66a3b50447aaccf9363ada92d1ccb788f8653258e3e98ccb30050ddc",
+        "2026-12-13-c-train-station-recap-04.jpg": "370f7aa44a408dd599dd751718d84efd0cf36d418963af1c85ac759e586266c8",
+        "2026-12-13-c-train-station-recap-05.jpg": "e0fe56c2fcd26cc1c9ba5618e9c56131958f9933f718d9b2b0d6cbb2cbbd944b",
+        "2026-12-13-c-train-station-recap-06.jpg": "d3874019f00a222b6d9011c95674dca6fcf31e7b393b4895a51945b3be88b28d",
+        "2026-12-13-c-train-station-recap-07.jpg": "9eec56f8ff49bf568964bc0dc60f88b9c1138ed638b9c0892072ec3ea851c49e",
+        "caption": "01d6f9a4ea48c7796aac86af02640d875e8a93717c0c3080d8375bebfbac2cfe"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-13-r-station-ear-test",
+      "lesson_id": "IBI-R1213",
+      "type": "reel",
+      "scheduled_utc": "2026-12-13T17:35:00Z",
+      "media": [
+        "2026-12-13-r-station-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-13-r-station-ear-test.clean.txt",
+      "cover": "2026-12-13-r-station-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-13",
+      "asset_hashes": {
+        "2026-12-13-r-station-ear-test.mp4": "668c4b13d5312e7e9045962544be10e7a7ef0e472913a6ee252d72a3e3ebdb85",
+        "2026-12-13-r-station-ear-test-cover.jpg": "bf01290296590cebaaaba546299d6ac57f894c2f93db4119b6bbc55b9e108a29",
+        "caption": "3b3948f870c26686fe4a8864005bb41dbc14c3f94ada2e8fe0f0cb4886fbc42d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-13-r3-vorrei-order",
+      "lesson_id": "IBI-L0082",
+      "type": "reel",
+      "scheduled_utc": "2026-12-13T20:10:00Z",
+      "media": [
+        "2026-12-13-r3-vorrei-order.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-13-r3-vorrei-order.clean.txt",
+      "cover": "2026-12-13-r3-vorrei-order-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-13",
+      "asset_hashes": {
+        "2026-12-13-r3-vorrei-order.mp4": "692e4a097b48cc9b0cfac092cfabc90297ee5bfffee37443374a8788847fec89",
+        "2026-12-13-r3-vorrei-order-cover.jpg": "79b0cf16ba806f7103b84887a1777a15322a8c73457a43644932b28e279a3931",
+        "caption": "df959fa6436f2b022d515c2119de99397372138154601f357e7b300b8a58b681"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-13-r-capodanno-ear-test",
+      "lesson_id": "IBI-L0083",
+      "type": "reel",
+      "scheduled_utc": "2026-12-14T00:05:00Z",
+      "media": [
+        "2026-12-13-r-capodanno-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-13-r-capodanno-ear-test.clean.txt",
+      "cover": "2026-12-13-r-capodanno-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-13",
+      "asset_hashes": {
+        "2026-12-13-r-capodanno-ear-test.mp4": "c72784b8bbbc832819e5ec5de4b28d3a1c12d5d906fdd3cf7678e9f314f4b079",
+        "2026-12-13-r-capodanno-ear-test-cover.jpg": "7292879143ce8241f20e29853182a266a2b7141c763f19f335f70000bd1a2256",
+        "caption": "5432773589094cadd1c5fa33814cd3a82f68d131d0362aadf9425332a4c70360"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
-  ]
+  ],
+  "trials_paused": {
+    "since": "2026-12-13T00:48:00Z",
+    "reason": "Graph API 400, code 10, subcode 2207081: Instagram account does not meet the trial Reel requirements (set by the 13 Dec build; the publisher missed the Italian-language refusal)"
+  }
 }
