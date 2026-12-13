@@ -3207,7 +3207,7 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "container_created",
+      "status": "publish_pending",
       "container_id": "17907681588395055",
       "published_id": null,
       "published_at_utc": null,
