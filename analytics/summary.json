@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-13T12:54:33+00:00",
+ "generated_utc": "2026-12-13T14:24:37+00:00",
  "days": 7,
- "followers": 138,
- "followers_gained": 50,
+ "followers": 145,
+ "followers_gained": 57,
  "by_type": {
   "reel": {
-   "reach": 114.8,
-   "views": 130.3,
+   "reach": 115.8,
+   "views": 131.3,
    "saved": 0.9,
    "shares": 0.6,
    "likes": 1.6,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.2,
+   "score_pct": 1.23,
    "posts": 20
   },
   "carousel": {
-   "reach": 11.0,
-   "views": 29.9,
+   "reach": 9.7,
+   "views": 27.4,
    "saved": 0.1,
    "shares": 0.0,
    "likes": 0.1,
@@ -56,7 +56,7 @@
   },
   "carousel": {
    "reach": 11.5,
-   "views": 35.0,
+   "views": 35.1,
    "saved": 0.2,
    "shares": 0.1,
    "likes": 0.2,
@@ -81,8 +81,8 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 11.0,
-   "views": 29.9,
+   "reach": 9.7,
+   "views": 27.4,
    "saved": 0.1,
    "shares": 0.0,
    "likes": 0.1,
@@ -93,8 +93,8 @@
    "posts": 7
   },
   "reel 12:35": {
-   "reach": 111.7,
-   "views": 128.3,
+   "reach": 111.8,
+   "views": 128.5,
    "saved": 0.7,
    "shares": 0.5,
    "likes": 1.3,
@@ -105,27 +105,27 @@
    "posts": 6
   },
   "reel 15:10": {
-   "reach": 125.3,
-   "views": 141.7,
-   "saved": 0.9,
+   "reach": 127.3,
+   "views": 143.6,
+   "saved": 1.0,
    "shares": 0.6,
-   "likes": 2.1,
+   "likes": 2.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.02,
+   "score_pct": 1.11,
    "posts": 7
   },
   "reel 19:05": {
-   "reach": 106.9,
-   "views": 120.6,
+   "reach": 107.6,
+   "views": 121.4,
    "saved": 1.1,
    "shares": 0.6,
    "likes": 1.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.52,
+   "score_pct": 1.51,
    "posts": 7
   },
   "story 07:30": {
@@ -192,6 +192,11 @@
    "reach": 192
   },
   {
+   "id": "2026-12-12-r3-papa-or-papa",
+   "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
+   "reach": 142
+  },
+  {
    "id": "2026-12-10-r3-sete-or-sette",
    "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
    "reach": 138
@@ -199,12 +204,7 @@
   {
    "id": "2026-12-12-r-card-or-cash-ear-test",
    "title": "Which did you hear: 1 Possiamo pagare con la carta? or 2 Possiamo pagare in contanti? Type",
-   "reach": 130
-  },
-  {
-   "id": "2026-12-12-r3-papa-or-papa",
-   "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
-   "reach": 128
+   "reach": 135
   },
   {
    "id": "2026-12-09-r-christmas-wishes",
@@ -213,12 +213,6 @@
   }
  ],
  "bottom_by_score": [
-  {
-   "id": "2026-12-06-c-ways-to-say-goodbye",
-   "title": "Formal or friendly? 4 ways to say goodbye in Italian, from the hotel desk to your friends.",
-   "score_pct": 0.0,
-   "reach": 12
-  },
   {
    "id": "2026-12-07-c-paying-the-bill",
    "title": "Can you ask for the bill in Italian? 3 phrases for the end of a meal in Italy.",
@@ -230,6 +224,12 @@
    "title": "Can you ask for the bill in Italian? 3 lines for the end of a meal, voiced by Pietro, a na",
    "score_pct": 0.0,
    "reach": 115
+  },
+  {
+   "id": "2026-12-08-c-booking-a-table",
+   "title": "A che nome? = Under what name? Your answer: 1 or 2? Type it in the comments.",
+   "score_pct": 0.0,
+   "reach": 8
   }
  ],
  "account_daily": {
@@ -281,11 +281,11 @@
    "website_clicks": 1
   },
   "2026-12-13": {
-   "accounts_engaged": 14,
+   "accounts_engaged": 17,
    "follows_and_unfollows": null,
-   "profile_views": 33,
-   "reach": 408,
-   "total_interactions": 15,
+   "profile_views": 42,
+   "reach": 426,
+   "total_interactions": 19,
    "website_clicks": 1
   }
  },
@@ -467,18 +467,18 @@
    "seconds": 0,
    "avg_watch_s": 5.4,
    "pct_watched": null,
-   "skip_rate": 60.4,
-   "reach": 106
+   "skip_rate": 59.8,
+   "reach": 107
   },
   {
    "id": "2026-12-12-r-card-or-cash-ear-test",
    "title": "Which did you hear: 1 Possiamo pagare con la carta? or 2 Possiamo pagare in contanti? Type",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 5.7,
+   "avg_watch_s": 5.9,
    "pct_watched": null,
-   "skip_rate": 67.2,
-   "reach": 130
+   "skip_rate": 66.7,
+   "reach": 135
   },
   {
    "id": "2026-12-12-r3-papa-or-papa",
@@ -487,8 +487,8 @@
    "seconds": 0,
    "avg_watch_s": 6.2,
    "pct_watched": null,
-   "skip_rate": 52.3,
-   "reach": 128
+   "skip_rate": 52.1,
+   "reach": 142
   }
  ]
 }
