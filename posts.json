@@ -3309,10 +3309,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17907822189395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18125646679966008",
+      "published_at_utc": "2026-12-13T13:40:08+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-13T13:39:35+00:00"
