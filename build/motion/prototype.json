@@ -1,0 +1,119 @@
+{
+ "series": "cafe",
+ "episode": 1,
+ "mood": "lofi",
+ "beats": [
+  {
+   "say": "Order coffee in Italy like a local.",
+   "show": "Order *coffee* in Italy like a *local.*",
+   "visual": {
+    "type": "cup"
+   }
+  },
+  {
+   "say": "Here is how it sounds at the bar.",
+   "show": "Here is how it sounds at the *bar.*",
+   "visual": {
+    "type": "chat",
+    "messages": [
+     {
+      "who": "them",
+      "label": "Barista",
+      "text": "Buongiorno, cosa prende?",
+      "clip": "IBI-W01-009"
+     },
+     {
+      "who": "me",
+      "label": "You",
+      "text": "Un caffè e un cornetto, per favore.",
+      "clip": "IBI-W01-010"
+     },
+     {
+      "who": "them",
+      "label": "Barista",
+      "text": "Al banco o al tavolo?",
+      "clip": "IBI-W01-011"
+     },
+     {
+      "who": "me",
+      "label": "You",
+      "text": "Al banco, grazie.",
+      "clip": "IBI-W01-012"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Four words cover the whole bar: a coffee, please, at the counter, thank you.",
+   "show": "Four words cover the *whole bar:* a coffee, please, at the counter, thank you.",
+   "visual": {
+    "type": "list",
+    "items": [
+     "Un caffè · a coffee",
+     "Per favore · please",
+     "Al banco · at the counter",
+     "Grazie · thank you"
+    ]
+   }
+  },
+  {
+   "say": "You ask, and the coffee comes back to you.",
+   "show": "You *ask,* and the coffee comes *back* to you.",
+   "visual": {
+    "type": "arrows",
+    "lanes": [
+     {
+      "from": "You",
+      "to": "Barista",
+      "label": "Un caffè, per favore",
+      "dir": 1
+     },
+     {
+      "from": "You",
+      "to": "Barista",
+      "label": "Ecco a lei",
+      "dir": -1
+     }
+    ]
+   }
+  },
+  {
+   "say": "With strangers, keep a polite distance.",
+   "show": "With strangers, keep a *polite* distance.",
+   "visual": {
+    "type": "circles",
+    "gap": 430,
+    "left": "You",
+    "right": "Stranger",
+    "tag": "Lei · polite"
+   }
+  },
+  {
+   "say": "With friends, get close and casual.",
+   "show": "With friends, get *close* and casual.",
+   "visual": {
+    "type": "circles",
+    "gap": 170,
+    "left": "You",
+    "right": "Friend",
+    "tag": "tu · casual"
+   }
+  },
+  {
+   "say": "Now you are ready for Italy.",
+   "show": "Now you are *ready* for Italy.",
+   "visual": {
+    "type": "stamp",
+    "text": "READY FOR ITALY",
+    "center": "IBI"
+   }
+  },
+  {
+   "say": "Book an intro session with Pietro. Link in bio.",
+   "show": "Book an intro session with *Pietro.* Link in bio.",
+   "visual": {
+    "type": "stamp"
+   }
+  }
+ ]
+}

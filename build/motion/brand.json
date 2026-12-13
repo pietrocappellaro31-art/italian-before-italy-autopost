@@ -1,0 +1,68 @@
+{
+ "render_version": "M1",
+ "standard": "Motion standard adopted 13 Dec 2026 from the owner's brief (behaviour only; colours, fonts and identity are Italian Before Italy's own)",
+ "channel": {
+  "name": "Italian Before Italy",
+  "handle": "@italianbeforeitaly",
+  "display_name": "Italian Before Italy",
+  "bio_line": "Speak Italian before your trip",
+  "avatar": "cartoon Pietro (build/pietro.py, cute big-head, navy sweater, red bow tie)",
+  "niche": "Italian for English-speaking beginners and travellers",
+  "language": "English narration; Italian always in Pietro's own recorded voice"
+ },
+ "colors": {
+  "background": "#F2EFE6",
+  "text": "#0B214B",
+  "secondary": "#6B6658",
+  "accent": "#053581",
+  "accent2": "#E3A93B",
+  "emphasis": "#A8232B",
+  "card": "#FFFDF8",
+  "on_accent": "#F2EFE6"
+ },
+ "fonts": {
+  "headline": "/usr/share/fonts/opentype/inter/Inter-Bold.otf",
+  "emphasis": "/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf",
+  "regular": "/usr/share/fonts/opentype/inter/Inter-Regular.otf",
+  "semibold": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
+ },
+ "narrator": {
+  "engine": "Kokoro (sherpa-onnx)",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "approved_by": "Pietro Cappellaro",
+  "approved_on": "2026-11-22",
+  "note": "English only; never Italian (build/voice.py refuses it). Italian is always Pietro's own clip."
+ },
+ "series": {
+  "cafe": {
+   "name": "Café Italian",
+   "accent": "#A8232B"
+  },
+  "travel": {
+   "name": "Travel Italian",
+   "accent": "#E3A93B"
+  },
+  "quiz": {
+   "name": "Quick Quiz",
+   "accent": "#053581"
+  }
+ },
+ "music": {
+  "source": "composed (build/music.py)",
+  "note": "Owner rule: original music only. Licensed library (e.g. Pixabay) only if Pietro approves.",
+  "bed_db_under_voice": -12,
+  "duck": {
+   "threshold": 0.06,
+   "ratio": 2.5,
+   "attack_ms": 30,
+   "release_ms": 400
+  }
+ },
+ "safe_zone": {
+  "top": 220,
+  "bottom": 480,
+  "left": 90,
+  "right": 170
+ }
+}
