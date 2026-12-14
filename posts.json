@@ -3409,6 +3409,193 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-14T00:39:30+00:00"
+    },
+    {
+      "id": "2026-12-14-s-quiz-volentieri",
+      "lesson_id": "IBI-L0084",
+      "type": "story",
+      "scheduled_utc": "2026-12-14T12:30:00Z",
+      "media": [
+        "2026-12-14-s-quiz-volentieri.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-14",
+      "asset_hashes": {
+        "2026-12-14-s-quiz-volentieri.jpg": "b9355a15ee480ec3387df6ea39d57eea80b22b91c0ff73ce5f7d57181325ab81"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-14-c-making-plans-yes",
+      "lesson_id": "IBI-L0085",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-14T13:10:00Z",
+      "media": [
+        "2026-12-14-c-making-plans-yes-01.jpg",
+        "2026-12-14-c-making-plans-yes-02.jpg",
+        "2026-12-14-c-making-plans-yes-03.jpg",
+        "2026-12-14-c-making-plans-yes-04.jpg",
+        "2026-12-14-c-making-plans-yes-05.jpg",
+        "2026-12-14-c-making-plans-yes-06.jpg",
+        "2026-12-14-c-making-plans-yes-07.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-14-c-making-plans-yes.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-14",
+      "asset_hashes": {
+        "2026-12-14-c-making-plans-yes-01.jpg": "2e184aae0a7f6b029ffa5006f2767f71b3f0250283f8068d62a05d291b0ddef5",
+        "2026-12-14-c-making-plans-yes-02.jpg": "9241183ab3b04f3baa0c026c0bf6bc173b1b9b390a399753ad65a88c80234d31",
+        "2026-12-14-c-making-plans-yes-03.jpg": "c61c1a758308b2758fb4d1a7fcd8c43a0851350b49bf1ba9a857b9d50a6520ac",
+        "2026-12-14-c-making-plans-yes-04.jpg": "fdfacddfa29082540558d7047d0c1395f82dbb7caeccdf8280895dece08b8e0b",
+        "2026-12-14-c-making-plans-yes-05.jpg": "144e6f78d4907566fe76c43b2752e6f23c091e0912e80dd30862279f95946abd",
+        "2026-12-14-c-making-plans-yes-06.jpg": "7901941a5917f78074cc455fe97195cb85c9f23fa46869170ead829e0a326066",
+        "2026-12-14-c-making-plans-yes-07.jpg": "1ebdffea974e8f695fdab4a886eaba459a0fcf7d912e6aac209ead2d3cc97a3c",
+        "caption": "72e0082d535f243392723a17b62b98b16329af91dc5d21f8f0caa9a296a3ccb5"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-14-r-plans-ear-test",
+      "lesson_id": "IBI-R1214",
+      "type": "reel",
+      "scheduled_utc": "2026-12-14T17:35:00Z",
+      "media": [
+        "2026-12-14-r-plans-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-14-r-plans-ear-test.clean.txt",
+      "cover": "2026-12-14-r-plans-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-14",
+      "asset_hashes": {
+        "2026-12-14-r-plans-ear-test.mp4": "bec8c991ea7fa32cef8aadd56d0a7fc1e0d2f1bd42b3139b7d3f1392a460dec0",
+        "2026-12-14-r-plans-ear-test-cover.jpg": "4811c5f41ae85a48be55fe1a4ea16761754a248d2796a29be09b1258b6d79f33",
+        "caption": "6973d4fd50f1f12d5c7e6897d5be43e57c171ce2dea05db8c7506d978e41f47b"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-14-r3-cena-or-chiesa",
+      "lesson_id": "IBI-L0086",
+      "type": "reel",
+      "scheduled_utc": "2026-12-14T20:10:00Z",
+      "media": [
+        "2026-12-14-r3-cena-or-chiesa.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-14-r3-cena-or-chiesa.clean.txt",
+      "cover": "2026-12-14-r3-cena-or-chiesa-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-14",
+      "asset_hashes": {
+        "2026-12-14-r3-cena-or-chiesa.mp4": "4dacc25df14087b568d76e5038b67686c39b4d13deb65c477a39a488eb1a9c1a",
+        "2026-12-14-r3-cena-or-chiesa-cover.jpg": "5873c071af1cb409da78ab7ddc304cae974867878c771c43f4fb30ba4cc43b7e",
+        "caption": "1e29e7023ca69f5648936aa2a7ac63541924663ebf703aedd62acdb3d76ffbcd"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-14-s-book",
+      "lesson_id": "IBI-BOOK",
+      "type": "story",
+      "scheduled_utc": "2026-12-14T23:30:00Z",
+      "media": [
+        "2026-12-14-s-book.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-14",
+      "asset_hashes": {
+        "2026-12-14-s-book.jpg": "4bc3abbc0949312a4e4b4887981395508163a5a6b3d6d7928de4ab5357133e01"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-14-r-what-time-ear-test",
+      "lesson_id": "IBI-L0087",
+      "type": "reel",
+      "scheduled_utc": "2026-12-15T00:05:00Z",
+      "media": [
+        "2026-12-14-r-what-time-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-14-r-what-time-ear-test.clean.txt",
+      "cover": "2026-12-14-r-what-time-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-14",
+      "asset_hashes": {
+        "2026-12-14-r-what-time-ear-test.mp4": "d10421411634fc368eb1c09714436d9e379ea169ef45f39793204e2214029879",
+        "2026-12-14-r-what-time-ear-test-cover.jpg": "08c29b1d10a2d2f63d89d63e55f9a18772a846f5d3b9ebd4bf7cdf4b007dfdb5",
+        "caption": "4870a79aa00524779654fba8ddc4034562c032c2331c4ef9286bbea944d7affa"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ],
   "trials_paused": {
