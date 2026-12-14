@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-14T11:44:02+00:00",
+ "generated_utc": "2026-12-14T15:36:02+00:00",
  "days": 7,
- "followers": 150,
- "followers_gained": 51,
+ "followers": 154,
+ "followers_gained": 55,
  "by_type": {
   "reel": {
-   "reach": 120.7,
-   "views": 135.4,
-   "saved": 0.9,
+   "reach": 134.8,
+   "views": 153.8,
+   "saved": 1.0,
    "shares": 0.6,
-   "likes": 1.6,
+   "likes": 1.8,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.2,
+   "score_pct": 1.18,
    "posts": 20
   },
   "carousel": {
-   "reach": 11.4,
-   "views": 30.9,
+   "reach": 10.1,
+   "views": 27.6,
    "saved": 0.1,
    "shares": 0.0,
    "likes": 0.1,
@@ -29,14 +29,14 @@
    "posts": 7
   },
   "story": {
-   "reach": 11.6,
-   "views": 15.1,
+   "reach": 9.6,
+   "views": 12.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.4,
+   "profile_visits": 0.3,
    "score_pct": 0.0,
    "posts": 7
   }
@@ -55,34 +55,34 @@
    "posts": 16
   },
   "carousel": {
-   "reach": 12.8,
-   "views": 38.5,
+   "reach": 13.0,
+   "views": 39.1,
    "saved": 0.2,
    "shares": 0.1,
-   "likes": 0.6,
+   "likes": 0.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.1,
-   "score_pct": 2.02,
+   "score_pct": 1.91,
    "posts": 12
   },
   "story": {
-   "reach": 5.3,
-   "views": 7.0,
+   "reach": 7.3,
+   "views": 9.9,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.0,
+   "profile_visits": 0.1,
    "score_pct": 0.0,
    "posts": 7
   }
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 11.4,
-   "views": 30.9,
+   "reach": 10.1,
+   "views": 27.6,
    "saved": 0.1,
    "shares": 0.0,
    "likes": 0.1,
@@ -93,50 +93,50 @@
    "posts": 7
   },
   "reel 12:35": {
-   "reach": 120.0,
-   "views": 137.5,
+   "reach": 154.2,
+   "views": 182.2,
    "saved": 0.5,
    "shares": 0.5,
-   "likes": 1.5,
+   "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.82,
+   "score_pct": 0.76,
    "posts": 6
   },
   "reel 15:10": {
-   "reach": 131.4,
-   "views": 145.4,
-   "saved": 0.9,
+   "reach": 142.0,
+   "views": 159.0,
+   "saved": 1.0,
    "shares": 0.6,
    "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.97,
+   "score_pct": 1.0,
    "posts": 7
   },
   "reel 19:05": {
-   "reach": 110.4,
-   "views": 123.7,
+   "reach": 111.1,
+   "views": 124.3,
    "saved": 1.4,
    "shares": 0.6,
    "likes": 1.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.74,
+   "score_pct": 1.72,
    "posts": 7
   },
   "story 07:30": {
-   "reach": 11.6,
-   "views": 15.1,
+   "reach": 9.6,
+   "views": 12.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.4,
+   "profile_visits": 0.3,
    "score_pct": 0.0,
    "posts": 7
   },
@@ -173,37 +173,37 @@
    "reach": 109
   },
   {
-   "id": "2026-12-13-r-capodanno-ear-test",
-   "title": "Which did you hear: 1 a party with friends or 2 home with family? Type 1 or 2 in the comme",
-   "score_pct": 2.63,
-   "reach": 114
-  },
-  {
    "id": "2026-12-09-r-price-or-time-ear-test",
    "title": "Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments.",
+   "score_pct": 2.52,
+   "reach": 119
+  },
+  {
+   "id": "2026-12-13-r-capodanno-ear-test",
+   "title": "Which did you hear: 1 a party with friends or 2 home with family? Type 1 or 2 in the comme",
    "score_pct": 2.52,
    "reach": 119
   }
  ],
  "top_by_reach": [
   {
-   "id": "2026-12-12-r3-papa-or-papa",
-   "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
-   "reach": 215
+   "id": "2026-12-13-r-station-ear-test",
+   "title": "Which did you hear: 1 Scusi, dov'\u00e8 la stazione? or 2 Dov'\u00e8 il bagno? Type 1 or 2 in the co",
+   "reach": 349
   },
   {
    "id": "2026-12-13-r3-vorrei-order",
    "title": "Vorrei un caff\u00e8. Vorrei means: 1 I'd like or 2 I have? Type 1 or 2 in the comments.",
-   "reach": 145
+   "reach": 217
+  },
+  {
+   "id": "2026-12-12-r3-papa-or-papa",
+   "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
+   "reach": 216
   },
   {
    "id": "2026-12-12-r-card-or-cash-ear-test",
    "title": "Which did you hear: 1 Possiamo pagare con la carta? or 2 Possiamo pagare in contanti? Type",
-   "reach": 144
-  },
-  {
-   "id": "2026-12-13-r-station-ear-test",
-   "title": "Which did you hear: 1 Scusi, dov'\u00e8 la stazione? or 2 Dov'\u00e8 il bagno? Type 1 or 2 in the co",
    "reach": 144
   },
   {
@@ -213,12 +213,6 @@
   }
  ],
  "bottom_by_score": [
-  {
-   "id": "2026-12-07-c-paying-the-bill",
-   "title": "Can you ask for the bill in Italian? 3 phrases for the end of a meal in Italy.",
-   "score_pct": 0.0,
-   "reach": 12
-  },
   {
    "id": "2026-12-07-r-paying-the-bill",
    "title": "Can you ask for the bill in Italian? 3 lines for the end of a meal, voiced by Pietro, a na",
@@ -230,6 +224,12 @@
    "title": "A che nome? = Under what name? Your answer: 1 or 2? Type it in the comments.",
    "score_pct": 0.0,
    "reach": 9
+  },
+  {
+   "id": "2026-12-08-r-pharmacy-directions-quiz",
+   "title": "Sempre dritto: 1 Straight ahead or 2 Turn right? Type 1 or 2 in the comments.",
+   "score_pct": 0.0,
+   "reach": 62
   }
  ],
  "account_daily": {
@@ -282,11 +282,11 @@
    "website_clicks": 2
   },
   "2026-12-14": {
-   "accounts_engaged": 20,
+   "accounts_engaged": 25,
    "follows_and_unfollows": null,
-   "profile_views": 36,
-   "reach": 494,
-   "total_interactions": 29,
+   "profile_views": 44,
+   "reach": 751,
+   "total_interactions": 36,
    "website_clicks": 1
   }
  },
@@ -368,8 +368,8 @@
    "seconds": 0,
    "avg_watch_s": 4.3,
    "pct_watched": null,
-   "skip_rate": 69.2,
-   "reach": 122
+   "skip_rate": 69.5,
+   "reach": 123
   },
   {
    "id": "2026-12-10-r-a-presto-ear-test",
@@ -458,8 +458,8 @@
    "seconds": 0,
    "avg_watch_s": 6.7,
    "pct_watched": null,
-   "skip_rate": 52.1,
-   "reach": 215
+   "skip_rate": 51.9,
+   "reach": 216
   },
   {
    "id": "2026-12-13-r-capodanno-ear-test",
@@ -468,28 +468,28 @@
    "seconds": 0,
    "avg_watch_s": 5.0,
    "pct_watched": null,
-   "skip_rate": 70.3,
-   "reach": 114
+   "skip_rate": 72.2,
+   "reach": 119
   },
   {
    "id": "2026-12-13-r-station-ear-test",
    "title": "Which did you hear: 1 Scusi, dov'\u00e8 la stazione? or 2 Dov'\u00e8 il bagno? Type 1 or 2 in the co",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 5.1,
+   "avg_watch_s": 5.9,
    "pct_watched": null,
-   "skip_rate": 63.7,
-   "reach": 144
+   "skip_rate": 51.5,
+   "reach": 349
   },
   {
    "id": "2026-12-13-r3-vorrei-order",
    "title": "Vorrei un caff\u00e8. Vorrei means: 1 I'd like or 2 I have? Type 1 or 2 in the comments.",
    "slot": "15:10",
    "seconds": 0,
-   "avg_watch_s": 5.0,
+   "avg_watch_s": 4.6,
    "pct_watched": null,
-   "skip_rate": 58.9,
-   "reach": 145
+   "skip_rate": 60.1,
+   "reach": 217
   }
  ]
 }
