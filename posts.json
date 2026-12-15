@@ -3602,6 +3602,163 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-15T00:39:36+00:00"
+    },
+    {
+      "id": "2026-12-15-s-quiz-buon-anno-reply",
+      "lesson_id": "IBI-L0088",
+      "type": "story",
+      "scheduled_utc": "2026-12-15T12:30:00Z",
+      "media": [
+        "2026-12-15-s-quiz-buon-anno-reply.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-15",
+      "asset_hashes": {
+        "2026-12-15-s-quiz-buon-anno-reply.jpg": "cafc61bda2845bc521fd12345aa9aa5e48d316a0701d9cac4c11cfb084160888"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-15-c-new-year-wishes",
+      "lesson_id": "IBI-L0089",
+      "type": "carousel",
+      "scheduled_utc": "2026-12-15T13:10:00Z",
+      "media": [
+        "2026-12-15-c-new-year-wishes-01.jpg",
+        "2026-12-15-c-new-year-wishes-02.jpg",
+        "2026-12-15-c-new-year-wishes-03.jpg",
+        "2026-12-15-c-new-year-wishes-04.jpg",
+        "2026-12-15-c-new-year-wishes-05.jpg",
+        "2026-12-15-c-new-year-wishes-06.jpg"
+      ],
+      "caption_file": "build/captions/2026-12-15-c-new-year-wishes.clean.txt",
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-15",
+      "asset_hashes": {
+        "2026-12-15-c-new-year-wishes-01.jpg": "aa398f98738a5cff6a7f29fa4cd29b4ca932137c9585dc5fa53663fe5034ab07",
+        "2026-12-15-c-new-year-wishes-02.jpg": "fb71612e93e9e24c498753330e5c5b4ff6c5c24b9e24b89cdff03ee8ed437dee",
+        "2026-12-15-c-new-year-wishes-03.jpg": "eb6f13f1d0f4e4643412ab5bfc2bb8933736d8f083dcd9c8522ce9237e5daff9",
+        "2026-12-15-c-new-year-wishes-04.jpg": "c48f76ebd6d49d688d11d4a6c21e1f2cabd2fb6ff24710bb8111ba0484f8b299",
+        "2026-12-15-c-new-year-wishes-05.jpg": "1acf1023d19ffeb2df4c81e749c5faad07671bf496bae222032b891ad75969cf",
+        "2026-12-15-c-new-year-wishes-06.jpg": "86f01cab1c7f97cde6e950fecb10729ead0c8b3da121bd7ad0805585f452a4b3",
+        "caption": "05b5adb021dc2d0e94bd087036e5b75233225f028f06a35801c0bc3c84c54240"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-15-r-buon-anno-reply-ear-test",
+      "lesson_id": "IBI-R1215",
+      "type": "reel",
+      "scheduled_utc": "2026-12-15T17:35:00Z",
+      "media": [
+        "2026-12-15-r-buon-anno-reply-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-15-r-buon-anno-reply-ear-test.clean.txt",
+      "cover": "2026-12-15-r-buon-anno-reply-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-15",
+      "asset_hashes": {
+        "2026-12-15-r-buon-anno-reply-ear-test.mp4": "76ab8c41ff2cd89c761424d4a45e5fb5e68e6f4d47e27b0366b2a0ff1079631a",
+        "2026-12-15-r-buon-anno-reply-ear-test-cover.jpg": "160a376aa621e765811278bc7d0c8903b23824cbce49800a1dc65e3709fcf4de",
+        "caption": "25230e869a2bcb6732f0c3aba18e17213c17f8b38e3675a5092fa40c06cc7752"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-15-r3-gnocchi-or-grazie",
+      "lesson_id": "IBI-L0090",
+      "type": "reel",
+      "scheduled_utc": "2026-12-15T20:10:00Z",
+      "media": [
+        "2026-12-15-r3-gnocchi-or-grazie.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-15-r3-gnocchi-or-grazie.clean.txt",
+      "cover": "2026-12-15-r3-gnocchi-or-grazie-cover.jpg",
+      "audio_kind": "approved_non_teaching",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-15",
+      "asset_hashes": {
+        "2026-12-15-r3-gnocchi-or-grazie.mp4": "128e6283304757007b0921713a040bdd5f06d80281cffd1dbea19094701138d2",
+        "2026-12-15-r3-gnocchi-or-grazie-cover.jpg": "16ca2d95fd2a675965348faaa80b7df4ca8daf0ded1163a6c6b188f18bd125bb",
+        "caption": "1c5b0057fbbe0ffeb6ac496454903fa60a90164999cb1b971ec95e493a4b1e80"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-15-r-buone-feste-ear-test",
+      "lesson_id": "IBI-L0091",
+      "type": "reel",
+      "scheduled_utc": "2026-12-16T00:05:00Z",
+      "media": [
+        "2026-12-15-r-buone-feste-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-15-r-buone-feste-ear-test.clean.txt",
+      "cover": "2026-12-15-r-buone-feste-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-15",
+      "asset_hashes": {
+        "2026-12-15-r-buone-feste-ear-test.mp4": "a8d5dea71f77c16c73948edcbbcd57972ee516a31d8d443c2b8f8134ffb02b7f",
+        "2026-12-15-r-buone-feste-ear-test-cover.jpg": "5bf910302c269bc3ed51ce2e88b5a3a507c6114a1208bcff262761a0dc95139b",
+        "caption": "ea1f29d8875603ab2ee90c33b48794156bd0cb4a5a72329ac740c94d38ff4f67"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ],
   "trials_paused": {
