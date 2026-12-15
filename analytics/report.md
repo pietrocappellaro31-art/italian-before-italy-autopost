@@ -1,43 +1,40 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-14T15:36 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-15T07:35 UTC)
 
-Followers: **154** (+55 in 7 days)
+Followers: **157** (+49 in 7 days)
 
 ## By format (averages per post; previous period in brackets)
-- **reel**: 20 posts · reach 135 · views 154 · saves 1.0 · shares 0.6 · follows 0.0 · score 1.18%  
-  (before: 16 posts · reach 136 · views 153 · saves 1.4 · shares 0.8 · follows 0.0 · score 1.51%)
+- **reel**: 20 posts · reach 143 · views 160 · saves 1.1 · shares 0.6 · follows 0.0 · score 1.27%  
+  (before: 17 posts · reach 132 · views 150 · saves 1.3 · shares 0.7 · follows 0.0 · score 1.45%)
 - **carousel**: 7 posts · reach 10 · views 28 · saves 0.1 · shares 0.0 · follows 0.1 · score 0.71%  
-  (before: 12 posts · reach 13 · views 39 · saves 0.2 · shares 0.1 · follows 0.0 · score 1.91%)
-- **story**: 7 posts · reach 10 · views 12 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
+  (before: 11 posts · reach 12 · views 38 · saves 0.2 · shares 0.1 · follows 0.0 · score 2.08%)
+- **story**: 7 posts · reach 11 · views 14 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
   (before: 7 posts · reach 7 · views 10 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 
 ## By time slot (ET)
 - carousel 08:10: 7 posts · reach 10 · views 28 · saves 0.1 · shares 0.0 · follows 0.1 · score 0.71%
-- reel 12:35: 6 posts · reach 154 · views 182 · saves 0.5 · shares 0.5 · follows 0.0 · score 0.76%
-- reel 15:10: 7 posts · reach 142 · views 159 · saves 1.0 · shares 0.6 · follows 0.0 · score 1.0%
-- reel 19:05: 7 posts · reach 111 · views 124 · saves 1.4 · shares 0.6 · follows 0.0 · score 1.72%
-- story 07:30: 7 posts · reach 10 · views 12 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
-- story 18:30: 3 posts · reach 10 · views 13 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- reel 12:35: 6 posts · reach 173 · views 196 · saves 0.7 · shares 0.8 · follows 0.0 · score 0.83%
+- reel 15:10: 7 posts · reach 157 · views 174 · saves 1.1 · shares 0.4 · follows 0.0 · score 0.94%
+- reel 19:05: 7 posts · reach 102 · views 114 · saves 1.6 · shares 0.4 · follows 0.0 · score 1.98%
+- story 07:30: 7 posts · reach 11 · views 14 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- story 18:30: 3 posts · reach 6 · views 8 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 
 ## Best posts (saves + shares per reach)
 1. Preferisco il panettone. Who prefers it: 1 I do or 2 You do? Type 1 or 2 in the comments. · score 5.0% · reach 20
 2. Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments. · score 3.5% · reach 113
-3. Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in the comments. · score 2.8% · reach 109
-4. Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments. · score 2.5% · reach 119
-5. Which did you hear: 1 a party with friends or 2 home with family? Type 1 or 2 in the comme · score 2.5% · reach 119
+3. Which did you hear: 1 È l'una or 2 È mezzanotte? Type 1 or 2 in the comments. · score 2.9% · reach 35
+4. Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in the comments. · score 2.8% · reach 109
+5. Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments. · score 2.5% · reach 119
 
 ## Widest reach
-1. Which did you hear: 1 Scusi, dov'è la stazione? or 2 Dov'è il bagno? Type 1 or 2 in the co · reach 349
-2. Vorrei un caffè. Vorrei means: 1 I'd like or 2 I have? Type 1 or 2 in the comments. · reach 217
-3. papà means: 1 dad or 2 the Pope? Type 1 or 2 in the comments. · reach 216
+1. Which did you hear: 1 Scusi, dov'è la stazione? or 2 Dov'è il bagno? Type 1 or 2 in the co · reach 542
+2. Vorrei un caffè. Vorrei means: 1 I'd like or 2 I have? Type 1 or 2 in the comments. · reach 316
+3. papà means: 1 dad or 2 the Pope? Type 1 or 2 in the comments. · reach 217
 4. Which did you hear: 1 Possiamo pagare con la carta? or 2 Possiamo pagare in contanti? Type · reach 144
 5. Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments. · reach 139
 
 ## Reel retention (average watch time; % of the Reel watched)
-Average: 5.5 s watched
-- 6.3 s of 0 s · skip rate 70.9% · reach 104 · 19:05 · Can you hear it? 3 quick restaurant and money quizzes, voiced by Pietr
-- 6.4 s of 0 s · skip rate 61.9% · reach 117 · 12:35 · Can you ask for the bill in Italian? 3 lines for the end of a meal, vo
-- 4.7 s of 0 s · skip rate 71% · reach 105 · 15:10 · A sinistra: left or right? Take the directions quiz and check your ans
-- 7.5 s of 0 s · skip rate 62.1% · reach 62 · 19:05 · Sempre dritto: 1 Straight ahead or 2 Turn right? Type 1 or 2 in the co
+Average: 5.3 s watched
+- 7.4 s of 0 s · skip rate 62.7% · reach 62 · 19:05 · Sempre dritto: 1 Straight ahead or 2 Turn right? Type 1 or 2 in the co
 - 5.8 s of 0 s · skip rate 75% · reach 89 · 15:10 · You are coming back: 1 Andata e ritorno or 2 Solo andata? Type 1 or 2 
 - 6.5 s of 0 s · skip rate 53.2% · reach 127 · 19:05 · Which did you hear: 1 Buon Natale! or 2 Buone feste! Type 1 or 2 in th
 - 4.8 s of 0 s · skip rate 72.7% · reach 119 · 12:35 · Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in t
@@ -48,14 +45,17 @@ Average: 5.5 s watched
 - 6.0 s of 0 s · skip rate 65.1% · reach 109 · 19:05 · Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in 
 - 4.4 s of 0 s · skip rate 69.4% · reach 119 · 12:35 · Which did you hear: 1 Mi scusi. or 2 Scusa.? Type 1 or 2 in the commen
 - 4.1 s of 0 s · skip rate 78.5% · reach 105 · 15:10 · Al banco o al tavolo? 1 At the counter or at a table? or 2 Coffee or t
-- 5.4 s of 0 s · skip rate 60.2% · reach 108 · 12:35 · Which did you hear: 1 Buon Natale! or 2 Buone feste!? Type 1 or 2 in t
+- 5.5 s of 0 s · skip rate 59.6% · reach 109 · 12:35 · Which did you hear: 1 Buon Natale! or 2 Buone feste!? Type 1 or 2 in t
 - 5.8 s of 0 s · skip rate 66.7% · reach 144 · 19:05 · Which did you hear: 1 Possiamo pagare con la carta? or 2 Possiamo paga
-- 6.7 s of 0 s · skip rate 51.9% · reach 216 · 15:10 · papà means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.
-- 5.0 s of 0 s · skip rate 72.2% · reach 119 · 19:05 · Which did you hear: 1 a party with friends or 2 home with family? Type
-- 5.9 s of 0 s · skip rate 51.5% · reach 349 · 12:35 · Which did you hear: 1 Scusi, dov'è la stazione? or 2 Dov'è il bagno? T
-- 4.6 s of 0 s · skip rate 60.1% · reach 217 · 15:10 · Vorrei un caffè. Vorrei means: 1 I'd like or 2 I have? Type 1 or 2 in 
+- 6.8 s of 0 s · skip rate 51.6% · reach 217 · 15:10 · papà means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.
+- 5.1 s of 0 s · skip rate 72% · reach 122 · 19:05 · Which did you hear: 1 a party with friends or 2 home with family? Type
+- 5.8 s of 0 s · skip rate 58% · reach 542 · 12:35 · Which did you hear: 1 Scusi, dov'è la stazione? or 2 Dov'è il bagno? T
+- 4.5 s of 0 s · skip rate 63.8% · reach 316 · 15:10 · Vorrei un caffè. Vorrei means: 1 I'd like or 2 I have? Type 1 or 2 in 
+- 3.5 s of 0 s · skip rate 80% · reach 37 · 12:35 · Che programmi hai per domani? Is it 1 tomorrow's plans or 2 the time n
+- 4.9 s of 0 s · skip rate 71.1% · reach 35 · 19:05 · Which did you hear: 1 È l'una or 2 È mezzanotte? Type 1 or 2 in the co
+- 5.1 s of 0 s · skip rate 52.2% · reach 113 · 15:10 · 1 cena or 2 chiesa: which word starts with a K sound? Type 1 or 2 in t
 
 ## Weakest
-- Can you ask for the bill in Italian? 3 lines for the end of a meal, voiced by Pietro, a na · score 0.0% · reach 117
-- A che nome? = Under what name? Your answer: 1 or 2? Type it in the comments. · score 0.0% · reach 9
+- A che nome? = Under what name? Your answer: 1 or 2? Type it in the comments. · score 0.0% · reach 10
 - Sempre dritto: 1 Straight ahead or 2 Turn right? Type 1 or 2 in the comments. · score 0.0% · reach 62
+- You are coming back: 1 Andata e ritorno or 2 Solo andata? Type 1 or 2 in the comments. · score 0.0% · reach 89
