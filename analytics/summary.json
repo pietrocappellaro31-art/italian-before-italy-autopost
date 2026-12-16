@@ -1,65 +1,65 @@
 {
- "generated_utc": "2026-12-16T12:20:10+00:00",
+ "generated_utc": "2026-12-16T19:55:01+00:00",
  "days": 7,
- "followers": 162,
- "followers_gained": 49,
+ "followers": 167,
+ "followers_gained": 54,
  "by_type": {
   "reel": {
-   "reach": 157.4,
-   "views": 176.9,
+   "reach": 159.6,
+   "views": 179.1,
    "saved": 1.3,
    "shares": 0.6,
-   "likes": 2.0,
+   "likes": 2.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.33,
-   "posts": 18
+   "score_pct": 1.26,
+   "posts": 17
   },
   "carousel": {
-   "reach": 12.1,
-   "views": 32.6,
-   "saved": 0.1,
+   "reach": 11.8,
+   "views": 32.7,
+   "saved": 0.2,
    "shares": 0.0,
-   "likes": 0.3,
+   "likes": 0.2,
    "comments": 0.0,
-   "follows": 0.1,
+   "follows": 0.2,
    "profile_visits": 0.0,
-   "score_pct": 0.71,
-   "posts": 7
+   "score_pct": 0.83,
+   "posts": 6
   },
   "story": {
-   "reach": 11.1,
-   "views": 15.3,
+   "reach": 11.3,
+   "views": 16.2,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.4,
+   "profile_visits": 0.5,
    "score_pct": 0.0,
-   "posts": 7
+   "posts": 6
   }
  },
  "by_type_previous": {
   "reel": {
-   "reach": 124.6,
-   "views": 141.6,
+   "reach": 120.9,
+   "views": 138.2,
    "saved": 1.1,
    "shares": 0.6,
-   "likes": 2.6,
+   "likes": 2.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.25,
+   "score_pct": 1.3,
    "posts": 17
   },
   "carousel": {
-   "reach": 12.3,
-   "views": 37.5,
+   "reach": 12.6,
+   "views": 37.7,
    "saved": 0.2,
    "shares": 0.1,
-   "likes": 0.4,
+   "likes": 0.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
@@ -67,8 +67,8 @@
    "posts": 10
   },
   "story": {
-   "reach": 7.3,
-   "views": 9.4,
+   "reach": 7.4,
+   "views": 9.1,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -81,28 +81,28 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 12.1,
-   "views": 32.6,
-   "saved": 0.1,
+   "reach": 11.8,
+   "views": 32.7,
+   "saved": 0.2,
    "shares": 0.0,
-   "likes": 0.3,
+   "likes": 0.2,
    "comments": 0.0,
-   "follows": 0.1,
-   "profile_visits": 0.0,
-   "score_pct": 0.71,
-   "posts": 7
-  },
-  "reel 12:35": {
-   "reach": 177.7,
-   "views": 202.7,
-   "saved": 0.7,
-   "shares": 0.8,
-   "likes": 1.8,
-   "comments": 0.0,
-   "follows": 0.0,
+   "follows": 0.2,
    "profile_visits": 0.0,
    "score_pct": 0.83,
    "posts": 6
+  },
+  "reel 12:35": {
+   "reach": 189.4,
+   "views": 214.8,
+   "saved": 0.4,
+   "shares": 0.8,
+   "likes": 2.2,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.49,
+   "posts": 5
   },
   "reel 15:10": {
    "reach": 171.7,
@@ -118,7 +118,7 @@
   },
   "reel 19:05": {
    "reach": 122.8,
-   "views": 137.5,
+   "views": 137.7,
    "saved": 2.0,
    "shares": 0.5,
    "likes": 1.7,
@@ -129,16 +129,16 @@
    "posts": 6
   },
   "story 07:30": {
-   "reach": 11.1,
-   "views": 15.3,
+   "reach": 11.3,
+   "views": 16.2,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.4,
+   "profile_visits": 0.5,
    "score_pct": 0.0,
-   "posts": 7
+   "posts": 6
   },
   "story 18:30": {
    "reach": 9.0,
@@ -173,16 +173,16 @@
    "reach": 111
   },
   {
-   "id": "2026-12-09-r-price-or-time-ear-test",
-   "title": "Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments.",
-   "score_pct": 2.52,
-   "reach": 119
-  },
-  {
    "id": "2026-12-13-r-capodanno-ear-test",
    "title": "Which did you hear: 1 a party with friends or 2 home with family? Type 1 or 2 in the comme",
    "score_pct": 2.4,
    "reach": 125
+  },
+  {
+   "id": "2026-12-12-r3-papa-or-papa",
+   "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
+   "score_pct": 1.83,
+   "reach": 218
   }
  ],
  "top_by_reach": [
@@ -214,12 +214,6 @@
  ],
  "bottom_by_score": [
   {
-   "id": "2026-12-09-c-price-or-time",
-   "title": "At the till, you want the total: 1 Quant'\u00e8? or 2 Che ore sono? Type 1 or 2 in the comments",
-   "score_pct": 0.0,
-   "reach": 15
-  },
-  {
    "id": "2026-12-11-c-formal-or-informal-2",
    "title": "You need help from a stranger: 1 Mi scusi. or 2 Scusa.? Type 1 or 2 in the comments.",
    "score_pct": 0.0,
@@ -230,6 +224,12 @@
    "title": "Al banco o al tavolo? 1 At the counter or at a table? or 2 Coffee or tea? Type 1 or 2 in t",
    "score_pct": 0.0,
    "reach": 105
+  },
+  {
+   "id": "2026-12-12-c-christmas-wishes-answer-back",
+   "title": "A shopkeeper says Buone feste! You reply: 1 Grazie, anche a lei! or 2 Buon appetito!? Type",
+   "score_pct": 0.0,
+   "reach": 11
   }
  ],
  "account_daily": {
@@ -284,7 +284,7 @@
   "2026-12-16": {
    "accounts_engaged": 7,
    "follows_and_unfollows": null,
-   "profile_views": 23,
+   "profile_views": 30,
    "reach": 116,
    "total_interactions": 7,
    "website_clicks": 0
@@ -302,16 +302,6 @@
    "reach": 127
   },
   {
-   "id": "2026-12-09-r-price-or-time-ear-test",
-   "title": "Che ore sono? 1 How much is it? or 2 What time is it? Type 1 or 2 in the comments.",
-   "slot": "12:35",
-   "seconds": 0,
-   "avg_watch_s": 4.8,
-   "pct_watched": null,
-   "skip_rate": 72.7,
-   "reach": 119
-  },
-  {
    "id": "2026-12-09-r3-introduce-yourself-quiz",
    "title": "Piacere! 1 Nice to meet you or 2 See you soon? Type 1 or 2 in the comments.",
    "slot": "15:10",
@@ -326,9 +316,9 @@
    "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 5.6,
+   "avg_watch_s": 5.5,
    "pct_watched": null,
-   "skip_rate": 64.7,
+   "skip_rate": 65,
    "reach": 113
   },
   {
