@@ -3695,12 +3695,12 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "approved",
+      "status": "missed",
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": "slot passed without a publish; needs re-approval and a new slot"
     },
     {
       "id": "2026-12-15-r3-gnocchi-or-grazie",
@@ -3725,12 +3725,12 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "approved",
+      "status": "missed",
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": "slot passed without a publish; needs re-approval and a new slot"
     },
     {
       "id": "2026-12-15-r-buone-feste-ear-test",
@@ -3755,12 +3755,12 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "approved",
+      "status": "missed",
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": "slot passed without a publish; needs re-approval and a new slot"
     }
   ],
   "trials_paused": {
