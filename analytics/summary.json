@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-16T19:55:01+00:00",
+ "generated_utc": "2026-12-17T07:12:49+00:00",
  "days": 7,
- "followers": 167,
- "followers_gained": 54,
+ "followers": 170,
+ "followers_gained": 44,
  "by_type": {
   "reel": {
-   "reach": 159.6,
-   "views": 179.1,
-   "saved": 1.3,
-   "shares": 0.6,
+   "reach": 164.3,
+   "views": 184.9,
+   "saved": 1.2,
+   "shares": 0.7,
    "likes": 2.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.26,
-   "posts": 17
+   "score_pct": 1.22,
+   "posts": 15
   },
   "carousel": {
-   "reach": 11.8,
-   "views": 32.7,
+   "reach": 12.3,
+   "views": 35.2,
    "saved": 0.2,
    "shares": 0.0,
-   "likes": 0.2,
+   "likes": 0.3,
    "comments": 0.0,
    "follows": 0.2,
    "profile_visits": 0.0,
@@ -43,28 +43,28 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 120.9,
-   "views": 138.2,
-   "saved": 1.1,
+   "reach": 121.4,
+   "views": 138.1,
+   "saved": 1.2,
    "shares": 0.6,
    "likes": 2.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.3,
-   "posts": 17
+   "score_pct": 1.31,
+   "posts": 18
   },
   "carousel": {
-   "reach": 12.6,
-   "views": 37.7,
+   "reach": 12.4,
+   "views": 37.9,
    "saved": 0.2,
    "shares": 0.1,
-   "likes": 0.5,
+   "likes": 0.6,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.29,
-   "posts": 10
+   "score_pct": 2.54,
+   "posts": 9
   },
   "story": {
    "reach": 7.4,
@@ -81,11 +81,11 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 11.8,
-   "views": 32.7,
+   "reach": 12.3,
+   "views": 35.2,
    "saved": 0.2,
    "shares": 0.0,
-   "likes": 0.2,
+   "likes": 0.3,
    "comments": 0.0,
    "follows": 0.2,
    "profile_visits": 0.0,
@@ -105,28 +105,28 @@
    "posts": 5
   },
   "reel 15:10": {
-   "reach": 171.7,
-   "views": 190.7,
-   "saved": 1.3,
-   "shares": 0.5,
-   "likes": 2.5,
+   "reach": 181.4,
+   "views": 202.8,
+   "saved": 1.2,
+   "shares": 0.6,
+   "likes": 2.4,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.07,
-   "posts": 6
+   "score_pct": 0.96,
+   "posts": 5
   },
   "reel 19:05": {
-   "reach": 122.8,
-   "views": 137.7,
+   "reach": 122.0,
+   "views": 137.2,
    "saved": 2.0,
-   "shares": 0.5,
-   "likes": 1.7,
+   "shares": 0.6,
+   "likes": 1.8,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.11,
-   "posts": 6
+   "score_pct": 2.21,
+   "posts": 5
   },
   "story 07:30": {
    "reach": 11.3,
@@ -141,8 +141,8 @@
    "posts": 6
   },
   "story 18:30": {
-   "reach": 9.0,
-   "views": 11.7,
+   "reach": 10.0,
+   "views": 13.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -150,7 +150,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 3
+   "posts": 2
   }
  },
  "top_by_score": [
@@ -233,14 +233,6 @@
   }
  ],
  "account_daily": {
-  "2026-12-10": {
-   "accounts_engaged": 21,
-   "follows_and_unfollows": null,
-   "profile_views": 60,
-   "reach": 564,
-   "total_interactions": 28,
-   "website_clicks": 4
-  },
   "2026-12-11": {
    "accounts_engaged": 21,
    "follows_and_unfollows": null,
@@ -288,29 +280,17 @@
    "reach": 116,
    "total_interactions": 7,
    "website_clicks": 0
+  },
+  "2026-12-17": {
+   "accounts_engaged": 8,
+   "follows_and_unfollows": null,
+   "profile_views": 35,
+   "reach": 116,
+   "total_interactions": 8,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
-  {
-   "id": "2026-12-09-r-christmas-wishes",
-   "title": "Which did you hear: 1 Buon Natale! or 2 Buone feste! Type 1 or 2 in the comments.",
-   "slot": "19:05",
-   "seconds": 0,
-   "avg_watch_s": 6.5,
-   "pct_watched": null,
-   "skip_rate": 53.2,
-   "reach": 127
-  },
-  {
-   "id": "2026-12-09-r3-introduce-yourself-quiz",
-   "title": "Piacere! 1 Nice to meet you or 2 See you soon? Type 1 or 2 in the comments.",
-   "slot": "15:10",
-   "seconds": 0,
-   "avg_watch_s": 4.3,
-   "pct_watched": null,
-   "skip_rate": 69.5,
-   "reach": 123
-  },
   {
    "id": "2026-12-10-r-a-presto-ear-test",
    "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
@@ -318,7 +298,7 @@
    "seconds": 0,
    "avg_watch_s": 5.5,
    "pct_watched": null,
-   "skip_rate": 65,
+   "skip_rate": 65.3,
    "reach": 113
   },
   {

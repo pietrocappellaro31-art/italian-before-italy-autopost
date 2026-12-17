@@ -1,22 +1,22 @@
-# @italianbeforeitaly: last 7 days (generated 2026-12-16T19:55 UTC)
+# @italianbeforeitaly: last 7 days (generated 2026-12-17T07:12 UTC)
 
-Followers: **167** (+54 in 7 days)
+Followers: **170** (+44 in 7 days)
 
 ## By format (averages per post; previous period in brackets)
-- **reel**: 17 posts · reach 160 · views 179 · saves 1.3 · shares 0.6 · follows 0.0 · score 1.26%  
-  (before: 17 posts · reach 121 · views 138 · saves 1.1 · shares 0.6 · follows 0.0 · score 1.3%)
-- **carousel**: 6 posts · reach 12 · views 33 · saves 0.2 · shares 0.0 · follows 0.2 · score 0.83%  
-  (before: 10 posts · reach 13 · views 38 · saves 0.2 · shares 0.1 · follows 0.0 · score 2.29%)
+- **reel**: 15 posts · reach 164 · views 185 · saves 1.2 · shares 0.7 · follows 0.0 · score 1.22%  
+  (before: 18 posts · reach 121 · views 138 · saves 1.2 · shares 0.6 · follows 0.0 · score 1.31%)
+- **carousel**: 6 posts · reach 12 · views 35 · saves 0.2 · shares 0.0 · follows 0.2 · score 0.83%  
+  (before: 9 posts · reach 12 · views 38 · saves 0.2 · shares 0.1 · follows 0.0 · score 2.54%)
 - **story**: 6 posts · reach 11 · views 16 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%  
   (before: 7 posts · reach 7 · views 9 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%)
 
 ## By time slot (ET)
-- carousel 08:10: 6 posts · reach 12 · views 33 · saves 0.2 · shares 0.0 · follows 0.2 · score 0.83%
+- carousel 08:10: 6 posts · reach 12 · views 35 · saves 0.2 · shares 0.0 · follows 0.2 · score 0.83%
 - reel 12:35: 5 posts · reach 189 · views 215 · saves 0.4 · shares 0.8 · follows 0.0 · score 0.49%
-- reel 15:10: 6 posts · reach 172 · views 191 · saves 1.3 · shares 0.5 · follows 0.0 · score 1.07%
-- reel 19:05: 6 posts · reach 123 · views 138 · saves 2.0 · shares 0.5 · follows 0.0 · score 2.11%
+- reel 15:10: 5 posts · reach 181 · views 203 · saves 1.2 · shares 0.6 · follows 0.0 · score 0.96%
+- reel 19:05: 5 posts · reach 122 · views 137 · saves 2.0 · shares 0.6 · follows 0.0 · score 2.21%
 - story 07:30: 6 posts · reach 11 · views 16 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
-- story 18:30: 3 posts · reach 9 · views 12 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
+- story 18:30: 2 posts · reach 10 · views 13 · saves 0.0 · shares 0.0 · follows 0.0 · score 0.0%
 
 ## Best posts (saves + shares per reach)
 1. Preferisco il panettone. Who prefers it: 1 I do or 2 You do? Type 1 or 2 in the comments. · score 5.0% · reach 20
@@ -33,10 +33,8 @@ Followers: **167** (+54 in 7 days)
 5. Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments. · reach 139
 
 ## Reel retention (average watch time; % of the Reel watched)
-Average: 5.3 s watched
-- 6.5 s of 0 s · skip rate 53.2% · reach 127 · 19:05 · Which did you hear: 1 Buon Natale! or 2 Buone feste! Type 1 or 2 in th
-- 4.3 s of 0 s · skip rate 69.5% · reach 123 · 15:10 · Piacere! 1 Nice to meet you or 2 See you soon? Type 1 or 2 in the comm
-- 5.5 s of 0 s · skip rate 65% · reach 113 · 19:05 · Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the c
+Average: 5.2 s watched
+- 5.5 s of 0 s · skip rate 65.3% · reach 113 · 19:05 · Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the c
 - 4.7 s of 0 s · skip rate 64.3% · reach 113 · 12:35 · Panettone or pandoro? Which one does he pick: 1 Panettone or 2 Pandoro
 - 5.5 s of 0 s · skip rate 58.4% · reach 139 · 15:10 · Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the com
 - 6.1 s of 0 s · skip rate 64.8% · reach 111 · 19:05 · Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in 
