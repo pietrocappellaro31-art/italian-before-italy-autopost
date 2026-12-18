@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-17T16:29:55+00:00",
+ "generated_utc": "2026-12-18T06:31:22+00:00",
  "days": 7,
- "followers": 176,
- "followers_gained": 50,
+ "followers": 179,
+ "followers_gained": 49,
  "by_type": {
   "reel": {
-   "reach": 165.2,
-   "views": 186.0,
+   "reach": 176.3,
+   "views": 198.8,
    "saved": 1.2,
-   "shares": 0.7,
-   "likes": 2.1,
+   "shares": 0.6,
+   "likes": 2.3,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.21,
-   "posts": 15
+   "score_pct": 1.08,
+   "posts": 12
   },
   "carousel": {
-   "reach": 12.8,
-   "views": 34.4,
+   "reach": 13.2,
+   "views": 35.8,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.4,
@@ -43,28 +43,28 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 121.4,
-   "views": 138.1,
+   "reach": 118.9,
+   "views": 135.7,
    "saved": 1.2,
    "shares": 0.6,
-   "likes": 2.3,
+   "likes": 2.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.31,
-   "posts": 18
+   "score_pct": 1.39,
+   "posts": 19
   },
   "carousel": {
-   "reach": 13.4,
-   "views": 40.7,
-   "saved": 0.3,
-   "shares": 0.1,
+   "reach": 14.1,
+   "views": 42.4,
+   "saved": 0.4,
+   "shares": 0.0,
    "likes": 0.6,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 3.1,
-   "posts": 9
+   "score_pct": 2.01,
+   "posts": 8
   },
   "story": {
    "reach": 9.1,
@@ -81,8 +81,8 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 12.8,
-   "views": 34.4,
+   "reach": 13.2,
+   "views": 35.8,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.4,
@@ -93,40 +93,40 @@
    "posts": 5
   },
   "reel 12:35": {
-   "reach": 190.0,
-   "views": 215.4,
-   "saved": 0.4,
-   "shares": 0.8,
+   "reach": 209.5,
+   "views": 238.8,
+   "saved": 0.2,
+   "shares": 1.0,
    "likes": 2.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.49,
-   "posts": 5
+   "score_pct": 0.39,
+   "posts": 4
   },
   "reel 15:10": {
-   "reach": 182.4,
-   "views": 203.6,
-   "saved": 1.2,
-   "shares": 0.6,
-   "likes": 2.4,
+   "reach": 193.8,
+   "views": 218.2,
+   "saved": 1.5,
+   "shares": 0.5,
+   "likes": 2.8,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.95,
-   "posts": 5
+   "score_pct": 1.0,
+   "posts": 4
   },
   "reel 19:05": {
-   "reach": 123.2,
-   "views": 139.0,
+   "reach": 125.8,
+   "views": 139.5,
    "saved": 2.0,
-   "shares": 0.6,
-   "likes": 1.8,
+   "shares": 0.2,
+   "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 2.19,
-   "posts": 5
+   "score_pct": 1.85,
+   "posts": 4
   },
   "story 07:30": {
    "reach": 11.2,
@@ -155,16 +155,10 @@
  },
  "top_by_score": [
   {
-   "id": "2026-12-10-r-a-presto-ear-test",
-   "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
-   "score_pct": 3.51,
-   "reach": 114
-  },
-  {
    "id": "2026-12-11-r-christmas-eve-ear-test",
    "title": "Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in the comments.",
-   "score_pct": 2.7,
-   "reach": 111
+   "score_pct": 2.68,
+   "reach": 112
   },
   {
    "id": "2026-12-13-r-capodanno-ear-test",
@@ -175,14 +169,20 @@
   {
    "id": "2026-12-12-r3-papa-or-papa",
    "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
-   "score_pct": 1.83,
-   "reach": 219
+   "score_pct": 1.82,
+   "reach": 220
   },
   {
    "id": "2026-12-14-r-what-time-ear-test",
    "title": "Which did you hear: 1 \u00c8 l'una or 2 \u00c8 mezzanotte? Type 1 or 2 in the comments.",
    "score_pct": 1.68,
    "reach": 119
+  },
+  {
+   "id": "2026-12-14-r3-cena-or-chiesa",
+   "title": "1 cena or 2 chiesa: which word starts with a K sound? Type 1 or 2 in the comments.",
+   "score_pct": 1.56,
+   "reach": 128
   }
  ],
  "top_by_reach": [
@@ -199,7 +199,7 @@
   {
    "id": "2026-12-12-r3-papa-or-papa",
    "title": "pap\u00e0 means: 1 dad or 2 the Pope? Type 1 or 2 in the comments.",
-   "reach": 219
+   "reach": 220
   },
   {
    "id": "2026-12-12-r-card-or-cash-ear-test",
@@ -207,9 +207,9 @@
    "reach": 145
   },
   {
-   "id": "2026-12-10-r3-sete-or-sette",
-   "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
-   "reach": 139
+   "id": "2026-12-14-r3-cena-or-chiesa",
+   "title": "1 cena or 2 chiesa: which word starts with a K sound? Type 1 or 2 in the comments.",
+   "reach": 128
   }
  ],
  "bottom_by_score": [
@@ -223,7 +223,7 @@
    "id": "2026-12-11-r3-counter-or-table",
    "title": "Al banco o al tavolo? 1 At the counter or at a table? or 2 Coffee or tea? Type 1 or 2 in t",
    "score_pct": 0.0,
-   "reach": 105
+   "reach": 106
   },
   {
    "id": "2026-12-12-c-christmas-wishes-answer-back",
@@ -233,14 +233,6 @@
   }
  ],
  "account_daily": {
-  "2026-12-11": {
-   "accounts_engaged": 21,
-   "follows_and_unfollows": null,
-   "profile_views": 65,
-   "reach": 639,
-   "total_interactions": 34,
-   "website_clicks": 3
-  },
   "2026-12-12": {
    "accounts_engaged": 14,
    "follows_and_unfollows": null,
@@ -288,39 +280,17 @@
    "reach": 12,
    "total_interactions": 1,
    "website_clicks": 0
+  },
+  "2026-12-18": {
+   "accounts_engaged": 1,
+   "follows_and_unfollows": null,
+   "profile_views": 38,
+   "reach": 14,
+   "total_interactions": 1,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
-  {
-   "id": "2026-12-10-r-a-presto-ear-test",
-   "title": "Which did you hear: 1 A presto! or 2 Arrivederci. Type 1 or 2 in the comments.",
-   "slot": "19:05",
-   "seconds": 0,
-   "avg_watch_s": 5.4,
-   "pct_watched": null,
-   "skip_rate": 65.9,
-   "reach": 114
-  },
-  {
-   "id": "2026-12-10-r-panettone-or-pandoro",
-   "title": "Panettone or pandoro? Which one does he pick: 1 Panettone or 2 Pandoro? Type 1 or 2 in the",
-   "slot": "12:35",
-   "seconds": 0,
-   "avg_watch_s": 4.7,
-   "pct_watched": null,
-   "skip_rate": 64.3,
-   "reach": 113
-  },
-  {
-   "id": "2026-12-10-r3-sete-or-sette",
-   "title": "Ho sete. 1 I'm thirsty or 2 It's seven o'clock? Type 1 or 2 in the comments.",
-   "slot": "15:10",
-   "seconds": 0,
-   "avg_watch_s": 5.5,
-   "pct_watched": null,
-   "skip_rate": 58.4,
-   "reach": 139
-  },
   {
    "id": "2026-12-11-r-christmas-eve-ear-test",
    "title": "Which did you hear: 1 Buon Natale! or 2 Tanti auguri!? Type 1 or 2 in the comments.",
@@ -328,8 +298,8 @@
    "seconds": 0,
    "avg_watch_s": 6.1,
    "pct_watched": null,
-   "skip_rate": 64.8,
-   "reach": 111
+   "skip_rate": 65.1,
+   "reach": 112
   },
   {
    "id": "2026-12-11-r-mi-scusi-ear-test",
@@ -348,18 +318,18 @@
    "seconds": 0,
    "avg_watch_s": 4.1,
    "pct_watched": null,
-   "skip_rate": 78.5,
-   "reach": 105
+   "skip_rate": 78.7,
+   "reach": 106
   },
   {
    "id": "2026-12-12-r-buone-feste-ear-test",
    "title": "Which did you hear: 1 Buon Natale! or 2 Buone feste!? Type 1 or 2 in the comments.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 5.5,
+   "avg_watch_s": 5.4,
    "pct_watched": null,
-   "skip_rate": 60,
-   "reach": 110
+   "skip_rate": 60.3,
+   "reach": 111
   },
   {
    "id": "2026-12-12-r-card-or-cash-ear-test",
@@ -378,8 +348,8 @@
    "seconds": 0,
    "avg_watch_s": 7.0,
    "pct_watched": null,
-   "skip_rate": 52.1,
-   "reach": 219
+   "skip_rate": 52.3,
+   "reach": 220
   },
   {
    "id": "2026-12-13-r-capodanno-ear-test",
@@ -426,7 +396,7 @@
    "title": "Which did you hear: 1 \u00c8 l'una or 2 \u00c8 mezzanotte? Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 5.4,
+   "avg_watch_s": 5.3,
    "pct_watched": null,
    "skip_rate": 65.5,
    "reach": 119
