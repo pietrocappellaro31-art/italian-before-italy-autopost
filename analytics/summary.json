@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-20T06:14:09+00:00",
+ "generated_utc": "2026-12-20T15:40:50+00:00",
  "days": 7,
- "followers": 183,
- "followers_gained": 35,
+ "followers": 186,
+ "followers_gained": 38,
  "by_type": {
   "reel": {
-   "reach": 219.2,
-   "views": 242.7,
+   "reach": 219.7,
+   "views": 243.2,
    "saved": 1.5,
    "shares": 0.7,
    "likes": 2.3,
@@ -17,34 +17,34 @@
    "posts": 6
   },
   "carousel": {
-   "reach": 16.3,
-   "views": 41.0,
+   "reach": 17.5,
+   "views": 43.5,
    "saved": 0.0,
    "shares": 0.0,
-   "likes": 0.3,
+   "likes": 0.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 3
+   "posts": 2
   },
   "story": {
-   "reach": 12.0,
-   "views": 16.3,
+   "reach": 8.5,
+   "views": 13.5,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.3,
+   "profile_visits": 0.5,
    "score_pct": 0.0,
-   "posts": 3
+   "posts": 2
   }
  },
  "by_type_previous": {
   "reel": {
-   "reach": 121.8,
-   "views": 139.9,
+   "reach": 122.0,
+   "views": 140.2,
    "saved": 1.1,
    "shares": 0.6,
    "likes": 1.7,
@@ -56,10 +56,10 @@
   },
   "carousel": {
    "reach": 14.4,
-   "views": 39.3,
+   "views": 39.1,
    "saved": 0.1,
    "shares": 0.0,
-   "likes": 0.4,
+   "likes": 0.3,
    "comments": 0.0,
    "follows": 0.1,
    "profile_visits": 0.0,
@@ -67,8 +67,8 @@
    "posts": 7
   },
   "story": {
-   "reach": 10.3,
-   "views": 14.1,
+   "reach": 11.6,
+   "views": 15.1,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -81,20 +81,20 @@
  },
  "by_slot": {
   "carousel 08:10": {
-   "reach": 16.3,
-   "views": 41.0,
+   "reach": 17.5,
+   "views": 43.5,
    "saved": 0.0,
    "shares": 0.0,
-   "likes": 0.3,
+   "likes": 0.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 3
+   "posts": 2
   },
   "reel 12:35": {
-   "reach": 306.0,
-   "views": 341.5,
+   "reach": 306.5,
+   "views": 342.0,
    "saved": 0.5,
    "shares": 1.5,
    "likes": 3.0,
@@ -105,8 +105,8 @@
    "posts": 2
   },
   "reel 15:10": {
-   "reach": 226.0,
-   "views": 250.0,
+   "reach": 226.5,
+   "views": 250.5,
    "saved": 1.5,
    "shares": 0.5,
    "likes": 2.5,
@@ -117,8 +117,8 @@
    "posts": 2
   },
   "reel 19:05": {
-   "reach": 125.5,
-   "views": 136.5,
+   "reach": 126.0,
+   "views": 137.0,
    "saved": 2.5,
    "shares": 0.0,
    "likes": 1.5,
@@ -129,16 +129,16 @@
    "posts": 2
   },
   "story 07:30": {
-   "reach": 12.0,
-   "views": 16.3,
+   "reach": 8.5,
+   "views": 13.5,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.3,
+   "profile_visits": 0.5,
    "score_pct": 0.0,
-   "posts": 3
+   "posts": 2
   },
   "story 18:30": {
    "reach": 9.0,
@@ -163,14 +163,14 @@
   {
    "id": "2026-12-14-r-what-time-ear-test",
    "title": "Which did you hear: 1 \u00c8 l'una or 2 \u00c8 mezzanotte? Type 1 or 2 in the comments.",
-   "score_pct": 1.64,
-   "reach": 122
+   "score_pct": 1.63,
+   "reach": 123
   },
   {
    "id": "2026-12-14-r3-cena-or-chiesa",
    "title": "1 cena or 2 chiesa: which word starts with a K sound? Type 1 or 2 in the comments.",
-   "score_pct": 1.53,
-   "reach": 131
+   "score_pct": 1.52,
+   "reach": 132
   },
   {
    "id": "2026-12-13-r-station-ear-test",
@@ -199,7 +199,7 @@
   {
    "id": "2026-12-14-r3-cena-or-chiesa",
    "title": "1 cena or 2 chiesa: which word starts with a K sound? Type 1 or 2 in the comments.",
-   "reach": 131
+   "reach": 132
   },
   {
    "id": "2026-12-13-r-capodanno-ear-test",
@@ -209,16 +209,10 @@
   {
    "id": "2026-12-14-r-what-time-ear-test",
    "title": "Which did you hear: 1 \u00c8 l'una or 2 \u00c8 mezzanotte? Type 1 or 2 in the comments.",
-   "reach": 122
+   "reach": 123
   }
  ],
  "bottom_by_score": [
-  {
-   "id": "2026-12-13-c-train-station-recap",
-   "title": "Da quale binario parte? You are asking about: 1 the platform or 2 the price? Type 1 or 2 i",
-   "score_pct": 0.0,
-   "reach": 15
-  },
   {
    "id": "2026-12-14-c-making-plans-yes",
    "title": "Perch\u00e9 non andiamo al cinema? 1 an invitation or 2 asking where the cinema is? Type 1 or 2",
@@ -229,7 +223,13 @@
    "id": "2026-12-14-r-plans-ear-test",
    "title": "Che programmi hai per domani? Is it 1 tomorrow's plans or 2 the time now? Type 1 or 2 in t",
    "score_pct": 0.0,
-   "reach": 66
+   "reach": 67
+  },
+  {
+   "id": "2026-12-15-c-new-year-wishes",
+   "title": "Auguri! Does it mean 1 Best wishes or 2 Thank you? Type 1 or 2 in the comments.",
+   "score_pct": 0.0,
+   "reach": 22
   }
  ],
  "account_daily": {
@@ -284,7 +284,7 @@
   "2026-12-20": {
    "accounts_engaged": 1,
    "follows_and_unfollows": null,
-   "profile_views": 25,
+   "profile_views": 18,
    "reach": 14,
    "total_interactions": 1,
    "website_clicks": 1
@@ -326,20 +326,20 @@
    "title": "Che programmi hai per domani? Is it 1 tomorrow's plans or 2 the time now? Type 1 or 2 in t",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.1,
+   "avg_watch_s": 4.0,
    "pct_watched": null,
-   "skip_rate": 70.6,
-   "reach": 66
+   "skip_rate": 69.6,
+   "reach": 67
   },
   {
    "id": "2026-12-14-r-what-time-ear-test",
    "title": "Which did you hear: 1 \u00c8 l'una or 2 \u00c8 mezzanotte? Type 1 or 2 in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 5.3,
+   "avg_watch_s": 5.4,
    "pct_watched": null,
-   "skip_rate": 65.8,
-   "reach": 122
+   "skip_rate": 65.3,
+   "reach": 123
   },
   {
    "id": "2026-12-14-r3-cena-or-chiesa",
@@ -348,8 +348,8 @@
    "seconds": 0,
    "avg_watch_s": 5.1,
    "pct_watched": null,
-   "skip_rate": 54.8,
-   "reach": 131
+   "skip_rate": 55.1,
+   "reach": 132
   }
  ]
 }
