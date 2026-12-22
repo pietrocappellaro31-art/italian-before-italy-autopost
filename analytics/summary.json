@@ -1,39 +1,17 @@
 {
- "generated_utc": "2026-12-22T07:30:45+00:00",
+ "generated_utc": "2026-12-22T17:31:15+00:00",
  "days": 7,
- "followers": 192,
- "followers_gained": 31,
+ "followers": 195,
+ "followers_gained": 34,
  "by_type": {
   "reel": {},
-  "carousel": {
-   "reach": 26.0,
-   "views": 63.0,
-   "saved": 0.0,
-   "shares": 0.0,
-   "likes": 1.0,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 0.0,
-   "posts": 1
-  },
-  "story": {
-   "reach": 10.0,
-   "views": 13.0,
-   "saved": 0.0,
-   "shares": 0.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 0.0,
-   "posts": 1
-  }
+  "carousel": {},
+  "story": {}
  },
  "by_type_previous": {
   "reel": {
-   "reach": 152.3,
-   "views": 171.8,
+   "reach": 152.6,
+   "views": 172.1,
    "saved": 1.2,
    "shares": 0.6,
    "likes": 1.9,
@@ -44,11 +22,11 @@
    "posts": 20
   },
   "carousel": {
-   "reach": 15.4,
-   "views": 39.0,
+   "reach": 17.7,
+   "views": 43.9,
    "saved": 0.1,
    "shares": 0.0,
-   "likes": 0.3,
+   "likes": 0.4,
    "comments": 0.0,
    "follows": 0.1,
    "profile_visits": 0.0,
@@ -56,8 +34,8 @@
    "posts": 7
   },
   "story": {
-   "reach": 10.6,
-   "views": 14.3,
+   "reach": 11.1,
+   "views": 15.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -68,55 +46,10 @@
    "posts": 7
   }
  },
- "by_slot": {
-  "carousel 08:10": {
-   "reach": 26.0,
-   "views": 63.0,
-   "saved": 0.0,
-   "shares": 0.0,
-   "likes": 1.0,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 0.0,
-   "posts": 1
-  },
-  "story 07:30": {
-   "reach": 10.0,
-   "views": 13.0,
-   "saved": 0.0,
-   "shares": 0.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 0.0,
-   "posts": 1
-  }
- },
- "top_by_score": [
-  {
-   "id": "2026-12-15-c-new-year-wishes",
-   "title": "Auguri! Does it mean 1 Best wishes or 2 Thank you? Type 1 or 2 in the comments.",
-   "score_pct": 0.0,
-   "reach": 26
-  }
- ],
- "top_by_reach": [
-  {
-   "id": "2026-12-15-c-new-year-wishes",
-   "title": "Auguri! Does it mean 1 Best wishes or 2 Thank you? Type 1 or 2 in the comments.",
-   "reach": 26
-  }
- ],
- "bottom_by_score": [
-  {
-   "id": "2026-12-15-c-new-year-wishes",
-   "title": "Auguri! Does it mean 1 Best wishes or 2 Thank you? Type 1 or 2 in the comments.",
-   "score_pct": 0.0,
-   "reach": 26
-  }
- ],
+ "by_slot": {},
+ "top_by_score": [],
+ "top_by_reach": [],
+ "bottom_by_score": [],
  "account_daily": {
   "2026-12-16": {
    "accounts_engaged": 7,
@@ -169,8 +102,8 @@
   "2026-12-22": {
    "accounts_engaged": 0,
    "follows_and_unfollows": null,
-   "profile_views": 38,
-   "reach": 14,
+   "profile_views": 28,
+   "reach": 12,
    "total_interactions": 0,
    "website_clicks": 1
   }
