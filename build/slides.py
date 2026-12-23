@@ -14,6 +14,7 @@ Carousel SPEC: {"series": "...", "slides": [ ...slide... ]}, 4 to 8 slides. Slid
   answer  {"text", "explain"?}
   cta     {"text"}
 Story SPEC: {"q", "options": [...], "prev": {"q","answer","why"}?}   (no stickers: API Stories have none)
+            self-contained (constitution 23 Dec 2026): {"q", "options", "answer": index, "why", "self_contained": true}
 Every slide is checked for size, and text that would overflow raises an error instead of clipping.
 """
 
@@ -260,7 +261,18 @@ def story(spec):
         y += 170
     if y > limit:
         raise Overflow("story overflows")
-    y = block(d, "Answer tomorrow. Follow so you don't miss it.", font(SANS, 38), M, y + 20, width, NAVY)
+    if spec.get("self_contained"):              # constitution 23 Dec 2026: the answer is in the same Story
+        y = block(d, "Guess first, then read on.", font(SANS, 38), M, y + 10, width, NAVY)
+        d.line([M, y + 30, SW - M, y + 30], fill=RULE, width=3)
+        tag(d, "Answer", M, y + 60, GOLD, NAVY)
+        y = block(d, f"{'ABCD'[spec['answer']]}: {spec['options'][spec['answer']]}", font(SERIF, 58, 600), M, y + 140,
+                  width, BLUE, limit=limit)
+        if spec.get("why"):
+            y = block(d, spec["why"], font(SANS, 38), M, y + 10, width, NAVY, limit=limit)
+    else:
+        y = block(d, "Answer tomorrow. Follow so you don't miss it.", font(SANS, 38), M, y + 20, width, NAVY)
+    if y > limit:
+        raise Overflow("story overflows")
     if y < SH - 560:                                   # illustrated scene along the bottom
         put_scene(img, max(y + 20, SH - 700))
         hf = font(SANS_SB, 34)

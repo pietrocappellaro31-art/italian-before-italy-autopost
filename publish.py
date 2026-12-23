@@ -260,7 +260,19 @@ def cap_time(post):
     return published_at(post) or utc(post["scheduled_utc"])
 
 
+def caps(manifest):
+    """Publishing caps. posts.json "caps" (owner constitution 23 Dec 2026: 2 Reels + 1 Story a day, nothing
+    else) overrides the older defaults above. Caps only ever narrow what may publish."""
+    c = manifest.get("caps") or {}
+    fmt = dict(MAX_PER_FORMAT_PER_DAY)
+    fmt.update({k: min(v, MAX_PER_FORMAT_PER_DAY.get(k, v)) for k, v in (c.get("per_format_per_day") or {}).items()})
+    return (fmt, min(c.get("per_day", MAX_PER_DAY), MAX_PER_DAY), min(c.get("per_week", MAX_PER_WEEK), MAX_PER_WEEK),
+            min(c.get("promo_per_day", 1), 1), min(c.get("trials_per_day", MAX_TRIALS_PER_DAY), MAX_TRIALS_PER_DAY),
+            bool(c.get("no_exemptions")))
+
+
 def select_due(manifest, now):
+    CAP_FMT, CAP_DAY, CAP_WEEK, CAP_PROMO, CAP_TRIALS, NO_EXEMPT = caps(manifest)
     """Return (due, newly_missed). Applies every cadence rule; never mutates anything but marks missed slots."""
     posts = manifest["posts"]
     by_id = {p["id"]: p for p in posts}
@@ -295,7 +307,7 @@ def select_due(manifest, now):
             log(f"Holding {post['id']}: depends on {dep}, which is not published")
             continue
         if post.get("trial"):                            # trial Reel: its own allowance, never counted as a post
-            if post["type"] != "reel" or trial_today >= MAX_TRIALS_PER_DAY or manifest.get("trials_paused"):
+            if post["type"] != "reel" or trial_today >= CAP_TRIALS or manifest.get("trials_paused"):
                 log(f"Trial held: {post['id']}" + (" (trials paused)" if manifest.get("trials_paused") else ""))
                 continue
             due.append(post)
@@ -303,8 +315,8 @@ def select_due(manifest, now):
             continue
         exempt = bool(post.get("cap_exempt"))            # owner-approved one-off; day and week caps still apply
         if post.get("promo"):                            # booking Story: own allowance, never a Reel or carousel
-            blocked = (post["type"] != "story" or promo_today >= 1 or day_total >= PROMO_DAY_TOTAL
-                       or week_total >= MAX_PER_WEEK)
+            blocked = (post["type"] != "story" or promo_today >= CAP_PROMO or day_total >= PROMO_DAY_TOTAL
+                       or week_total >= CAP_WEEK)
             if blocked:
                 log(f"Cap reached, holding {post['id']}")
                 continue
@@ -313,9 +325,9 @@ def select_due(manifest, now):
             day_total += 1
             week_total += 1
             continue
-        if ((day_format[post["type"]] >= MAX_PER_FORMAT_PER_DAY[post["type"]] and not exempt)
-                or regular_today >= MAX_PER_DAY
-                or week_total >= MAX_PER_WEEK):
+        if ((day_format[post["type"]] >= CAP_FMT[post["type"]] and not (exempt and not NO_EXEMPT))
+                or regular_today >= CAP_DAY
+                or week_total >= CAP_WEEK):
             log(f"Cap reached, holding {post['id']}")
             continue
         due.append(post)

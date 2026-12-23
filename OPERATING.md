@@ -1,0 +1,44 @@
+# Italian Before Italy: autonomous operating configuration (V1.0, owner constitution 23 Dec 2026)
+
+This file is the durable copy of the owner's operating constitution in the public repo. Nothing secret is here.
+The detailed build runbook (clips, calendar, specs) lives in the private repo `Italianbeforeitaly/italian-before-italy-private`.
+Where the runbook and this file disagree on schedule or formats, this file wins.
+
+## Output, every day, seven days a week
+- Exactly **2 Reels** (12:35 and 19:05 America/New_York) and **1 Story** (07:30). Nothing else: no carousels,
+  no slide Reels, no trial Reels, no booking Stories. Enforced by `publish.py` through the `caps` block in
+  `posts.json` (2 Reels, 1 Story, 0 carousels, 3 a day, 21 a week, no exemptions).
+- Every Reel has its own designed cover (`cover_url` in the Graph API call), master 1080x1920, essential text and
+  artwork inside the centred 1080x1440 (3:4 grid) and 1080x1080 (square) regions. Check both crops before queueing.
+- The daily Story is self-contained (`"self_contained": true` in the Story spec: question, options and the answer
+  with a one-line why on the same card). API Stories cannot carry polls or quiz stickers; none are simulated.
+- If nothing qualifies, publish nothing for that slot. Never catch up a missed slot with extra posts.
+
+## Quality
+- Target 90+/100, minimum 80/100 on the reel rubric (hook 12, educational usefulness 15, linguistic accuracy 15,
+  artwork 12, animation 12, voice and sound 10, typography 8, efficiency 6, shareability 7, technical 3), scored
+  conservatively on the rendered media. Covers: curiosity 20, thumbnail readability 20, artwork 15, colour and
+  composition 15, grid fit 15, brand 10, follow potential 5; same thresholds.
+- Hard gates regardless of score: incorrect Italian or translation, pronunciation errors, misleading cultural
+  claims, unauthorised voice, unreadable or cropped essentials, corrupted media, missing audio, unlicensed assets,
+  placeholders, wrong dimensions, misleading cover, duplicate publication, wrong account.
+- Creative reference: `reference/IBI-peperoni-v16.mp4` (source in `build/studio/`, delivery ledger
+  `build/studio/deliveries.json`).
+
+## Voices (both, never a third)
+- Voice A: Pietro's own approved recordings only (`audio/clips` in the private repo, exact text in
+  `audio/clip-manifest.json`). There is no model of his voice and none may be made: no synthetic Italian, no
+  cloning, no splicing words into new sentences.
+- Voice B: the English narrator already in use (Kokoro `af_heart`, `build/voice.py`), English only, AI-labelled.
+- When approved clips run out, Reels use Voice B with Italian on screen only, and the recording task asks Pietro
+  for the next session.
+
+## Founder contact
+Emergency only, deduplicated, to pietrocappellaro31@gmail.com, for blockers a person must fix: expired Instagram
+authorisation, lost repo access, account security, publishing permissions, an empty reserve with production down,
+legal or spending questions. No routine reports.
+
+## Status at activation (23 Dec 2026)
+- Publisher (GitHub Actions `publish.yml`, own cron) and the Instagram token: working (insights ran 23 Dec).
+- Nothing has been published since 15 Dec: every scheduled build task fails at repo setup because the private
+  repo returns 404 to the session. Production of new posts needs that access restored.
