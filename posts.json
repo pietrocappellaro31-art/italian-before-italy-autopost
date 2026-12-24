@@ -3840,6 +3840,36 @@
       "last_error": "held by owner rule 24 Dec 2026: nothing below 80/100 (V16 = 98); engine Reel scored about 65"
     },
     {
+      "id": "2026-12-24-r-buon-natale-reply",
+      "lesson_id": "IBI-R1224X",
+      "type": "reel",
+      "scheduled_utc": "2026-12-24T11:40:00Z",
+      "media": [
+        "2026-12-24-r-buon-natale-reply.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-buon-natale-reply.clean.txt",
+      "cover": "2026-12-24-r-buon-natale-reply-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-buon-natale-reply.mp4": "9f0e2de89ea8f8b49207e3c9534edd7ff32afe9a4ad9c4ab15630f57933a4c57",
+        "2026-12-24-r-buon-natale-reply-cover.jpg": "dcc13a10cf32ec79b50d34b9fa16318df18b88c3de19663bce6d56b624de166b",
+        "caption": "1dbf317d01dd7e95ac4855257e8bea5b867ee810c402746e0f205175802213a9"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
       "id": "2026-12-24-r-open-or-closed-ear-test",
       "lesson_id": "IBI-R1224B",
       "type": "reel",
