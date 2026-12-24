@@ -1,55 +1,151 @@
 {
- "generated_utc": "2026-12-24T07:22:18+00:00",
+ "generated_utc": "2026-12-24T17:14:00+00:00",
  "days": 7,
- "followers": 204,
- "followers_gained": 28,
+ "followers": 207,
+ "followers_gained": 31,
  "by_type": {
-  "reel": {},
-  "carousel": {},
-  "story": {}
- },
- "by_type_previous": {
   "reel": {
-   "reach": 170.9,
-   "views": 192.3,
-   "saved": 1.2,
-   "shares": 0.7,
-   "likes": 2.2,
+   "reach": 57.0,
+   "views": 65.5,
+   "saved": 0.5,
+   "shares": 0.0,
+   "likes": 0.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.16,
-   "posts": 15
+   "score_pct": 0.44,
+   "posts": 2
   },
-  "carousel": {
-   "reach": 20.3,
-   "views": 50.2,
-   "saved": 0.2,
-   "shares": 0.0,
-   "likes": 0.3,
-   "comments": 0.0,
-   "follows": 0.2,
-   "profile_visits": 0.0,
-   "score_pct": 0.79,
-   "posts": 6
-  },
+  "carousel": {},
   "story": {
-   "reach": 11.3,
-   "views": 16.2,
+   "reach": 0.0,
+   "views": 0.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
-   "profile_visits": 0.5,
+   "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 6
+   "posts": 1
   }
  },
- "by_slot": {},
- "top_by_score": [],
- "top_by_reach": [],
- "bottom_by_score": [],
+ "by_type_previous": {
+  "reel": {
+   "reach": 0.0,
+   "views": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.0,
+   "posts": 15
+  },
+  "carousel": {
+   "reach": 0.0,
+   "views": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.0,
+   "posts": 5
+  },
+  "story": {
+   "reach": 11.2,
+   "views": 16.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.6,
+   "score_pct": 0.0,
+   "posts": 5
+  }
+ },
+ "by_slot": {
+  "reel 06:47": {
+   "reach": 0.0,
+   "views": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.0,
+   "posts": 1
+  },
+  "reel 10:07": {
+   "reach": 114.0,
+   "views": 131.0,
+   "saved": 1.0,
+   "shares": 0.0,
+   "likes": 1.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.88,
+   "posts": 1
+  },
+  "story 07:30": {
+   "reach": 0.0,
+   "views": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.0,
+   "posts": 1
+  }
+ },
+ "top_by_score": [
+  {
+   "id": "2026-12-24-r-sono-pieno",
+   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
+   "score_pct": 0.88,
+   "reach": 114
+  },
+  {
+   "id": "2026-12-24-r-buon-natale-reply",
+   "title": "Someone says \"Buon Natale!\" to you. What do you answer? Try it in the comments before you ",
+   "score_pct": 0.0,
+   "reach": 0
+  }
+ ],
+ "top_by_reach": [
+  {
+   "id": "2026-12-24-r-sono-pieno",
+   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
+   "reach": 114
+  },
+  {
+   "id": "2026-12-24-r-buon-natale-reply",
+   "title": "Someone says \"Buon Natale!\" to you. What do you answer? Try it in the comments before you ",
+   "reach": 0
+  }
+ ],
+ "bottom_by_score": [
+  {
+   "id": "2026-12-24-r-buon-natale-reply",
+   "title": "Someone says \"Buon Natale!\" to you. What do you answer? Try it in the comments before you ",
+   "score_pct": 0.0,
+   "reach": 0
+  },
+  {
+   "id": "2026-12-24-r-sono-pieno",
+   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
+   "score_pct": 0.88,
+   "reach": 114
+  }
+ ],
  "account_daily": {
   "2026-12-18": {
    "accounts_engaged": 0,
@@ -100,13 +196,24 @@
    "website_clicks": 2
   },
   "2026-12-24": {
-   "accounts_engaged": 1,
+   "accounts_engaged": 3,
    "follows_and_unfollows": null,
-   "profile_views": 32,
-   "reach": 17,
-   "total_interactions": 1,
-   "website_clicks": 3
+   "profile_views": 26,
+   "reach": 151,
+   "total_interactions": 3,
+   "website_clicks": 2
   }
  },
- "reels_watch": []
+ "reels_watch": [
+  {
+   "id": "2026-12-24-r-sono-pieno",
+   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
+   "slot": "10:07",
+   "seconds": 0,
+   "avg_watch_s": 5.4,
+   "pct_watched": null,
+   "skip_rate": 61.8,
+   "reach": 114
+  }
+ ]
 }
