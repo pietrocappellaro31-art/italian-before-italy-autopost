@@ -73,7 +73,8 @@ def known_words():
 def check_speakable(text):
     """Every word must be in the voice's dictionary, otherwise Kokoro drops it silently.
     Skipped where the voice is not installed (CI): the build installs it first and checks again there."""
-    if not lexicon_path():
+    K = os.environ.get("KOKORO_DIR")
+    if not K or not os.path.exists(os.path.join(K, "lexicon-us-en.txt")):
         return
     missing = [w for w in re.findall(r"[A-Za-z][A-Za-z']*", text) if w.lower().strip("'") not in known_words()
                and w.lower() not in known_words()]
