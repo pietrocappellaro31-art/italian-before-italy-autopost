@@ -277,6 +277,13 @@ def select_due(manifest, now):
     posts = manifest["posts"]
     by_id = {p["id"]: p for p in posts}
     today, week = eastern_day(now), eastern_week(now)
+    # Owner-requested one-off extras for a single Eastern day: caps.extra {"YYYY-MM-DD": {"reel": 1}}.
+    extra = ((manifest.get("caps") or {}).get("extra") or {}).get(str(today)) or {}
+    if extra:
+        CAP_FMT = dict(CAP_FMT)
+        for f, n in extra.items():
+            CAP_FMT[f] = CAP_FMT.get(f, 0) + int(n)
+        CAP_DAY += sum(int(n) for n in extra.values()); CAP_WEEK += sum(int(n) for n in extra.values())
     counted_all = [p for p in posts if counts_toward_caps(p)]
     trial_today = sum(1 for p in counted_all if p.get("trial") and eastern_day(cap_time(p)) == today)
     counted = [p for p in counted_all if not p.get("trial")]
