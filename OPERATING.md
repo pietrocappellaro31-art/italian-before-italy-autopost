@@ -15,6 +15,18 @@ Where the runbook and this file disagree on schedule or formats, this file wins.
 - If nothing qualifies, publish nothing for that slot. Never catch up a missed slot with extra posts.
 
 ## Quality
+- OWNER RULE 24 Dec 2026: two Reels EVERY day, each 80/100 or more, on a scale where the reference
+  `reference/IBI-peperoni-v16.mp4` = 98. There is no Story-only day and no Reel below 80. The plain motion-engine look
+  (cream background, small answer cards, empty lower half) scores about 65 and is never published.
+  Every Reel is hand-built with the studio kit in `build/studio/` (worked examples: `peperoni_v16.py` with
+  `peperoni_art.py`; `natale_v3.py` with `xmas_art.py`, about 86; `negozio_v1.py` with `shop_art.py`, about 83):
+  one illustrated hero object and one transformation, action in the first half second, Pietro's clips for the
+  Italian, big readable type, pronunciation, meaning, the travel-buddy ending, a seamless loop.
+- Reels interface (safe zones, 1080x1920): keep all text between y 270 and y 1250 and 65 px from each side; art may
+  reach y 1500; nothing important right of x 950 between y 1000 and 1500 (like/comment/share rail). Check every key
+  frame with `build/studio/safe_zone.py`. Do not shrink the hero to fit: re-lay the frame so it stays large.
+- Cover: its own designed image (a question headline plus the hero), everything essential inside the centred 1:1
+  square, so it also survives the 3:4 grid crop.
 - Target 90+/100, minimum 80/100 on the reel rubric (hook 12, educational usefulness 15, linguistic accuracy 15,
   artwork 12, animation 12, voice and sound 10, typography 8, efficiency 6, shareability 7, technical 3), scored
   conservatively on the rendered media. Covers: curiosity 20, thumbnail readability 20, artwork 15, colour and
