@@ -3802,10 +3802,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17910926784395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18122327429582517",
+      "published_at_utc": "2026-12-24T12:39:41+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-24T12:39:28+00:00"
