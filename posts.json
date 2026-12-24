@@ -3862,10 +3862,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17910914217395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18175621189469433",
+      "published_at_utc": "2026-12-24T11:49:30+00:00",
       "attempts": 2,
       "last_error": null,
       "last_attempt_utc": "2026-12-24T11:48:41+00:00"
