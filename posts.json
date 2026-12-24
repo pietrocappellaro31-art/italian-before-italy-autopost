@@ -3802,7 +3802,7 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "container_created",
+      "status": "publish_pending",
       "container_id": "17910926784395055",
       "published_id": null,
       "published_at_utc": null,
