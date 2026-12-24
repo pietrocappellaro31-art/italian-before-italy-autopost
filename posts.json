@@ -3862,12 +3862,12 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "approved",
+      "status": "blocked",
       "container_id": null,
       "published_id": null,
       "published_at_utc": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": "held: re-rendering inside the Reels safe zones (owner 24 Dec)"
     },
     {
       "id": "2026-12-24-r-open-or-closed-ear-test",
