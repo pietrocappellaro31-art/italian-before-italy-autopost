@@ -4,7 +4,19 @@
   "media_base": "https://raw.githubusercontent.com/pietrocappellaro31-art/italian-before-italy-autopost/main/media/",
   "publishing_enabled": true,
   "selftest_image": "2026-11-22-r1-cover.jpg",
-  "caps": {"note": "Owner constitution 23 Dec 2026: exactly 2 Reels and 1 Story a day, nothing else", "per_format_per_day": {"reel": 2, "story": 1, "carousel": 0}, "per_day": 3, "per_week": 21, "promo_per_day": 0, "trials_per_day": 0, "no_exemptions": true},
+  "caps": {
+    "note": "Owner constitution 23 Dec 2026: exactly 2 Reels and 1 Story a day, nothing else",
+    "per_format_per_day": {
+      "reel": 2,
+      "story": 1,
+      "carousel": 0
+    },
+    "per_day": 3,
+    "per_week": 21,
+    "promo_per_day": 0,
+    "trials_per_day": 0,
+    "no_exemptions": true
+  },
   "posts": [
     {
       "id": "2026-11-22-r1-coffee",
@@ -3762,6 +3774,94 @@
       "published_at_utc": null,
       "attempts": 0,
       "last_error": "slot passed without a publish; needs re-approval and a new slot"
+    },
+    {
+      "id": "2026-12-24-s-gift-reply",
+      "lesson_id": "IBI-S1224",
+      "type": "story",
+      "scheduled_utc": "2026-12-24T12:30:00Z",
+      "media": [
+        "2026-12-24-s-gift-reply.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-s-gift-reply.jpg": "2229b90d6bd4b4ac617f0131245e570406af480fe342e5319570034e2283d686"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-24-r-gift-ear-test",
+      "lesson_id": "IBI-R1224A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-24T17:35:00Z",
+      "media": [
+        "2026-12-24-r-gift-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-gift-ear-test.clean.txt",
+      "cover": "2026-12-24-r-gift-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-gift-ear-test.mp4": "cbede2dd581c82e5edc0660fcec1b5b5be444749507733d648f75bc6716262fd",
+        "2026-12-24-r-gift-ear-test-cover.jpg": "47003faa441a6b0c421598f1f20da147997f58db8e1e357b5f3dd3dc1be10d0d",
+        "caption": "8fedb47aad5df91555e1e938981d8c3aed2587ba4c526b73f3fd4e779576b13e"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-24-r-open-or-closed-ear-test",
+      "lesson_id": "IBI-R1224B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-25T00:05:00Z",
+      "media": [
+        "2026-12-24-r-open-or-closed-ear-test.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-open-or-closed-ear-test.clean.txt",
+      "cover": "2026-12-24-r-open-or-closed-ear-test-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-open-or-closed-ear-test.mp4": "7d639595f4dce0c91184b02ba12cf28fc37b2a5c1b2553f859251f130b4e2535",
+        "2026-12-24-r-open-or-closed-ear-test-cover.jpg": "2920664f956e3efe0aa750d379af81b59dcdcf02be7910b16040f0fd5c7646d2",
+        "caption": "1427cb893dce7749ac1f255082e6d976453de8c761da44c3c4b3a01e92a36cef"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ],
   "trials_paused": {

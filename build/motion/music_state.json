@@ -1,5 +1,5 @@
 {
- "last": "beat:pop:3",
+ "last": "beat:lofi:1",
  "uses": {
   "score:lab:1": 1,
   "score:lab:2": 1,
@@ -10,7 +10,9 @@
   "beat:lofi:3": 1,
   "score:lab:4": 1,
   "beat:pop:2": 1,
-  "beat:pop:3": 1
+  "beat:pop:3": 1,
+  "beat:lofi:4": 1,
+  "beat:lofi:1": 1
  },
- "prev_video": "beat:pop:3"
+ "prev_video": "beat:lofi:1"
 }
