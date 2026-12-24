@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-23T17:13:18+00:00",
+ "generated_utc": "2026-12-24T07:22:18+00:00",
  "days": 7,
- "followers": 202,
- "followers_gained": 35,
+ "followers": 204,
+ "followers_gained": 28,
  "by_type": {
   "reel": {},
   "carousel": {},
@@ -10,27 +10,27 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 162.0,
-   "views": 182.6,
-   "saved": 1.3,
-   "shares": 0.6,
-   "likes": 2.1,
+   "reach": 170.9,
+   "views": 192.3,
+   "saved": 1.2,
+   "shares": 0.7,
+   "likes": 2.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.29,
-   "posts": 18
+   "score_pct": 1.16,
+   "posts": 15
   },
   "carousel": {
-   "reach": 19.0,
-   "views": 46.5,
+   "reach": 20.3,
+   "views": 50.2,
    "saved": 0.2,
    "shares": 0.0,
    "likes": 0.3,
    "comments": 0.0,
    "follows": 0.2,
    "profile_visits": 0.0,
-   "score_pct": 0.83,
+   "score_pct": 0.79,
    "posts": 6
   },
   "story": {
@@ -51,14 +51,6 @@
  "top_by_reach": [],
  "bottom_by_score": [],
  "account_daily": {
-  "2026-12-17": {
-   "accounts_engaged": 1,
-   "follows_and_unfollows": null,
-   "profile_views": 30,
-   "reach": 12,
-   "total_interactions": 1,
-   "website_clicks": 0
-  },
   "2026-12-18": {
    "accounts_engaged": 0,
    "follows_and_unfollows": null,
@@ -106,6 +98,14 @@
    "reach": 10,
    "total_interactions": 1,
    "website_clicks": 2
+  },
+  "2026-12-24": {
+   "accounts_engaged": 1,
+   "follows_and_unfollows": null,
+   "profile_views": 32,
+   "reach": 17,
+   "total_interactions": 1,
+   "website_clicks": 3
   }
  },
  "reels_watch": []
