@@ -3931,6 +3931,37 @@
       "attempts": 0,
       "last_error": null,
       "last_attempt_utc": "2026-12-24T11:48:41+00:00"
+    },
+    {
+      "id": "2026-12-24-r-sono-pieno",
+      "lesson_id": "IBI-R1224C",
+      "type": "reel",
+      "scheduled_utc": "2026-12-24T15:07:00Z",
+      "media": [
+        "2026-12-24-r-sono-pieno.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-sono-pieno.clean.txt",
+      "cover": "2026-12-24-r-sono-pieno-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-sono-pieno.mp4": "b24a05308165ca7a5b3c5e76e945e0a870f2dac4c1bc0c3aa109a7fb23990319",
+        "2026-12-24-r-sono-pieno-cover.jpg": "b13aea25c9c0b1f4393828a31747d49d128090206122ab54d279d9e4247e5a69",
+        "caption": "017bc47cd5fd6cb3b8ab6f5d0b8966ff35876ac3fcfb61dcdaa16f9fabfc79e2"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-24T11:48:41+00:00"
     }
   ],
   "trials_paused": {
