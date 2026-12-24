@@ -21,7 +21,7 @@
         "reel": 1
       }
     },
-    "extra_note": "2026-12-24: owner asked for one extra hand-built (V16-level) Reel later today"
+    "extra_note": "2026-12-24: owner asked for one extra hand-built Reel; today's two engine Reels were held (below 80) and replaced by two hand-built Reels"
   },
   "posts": [
     {
@@ -3899,6 +3899,37 @@
       "published_at_utc": null,
       "attempts": 0,
       "last_error": "held by owner rule 24 Dec 2026: nothing below 80/100 (V16 = 98); engine Reel scored about 65"
+    },
+    {
+      "id": "2026-12-24-r-open-tomorrow",
+      "lesson_id": "IBI-R1224B2",
+      "type": "reel",
+      "scheduled_utc": "2026-12-25T00:05:00Z",
+      "media": [
+        "2026-12-24-r-open-tomorrow.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-open-tomorrow.clean.txt",
+      "cover": "2026-12-24-r-open-tomorrow-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-open-tomorrow.mp4": "916e3d62f87fa69c1077f50fa08fd9a8fe8d2dd970632e4943d741ab577e82b7",
+        "2026-12-24-r-open-tomorrow-cover.jpg": "2af581fd41c335cc05400c557faeecd4c2ddc9f016944336312e82564a38fdaa",
+        "caption": "507afd068923d6684c4837b4dc53dcbaf1735a858e11b0e59a899f0582e4b26f"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-24T11:48:41+00:00"
     }
   ],
   "trials_paused": {
