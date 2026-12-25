@@ -10,5 +10,17 @@
   "version": "v16",
   "sha256": "2a7ff3e4d33050a0078c65e43372e88e1526e36f37b3df52ccbc1584ad38c034",
   "source": "peperoni_v16.py"
+ },
+ {
+  "production": "IBI-dono",
+  "version": "v1",
+  "sha256": "f40db8df0843bc7e92a220c42277ade234f386bf2189852e186c94109d4fc126",
+  "source": "dono_v1.py"
+ },
+ {
+  "production": "IBI-famiglia",
+  "version": "v1",
+  "sha256": "87b223c2545866a6399c17451239a54059927d8acbc92775e075fab61631c3d4",
+  "source": "famiglia_v1.py"
  }
 ]

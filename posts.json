@@ -3782,6 +3782,37 @@
       "last_error": "slot passed without a publish; needs re-approval and a new slot"
     },
     {
+      "id": "2026-12-24-r-buon-natale-reply",
+      "lesson_id": "IBI-R1224X",
+      "type": "reel",
+      "scheduled_utc": "2026-12-24T11:47:00Z",
+      "media": [
+        "2026-12-24-r-buon-natale-reply.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-buon-natale-reply.clean.txt",
+      "cover": "2026-12-24-r-buon-natale-reply-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-buon-natale-reply.mp4": "5cdf33225eba808898fe7ebe03b232c49c82ee258ae297df2734750a491153aa",
+        "2026-12-24-r-buon-natale-reply-cover.jpg": "5e62b6b068fd128bf697e297aad05a8c02e9bb062a3c3ef6954e5803334ea582",
+        "caption": "be88e3b510c6e7528adefe3808da38383bbab798726803b13024d6f11da74b0a"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "published",
+      "container_id": "17910914217395055",
+      "published_id": "18175621189469433",
+      "published_at_utc": "2026-12-24T11:49:30+00:00",
+      "attempts": 2,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-24T11:48:41+00:00"
+    },
+    {
       "id": "2026-12-24-s-gift-reply",
       "lesson_id": "IBI-S1224",
       "type": "story",
@@ -3809,6 +3840,37 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-24T12:39:28+00:00"
+    },
+    {
+      "id": "2026-12-24-r-sono-pieno",
+      "lesson_id": "IBI-R1224C",
+      "type": "reel",
+      "scheduled_utc": "2026-12-24T15:07:00Z",
+      "media": [
+        "2026-12-24-r-sono-pieno.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-24-r-sono-pieno.clean.txt",
+      "cover": "2026-12-24-r-sono-pieno-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-24",
+      "asset_hashes": {
+        "2026-12-24-r-sono-pieno.mp4": "b24a05308165ca7a5b3c5e76e945e0a870f2dac4c1bc0c3aa109a7fb23990319",
+        "2026-12-24-r-sono-pieno-cover.jpg": "b13aea25c9c0b1f4393828a31747d49d128090206122ab54d279d9e4247e5a69",
+        "caption": "017bc47cd5fd6cb3b8ab6f5d0b8966ff35876ac3fcfb61dcdaa16f9fabfc79e2"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "published",
+      "container_id": "17910963474395055",
+      "published_id": "18198143452405825",
+      "published_at_utc": "2026-12-24T15:08:29+00:00",
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-24T15:07:40+00:00"
     },
     {
       "id": "2026-12-24-r-gift-ear-test",
@@ -3839,37 +3901,6 @@
       "published_at_utc": null,
       "attempts": 0,
       "last_error": "held by owner rule 24 Dec 2026: nothing below 80/100 (V16 = 98); engine Reel scored about 65"
-    },
-    {
-      "id": "2026-12-24-r-buon-natale-reply",
-      "lesson_id": "IBI-R1224X",
-      "type": "reel",
-      "scheduled_utc": "2026-12-24T11:47:00Z",
-      "media": [
-        "2026-12-24-r-buon-natale-reply.mp4"
-      ],
-      "caption_file": "build/captions/2026-12-24-r-buon-natale-reply.clean.txt",
-      "cover": "2026-12-24-r-buon-natale-reply-cover.jpg",
-      "audio_kind": "native_recording",
-      "ai_generated": true,
-      "approval_id": "AUTO-2026-12-24",
-      "asset_hashes": {
-        "2026-12-24-r-buon-natale-reply.mp4": "5cdf33225eba808898fe7ebe03b232c49c82ee258ae297df2734750a491153aa",
-        "2026-12-24-r-buon-natale-reply-cover.jpg": "5e62b6b068fd128bf697e297aad05a8c02e9bb062a3c3ef6954e5803334ea582",
-        "caption": "be88e3b510c6e7528adefe3808da38383bbab798726803b13024d6f11da74b0a"
-      },
-      "requires_published": null,
-      "cap_exempt": null,
-      "promo": false,
-      "trial": false,
-      "experiment": null,
-      "status": "published",
-      "container_id": "17910914217395055",
-      "published_id": "18175621189469433",
-      "published_at_utc": "2026-12-24T11:49:30+00:00",
-      "attempts": 2,
-      "last_error": null,
-      "last_attempt_utc": "2026-12-24T11:48:41+00:00"
     },
     {
       "id": "2026-12-24-r-open-or-closed-ear-test",
@@ -3933,35 +3964,92 @@
       "last_attempt_utc": "2026-12-25T00:39:05+00:00"
     },
     {
-      "id": "2026-12-24-r-sono-pieno",
-      "lesson_id": "IBI-R1224C",
-      "type": "reel",
-      "scheduled_utc": "2026-12-24T15:07:00Z",
+      "id": "2026-12-25-s-mia-madre",
+      "lesson_id": "IBI-S1225",
+      "type": "story",
+      "scheduled_utc": "2026-12-25T12:30:00Z",
       "media": [
-        "2026-12-24-r-sono-pieno.mp4"
+        "2026-12-25-s-mia-madre.jpg"
       ],
-      "caption_file": "build/captions/2026-12-24-r-sono-pieno.clean.txt",
-      "cover": "2026-12-24-r-sono-pieno-cover.jpg",
-      "audio_kind": "native_recording",
-      "ai_generated": true,
-      "approval_id": "AUTO-2026-12-24",
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-25",
       "asset_hashes": {
-        "2026-12-24-r-sono-pieno.mp4": "b24a05308165ca7a5b3c5e76e945e0a870f2dac4c1bc0c3aa109a7fb23990319",
-        "2026-12-24-r-sono-pieno-cover.jpg": "b13aea25c9c0b1f4393828a31747d49d128090206122ab54d279d9e4247e5a69",
-        "caption": "017bc47cd5fd6cb3b8ab6f5d0b8966ff35876ac3fcfb61dcdaa16f9fabfc79e2"
+        "2026-12-25-s-mia-madre.jpg": "e25da143868c5ee654496451c35ed6c6d3b08ad5f6c6b0720e22a313ecea5a3e"
       },
       "requires_published": null,
       "cap_exempt": null,
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "published",
-      "container_id": "17910963474395055",
-      "published_id": "18198143452405825",
-      "published_at_utc": "2026-12-24T15:08:29+00:00",
-      "attempts": 1,
-      "last_error": null,
-      "last_attempt_utc": "2026-12-24T15:07:40+00:00"
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-25-r-non-dovevi",
+      "lesson_id": "IBI-R1225A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-25T17:35:00Z",
+      "media": [
+        "2026-12-25-r-non-dovevi.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-25-r-non-dovevi.clean.txt",
+      "cover": "2026-12-25-r-non-dovevi-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-25",
+      "asset_hashes": {
+        "2026-12-25-r-non-dovevi.mp4": "f40db8df0843bc7e92a220c42277ade234f386bf2189852e186c94109d4fc126",
+        "2026-12-25-r-non-dovevi-cover.jpg": "977e4237ac9dff70d6bcca0761f242f975201fd1b9afa9f444107268e46c25e9",
+        "caption": "7be3f6eb8f6c039eae3c9fb171a570570eaf9391f50e1bb49d630ec66acc16be"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-25-r-questo-or-questa",
+      "lesson_id": "IBI-R1225B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-26T00:05:00Z",
+      "media": [
+        "2026-12-25-r-questo-or-questa.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-25-r-questo-or-questa.clean.txt",
+      "cover": "2026-12-25-r-questo-or-questa-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-25",
+      "asset_hashes": {
+        "2026-12-25-r-questo-or-questa.mp4": "87b223c2545866a6399c17451239a54059927d8acbc92775e075fab61631c3d4",
+        "2026-12-25-r-questo-or-questa-cover.jpg": "20ec195d9e4bcfe84aa7853063d53095f8ef3993c378e8b9b3763d53da678b9f",
+        "caption": "53bcebea39288a7f983e6e2730965f6e03bbb329dfb3c1344e546fef2c25dd5c"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ],
   "trials_paused": {
