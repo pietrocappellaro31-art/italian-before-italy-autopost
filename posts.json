@@ -3924,10 +3924,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17911088748395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18661289785007627",
+      "published_at_utc": "2026-12-25T00:39:43+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-25T00:39:05+00:00"
