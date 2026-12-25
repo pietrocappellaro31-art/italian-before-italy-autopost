@@ -1,25 +1,25 @@
 {
- "generated_utc": "2026-12-24T17:14:00+00:00",
+ "generated_utc": "2026-12-25T07:38:28+00:00",
  "days": 7,
- "followers": 207,
- "followers_gained": 31,
+ "followers": 209,
+ "followers_gained": 29,
  "by_type": {
   "reel": {
-   "reach": 57.0,
-   "views": 65.5,
-   "saved": 0.5,
+   "reach": 62.3,
+   "views": 80.3,
+   "saved": 0.7,
    "shares": 0.0,
-   "likes": 0.5,
+   "likes": 1.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.44,
-   "posts": 2
+   "score_pct": 0.88,
+   "posts": 3
   },
   "carousel": {},
   "story": {
-   "reach": 0.0,
-   "views": 0.0,
+   "reach": 6.0,
+   "views": 8.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -41,7 +41,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 15
+   "posts": 12
   },
   "carousel": {
    "reach": 0.0,
@@ -82,20 +82,32 @@
    "posts": 1
   },
   "reel 10:07": {
-   "reach": 114.0,
-   "views": 131.0,
+   "reach": 134.0,
+   "views": 157.0,
+   "saved": 1.0,
+   "shares": 0.0,
+   "likes": 2.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.75,
+   "posts": 1
+  },
+  "reel 19:05": {
+   "reach": 53.0,
+   "views": 84.0,
    "saved": 1.0,
    "shares": 0.0,
    "likes": 1.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.88,
+   "score_pct": 1.89,
    "posts": 1
   },
   "story 07:30": {
-   "reach": 0.0,
-   "views": 0.0,
+   "reach": 6.0,
+   "views": 8.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -108,10 +120,16 @@
  },
  "top_by_score": [
   {
+   "id": "2026-12-24-r-open-tomorrow",
+   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
+   "score_pct": 1.89,
+   "reach": 53
+  },
+  {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "score_pct": 0.88,
-   "reach": 114
+   "score_pct": 0.75,
+   "reach": 134
   },
   {
    "id": "2026-12-24-r-buon-natale-reply",
@@ -124,7 +142,12 @@
   {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "reach": 114
+   "reach": 134
+  },
+  {
+   "id": "2026-12-24-r-open-tomorrow",
+   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
+   "reach": 53
   },
   {
    "id": "2026-12-24-r-buon-natale-reply",
@@ -142,19 +165,17 @@
   {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "score_pct": 0.88,
-   "reach": 114
+   "score_pct": 0.75,
+   "reach": 134
+  },
+  {
+   "id": "2026-12-24-r-open-tomorrow",
+   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
+   "score_pct": 1.89,
+   "reach": 53
   }
  ],
  "account_daily": {
-  "2026-12-18": {
-   "accounts_engaged": 0,
-   "follows_and_unfollows": null,
-   "profile_views": 29,
-   "reach": 12,
-   "total_interactions": 0,
-   "website_clicks": 0
-  },
   "2026-12-19": {
    "accounts_engaged": 0,
    "follows_and_unfollows": null,
@@ -202,18 +223,36 @@
    "reach": 151,
    "total_interactions": 3,
    "website_clicks": 2
+  },
+  "2026-12-25": {
+   "accounts_engaged": 6,
+   "follows_and_unfollows": null,
+   "profile_views": 37,
+   "reach": 229,
+   "total_interactions": 6,
+   "website_clicks": 2
   }
  },
  "reels_watch": [
+  {
+   "id": "2026-12-24-r-open-tomorrow",
+   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 5.3,
+   "pct_watched": null,
+   "skip_rate": 60,
+   "reach": 53
+  },
   {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
    "slot": "10:07",
    "seconds": 0,
-   "avg_watch_s": 5.4,
+   "avg_watch_s": 5.6,
    "pct_watched": null,
-   "skip_rate": 61.8,
-   "reach": 114
+   "skip_rate": 63.6,
+   "reach": 134
   }
  ]
 }
