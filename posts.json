@@ -4015,10 +4015,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17911363827395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18130036771700702",
+      "published_at_utc": "2026-12-25T17:40:07+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-25T17:39:18+00:00"
