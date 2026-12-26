@@ -4075,10 +4075,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17911595757395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18119674214143759",
+      "published_at_utc": "2026-12-26T12:40:01+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-26T12:39:50+00:00"
