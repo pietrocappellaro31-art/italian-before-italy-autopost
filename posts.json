@@ -4053,6 +4053,96 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-26T00:39:22+00:00"
+    },
+    {
+      "id": "2026-12-26-s-nonno-or-nono",
+      "lesson_id": "IBI-S1226",
+      "type": "story",
+      "scheduled_utc": "2026-12-26T12:30:00Z",
+      "media": [
+        "2026-12-26-s-nonno-or-nono.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-26",
+      "asset_hashes": {
+        "2026-12-26-s-nonno-or-nono.jpg": "7dd0ba600bad911511948a9c924902b91502103aebad6570a7406392fe7a92b7"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-26-r-ti-piace",
+      "lesson_id": "IBI-R1226A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-26T17:35:00Z",
+      "media": [
+        "2026-12-26-r-ti-piace.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-26-r-ti-piace.clean.txt",
+      "cover": "2026-12-26-r-ti-piace-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-26",
+      "asset_hashes": {
+        "2026-12-26-r-ti-piace.mp4": "c2593078eadd5d5c2cdbdf2536e557cc2ba849fa6b2ec6e8f11ac60279954560",
+        "2026-12-26-r-ti-piace-cover.jpg": "c6a3967a9ebd67bbc7fed328c0c574be3d3df1477cb091587a1e741cb50f6ef1",
+        "caption": "dee3a8555deddf01dd81915e5066acc1ce37cc854f630d1fda1d1a3cacd6e90f"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": null
+    },
+    {
+      "id": "2026-12-26-r-capello-or-cappello",
+      "lesson_id": "IBI-R1226B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-27T00:05:00Z",
+      "media": [
+        "2026-12-26-r-capello-or-cappello.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-26-r-capello-or-cappello.clean.txt",
+      "cover": "2026-12-26-r-capello-or-cappello-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-26",
+      "asset_hashes": {
+        "2026-12-26-r-capello-or-cappello.mp4": "99ed415aeaa660e4634f2fee9a19c399754283a6622814a09b19ba3dabf87dfb",
+        "2026-12-26-r-capello-or-cappello-cover.jpg": "29734b7d752668aed18c7c14171fc1991c997a614618a70679f9eaab00717157",
+        "caption": "065216969ddc9e4b1a6df2a92639773fabe581a60e7a56643472ae47337a4406"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": null
     }
   ],
   "trials_paused": {

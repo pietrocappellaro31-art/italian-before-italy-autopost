@@ -22,5 +22,17 @@
   "version": "v1",
   "sha256": "87b223c2545866a6399c17451239a54059927d8acbc92775e075fab61631c3d4",
   "source": "famiglia_v1.py"
+ },
+ {
+  "production": "IBI-piace",
+  "version": "v1",
+  "sha256": "c2593078eadd5d5c2cdbdf2536e557cc2ba849fa6b2ec6e8f11ac60279954560",
+  "source": "piace_v1.py"
+ },
+ {
+  "production": "IBI-cappello",
+  "version": "v1",
+  "sha256": "99ed415aeaa660e4634f2fee9a19c399754283a6622814a09b19ba3dabf87dfb",
+  "source": "cappello_v1.py"
  }
 ]
