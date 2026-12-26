@@ -4046,10 +4046,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17911449441395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "17950310010389854",
+      "published_at_utc": "2026-12-26T00:40:12+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-26T00:39:22+00:00"
