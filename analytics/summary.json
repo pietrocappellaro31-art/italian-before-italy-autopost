@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-25T17:13:51+00:00",
+ "generated_utc": "2026-12-26T07:13:39+00:00",
  "days": 7,
  "followers": 211,
- "followers_gained": 31,
+ "followers_gained": 27,
  "by_type": {
   "reel": {
-   "reach": 83.3,
-   "views": 97.0,
-   "saved": 0.7,
-   "shares": 0.0,
+   "reach": 79.4,
+   "views": 93.4,
+   "saved": 0.6,
+   "shares": 0.2,
    "likes": 1.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.54,
-   "posts": 3
+   "score_pct": 0.72,
+   "posts": 5
   },
   "carousel": {},
   "story": {
@@ -41,7 +41,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 12
+   "posts": 9
   },
   "carousel": {
    "reach": 0.0,
@@ -93,17 +93,29 @@
    "score_pct": 0.71,
    "posts": 1
   },
-  "reel 19:05": {
-   "reach": 109.0,
-   "views": 127.0,
-   "saved": 1.0,
+  "reel 12:35": {
+   "reach": 46.0,
+   "views": 52.0,
+   "saved": 0.0,
    "shares": 0.0,
-   "likes": 1.0,
+   "likes": 0.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.92,
+   "score_pct": 0.0,
    "posts": 1
+  },
+  "reel 19:05": {
+   "reach": 105.0,
+   "views": 125.5,
+   "saved": 1.0,
+   "shares": 0.5,
+   "likes": 1.5,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 1.45,
+   "posts": 2
   },
   "story 07:30": {
    "reach": 3.0,
@@ -120,6 +132,12 @@
  },
  "top_by_score": [
   {
+   "id": "2026-12-25-r-questo-or-questa",
+   "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
+   "score_pct": 1.98,
+   "reach": 101
+  },
+  {
    "id": "2026-12-24-r-open-tomorrow",
    "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
    "score_pct": 0.92,
@@ -136,6 +154,12 @@
    "title": "Someone says \"Buon Natale!\" to you. What do you answer? Try it in the comments before you ",
    "score_pct": 0.0,
    "reach": 0
+  },
+  {
+   "id": "2026-12-25-r-non-dovevi",
+   "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
+   "score_pct": 0.0,
+   "reach": 46
   }
  ],
  "top_by_reach": [
@@ -148,6 +172,16 @@
    "id": "2026-12-24-r-open-tomorrow",
    "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
    "reach": 109
+  },
+  {
+   "id": "2026-12-25-r-questo-or-questa",
+   "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
+   "reach": 101
+  },
+  {
+   "id": "2026-12-25-r-non-dovevi",
+   "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
+   "reach": 46
   },
   {
    "id": "2026-12-24-r-buon-natale-reply",
@@ -163,27 +197,19 @@
    "reach": 0
   },
   {
+   "id": "2026-12-25-r-non-dovevi",
+   "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
+   "score_pct": 0.0,
+   "reach": 46
+  },
+  {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
    "score_pct": 0.71,
    "reach": 141
-  },
-  {
-   "id": "2026-12-24-r-open-tomorrow",
-   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
-   "score_pct": 0.92,
-   "reach": 109
   }
  ],
  "account_daily": {
-  "2026-12-19": {
-   "accounts_engaged": 0,
-   "follows_and_unfollows": null,
-   "profile_views": 19,
-   "reach": 9,
-   "total_interactions": 0,
-   "website_clicks": 0
-  },
   "2026-12-20": {
    "accounts_engaged": 1,
    "follows_and_unfollows": null,
@@ -231,6 +257,14 @@
    "reach": 265,
    "total_interactions": 8,
    "website_clicks": 0
+  },
+  "2026-12-26": {
+   "accounts_engaged": 10,
+   "follows_and_unfollows": null,
+   "profile_views": 45,
+   "reach": 387,
+   "total_interactions": 12,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
@@ -253,6 +287,26 @@
    "pct_watched": null,
    "skip_rate": 63.7,
    "reach": 141
+  },
+  {
+   "id": "2026-12-25-r-non-dovevi",
+   "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
+   "slot": "12:35",
+   "seconds": 0,
+   "avg_watch_s": 3.0,
+   "pct_watched": null,
+   "skip_rate": 76.6,
+   "reach": 46
+  },
+  {
+   "id": "2026-12-25-r-questo-or-questa",
+   "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 3.7,
+   "pct_watched": null,
+   "skip_rate": 68,
+   "reach": 101
   }
  ]
 }
