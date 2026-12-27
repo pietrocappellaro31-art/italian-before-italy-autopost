@@ -34,5 +34,17 @@
   "version": "v1",
   "sha256": "99ed415aeaa660e4634f2fee9a19c399754283a6622814a09b19ba3dabf87dfb",
   "source": "cappello_v1.py"
+ },
+ {
+  "production": "IBI-quanto",
+  "version": "v1",
+  "sha256": "714d1eda8b7f442e814ec9ffbbd67ba645e7420a9c7ae7e30709819f90ce6503",
+  "source": "quanto_v1.py"
+ },
+ {
+  "production": "IBI-propositi",
+  "version": "v1",
+  "sha256": "52401fe7a11c4d6c73e867fe041100b434d3ec332ef734e227a2fa14f3654c17",
+  "source": "propositi_v1.py"
  }
 ]

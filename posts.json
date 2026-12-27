@@ -4144,6 +4144,96 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-27T00:40:03+00:00"
+    },
+    {
+      "id": "2026-12-27-s-quanto-ci-vuole",
+      "lesson_id": "IBI-S1227",
+      "type": "story",
+      "scheduled_utc": "2026-12-27T12:30:00Z",
+      "media": [
+        "2026-12-27-s-quanto-ci-vuole.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-27",
+      "asset_hashes": {
+        "2026-12-27-s-quanto-ci-vuole.jpg": "5733e8921392703125c2972f71c2584f4e38e3fd4ca531a60ac1df2cefcd2cfc"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-27-r-quanto-ci-vuole",
+      "lesson_id": "IBI-R1227A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-27T17:35:00Z",
+      "media": [
+        "2026-12-27-r-quanto-ci-vuole.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-27-r-quanto-ci-vuole.clean.txt",
+      "cover": "2026-12-27-r-quanto-ci-vuole-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-27",
+      "asset_hashes": {
+        "2026-12-27-r-quanto-ci-vuole.mp4": "714d1eda8b7f442e814ec9ffbbd67ba645e7420a9c7ae7e30709819f90ce6503",
+        "2026-12-27-r-quanto-ci-vuole-cover.jpg": "22c47c14547cf404a5335f91313df2efdee1a317e2a403a3d099f2efecf9c104",
+        "caption": "b626962b1025bc8c0e9bd2032966506166e6039d37cfb999d13136cca8eb4d09"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": null
+    },
+    {
+      "id": "2026-12-27-r-quest-anno",
+      "lesson_id": "IBI-R1227B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-28T00:05:00Z",
+      "media": [
+        "2026-12-27-r-quest-anno.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-27-r-quest-anno.clean.txt",
+      "cover": "2026-12-27-r-quest-anno-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-27",
+      "asset_hashes": {
+        "2026-12-27-r-quest-anno.mp4": "52401fe7a11c4d6c73e867fe041100b434d3ec332ef734e227a2fa14f3654c17",
+        "2026-12-27-r-quest-anno-cover.jpg": "05ce811b7e2c2865a472f3ac5b2945025a8d29d784d277090505f44c04be98b1",
+        "caption": "3e157f84a349177fe1efd426187966532ea33ec2e6c8592115e0adb1e4bdab95"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": null
     }
   ],
   "trials_paused": {
