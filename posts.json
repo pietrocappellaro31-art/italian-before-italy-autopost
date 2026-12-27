@@ -4166,12 +4166,13 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "approved",
-      "container_id": null,
+      "status": "container_created",
+      "container_id": "17911880769395055",
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 0,
-      "last_error": null
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_utc": "2026-12-27T12:39:47+00:00"
     },
     {
       "id": "2026-12-27-r-quanto-ci-vuole",
