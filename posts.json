@@ -4235,6 +4235,96 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-28T00:39:38+00:00"
+    },
+    {
+      "id": "2026-12-28-s-dove-la-fermata",
+      "lesson_id": "IBI-S1228",
+      "type": "story",
+      "scheduled_utc": "2026-12-28T12:30:00Z",
+      "media": [
+        "2026-12-28-s-dove-la-fermata.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-28",
+      "asset_hashes": {
+        "2026-12-28-s-dove-la-fermata.jpg": "b4f064a41d7da48e3664efff3f8b44ed9374e5ced362cbbf433ddeb0aa43c593"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-28-r-questo-autobus",
+      "lesson_id": "IBI-R1228A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-28T17:35:00Z",
+      "media": [
+        "2026-12-28-r-questo-autobus.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-28-r-questo-autobus.clean.txt",
+      "cover": "2026-12-28-r-questo-autobus-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-28",
+      "asset_hashes": {
+        "2026-12-28-r-questo-autobus.mp4": "7c99c121173e14b64d0db4d28ea348b178ea15bc47d7a771d1084698b41192f8",
+        "2026-12-28-r-questo-autobus-cover.jpg": "1acb134e29804965a8a26c2e084324e6cdc37f50338bdc299a435250bac107aa",
+        "caption": "40c15d0958a92038facc263fe22636a94458bbeb62102d9be9ab5bf6f08d919b"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": null
+    },
+    {
+      "id": "2026-12-28-r-spaghetti-hard-g",
+      "lesson_id": "IBI-R1228B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-29T00:05:00Z",
+      "media": [
+        "2026-12-28-r-spaghetti-hard-g.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-28-r-spaghetti-hard-g.clean.txt",
+      "cover": "2026-12-28-r-spaghetti-hard-g-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-28",
+      "asset_hashes": {
+        "2026-12-28-r-spaghetti-hard-g.mp4": "0cdda05f732375d48353218aeef9b5977380df6946cbfc396c6020018e02c370",
+        "2026-12-28-r-spaghetti-hard-g-cover.jpg": "90d228b1bf97eafaa9b28162a2756e327a8cd760f8f4177325168c4af2f038ff",
+        "caption": "387e0b52c820074b29cb39450225b7cf1e8dcef40edfe4318c7906462790999b"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_utc": null
     }
   ],
   "trials_paused": {

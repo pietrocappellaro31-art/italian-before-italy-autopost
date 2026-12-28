@@ -46,5 +46,17 @@
   "version": "v1",
   "sha256": "52401fe7a11c4d6c73e867fe041100b434d3ec332ef734e227a2fa14f3654c17",
   "source": "propositi_v1.py"
+ },
+ {
+  "production": "IBI-bus",
+  "version": "v1",
+  "sha256": "7c99c121173e14b64d0db4d28ea348b178ea15bc47d7a771d1084698b41192f8",
+  "source": "bus_v1.py"
+ },
+ {
+  "production": "IBI-gh",
+  "version": "v1",
+  "sha256": "0cdda05f732375d48353218aeef9b5977380df6946cbfc396c6020018e02c370",
+  "source": "gh_v1.py"
  }
 ]
