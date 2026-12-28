@@ -1,25 +1,25 @@
 {
- "generated_utc": "2026-12-27T16:56:41+00:00",
+ "generated_utc": "2026-12-28T08:01:22+00:00",
  "days": 7,
- "followers": 214,
- "followers_gained": 28,
+ "followers": 220,
+ "followers_gained": 29,
  "by_type": {
   "reel": {
-   "reach": 232.4,
-   "views": 268.9,
-   "saved": 2.4,
-   "shares": 0.4,
-   "likes": 4.4,
+   "reach": 204.1,
+   "views": 236.8,
+   "saved": 2.2,
+   "shares": 0.3,
+   "likes": 4.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.11,
-   "posts": 7
+   "score_pct": 1.24,
+   "posts": 9
   },
   "carousel": {},
   "story": {
-   "reach": 4.2,
-   "views": 5.5,
+   "reach": 7.0,
+   "views": 9.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -41,7 +41,7 @@
    "follows": 0.0,
    "profile_visits": 0.0,
    "score_pct": 0.0,
-   "posts": 6
+   "posts": 3
   },
   "carousel": {
    "reach": 0.0,
@@ -82,44 +82,44 @@
    "posts": 1
   },
   "reel 10:07": {
-   "reach": 145.0,
-   "views": 168.0,
+   "reach": 146.0,
+   "views": 172.0,
    "saved": 1.0,
    "shares": 0.0,
    "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.69,
+   "score_pct": 0.68,
    "posts": 1
   },
   "reel 12:35": {
-   "reach": 107.5,
-   "views": 133.0,
-   "saved": 1.5,
+   "reach": 115.0,
+   "views": 140.0,
+   "saved": 1.7,
    "shares": 0.0,
-   "likes": 2.0,
+   "likes": 2.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.6,
-   "posts": 2
-  },
-  "reel 19:05": {
-   "reach": 422.3,
-   "views": 482.7,
-   "saved": 4.3,
-   "shares": 1.0,
-   "likes": 8.3,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 1.3,
+   "score_pct": 1.57,
    "posts": 3
   },
+  "reel 19:05": {
+   "reach": 336.5,
+   "views": 384.8,
+   "saved": 3.5,
+   "shares": 0.8,
+   "likes": 6.5,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 1.45,
+   "posts": 4
+  },
   "story 07:30": {
-   "reach": 4.2,
-   "views": 5.5,
+   "reach": 7.0,
+   "views": 9.0,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -134,59 +134,59 @@
   {
    "id": "2026-12-25-r-non-dovevi",
    "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
-   "score_pct": 2.44,
-   "reach": 82
+   "score_pct": 2.38,
+   "reach": 84
+  },
+  {
+   "id": "2026-12-27-r-quest-anno",
+   "title": "Your 2027 resolution in Italian? Type yours in the comments, in English or Italian.",
+   "score_pct": 1.92,
+   "reach": 52
   },
   {
    "id": "2026-12-25-r-questo-or-questa",
    "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
-   "score_pct": 1.79,
-   "reach": 112
+   "score_pct": 1.77,
+   "reach": 113
+  },
+  {
+   "id": "2026-12-27-r-quanto-ci-vuole",
+   "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
+   "score_pct": 1.6,
+   "reach": 125
   },
   {
    "id": "2026-12-26-r-capello-or-cappello",
    "title": "Capello or cappello: one P is a hair, two Ps is a hat. Which do you wear? Answer in the co",
-   "score_pct": 1.25,
-   "reach": 1041
-  },
-  {
-   "id": "2026-12-24-r-open-tomorrow",
-   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
-   "score_pct": 0.88,
-   "reach": 114
-  },
-  {
-   "id": "2026-12-26-r-ti-piace",
-   "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
-   "score_pct": 0.75,
-   "reach": 133
+   "score_pct": 1.22,
+   "reach": 1066
   }
  ],
  "top_by_reach": [
   {
    "id": "2026-12-26-r-capello-or-cappello",
    "title": "Capello or cappello: one P is a hair, two Ps is a hat. Which do you wear? Answer in the co",
-   "reach": 1041
+   "reach": 1066
   },
   {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "reach": 145
+   "reach": 146
   },
   {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
-   "reach": 133
+   "reach": 136
+  },
+  {
+   "id": "2026-12-27-r-quanto-ci-vuole",
+   "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
+   "reach": 125
   },
   {
    "id": "2026-12-24-r-open-tomorrow",
    "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
-   "reach": 114
-  },
-  {
-   "id": "2026-12-25-r-questo-or-questa",
-   "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
-   "reach": 112
+   "reach": 115
   }
  ],
  "bottom_by_score": [
@@ -199,25 +199,17 @@
   {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "score_pct": 0.69,
-   "reach": 145
+   "score_pct": 0.68,
+   "reach": 146
   },
   {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
-   "score_pct": 0.75,
-   "reach": 133
+   "score_pct": 0.74,
+   "reach": 136
   }
  ],
  "account_daily": {
-  "2026-12-21": {
-   "accounts_engaged": 0,
-   "follows_and_unfollows": null,
-   "profile_views": 35,
-   "reach": 12,
-   "total_interactions": 0,
-   "website_clicks": 1
-  },
   "2026-12-22": {
    "accounts_engaged": 0,
    "follows_and_unfollows": null,
@@ -265,6 +257,14 @@
    "reach": 1223,
    "total_interactions": 47,
    "website_clicks": 1
+  },
+  "2026-12-28": {
+   "accounts_engaged": 15,
+   "follows_and_unfollows": null,
+   "profile_views": 25,
+   "reach": 516,
+   "total_interactions": 20,
+   "website_clicks": 1
   }
  },
  "reels_watch": [
@@ -275,28 +275,28 @@
    "seconds": 0,
    "avg_watch_s": 5.0,
    "pct_watched": null,
-   "skip_rate": 67,
-   "reach": 114
+   "skip_rate": 66.7,
+   "reach": 115
   },
   {
    "id": "2026-12-24-r-sono-pieno",
    "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
    "slot": "10:07",
    "seconds": 0,
-   "avg_watch_s": 5.6,
+   "avg_watch_s": 5.5,
    "pct_watched": null,
-   "skip_rate": 63.3,
-   "reach": 145
+   "skip_rate": 63.1,
+   "reach": 146
   },
   {
    "id": "2026-12-25-r-non-dovevi",
    "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 3.9,
+   "avg_watch_s": 3.8,
    "pct_watched": null,
-   "skip_rate": 69.5,
-   "reach": 82
+   "skip_rate": 69.4,
+   "reach": 84
   },
   {
    "id": "2026-12-25-r-questo-or-questa",
@@ -305,8 +305,8 @@
    "seconds": 0,
    "avg_watch_s": 3.9,
    "pct_watched": null,
-   "skip_rate": 67.9,
-   "reach": 112
+   "skip_rate": 67.5,
+   "reach": 113
   },
   {
    "id": "2026-12-26-r-capello-or-cappello",
@@ -316,17 +316,37 @@
    "avg_watch_s": 5.6,
    "pct_watched": null,
    "skip_rate": 45.4,
-   "reach": 1041
+   "reach": 1066
   },
   {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.5,
+   "avg_watch_s": 4.4,
    "pct_watched": null,
-   "skip_rate": 66.2,
-   "reach": 133
+   "skip_rate": 66.4,
+   "reach": 136
+  },
+  {
+   "id": "2026-12-27-r-quanto-ci-vuole",
+   "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
+   "slot": "12:35",
+   "seconds": 0,
+   "avg_watch_s": 4.0,
+   "pct_watched": null,
+   "skip_rate": 70.9,
+   "reach": 125
+  },
+  {
+   "id": "2026-12-27-r-quest-anno",
+   "title": "Your 2027 resolution in Italian? Type yours in the comments, in English or Italian.",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 2.6,
+   "pct_watched": null,
+   "skip_rate": 90.9,
+   "reach": 52
   }
  ]
 }
