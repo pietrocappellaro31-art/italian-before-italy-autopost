@@ -4228,13 +4228,13 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "approved",
-      "container_id": null,
+      "status": "container_created",
+      "container_id": "17911989615395055",
       "published_id": null,
       "published_at_utc": null,
-      "attempts": 0,
+      "attempts": 1,
       "last_error": null,
-      "last_attempt_utc": null
+      "last_attempt_utc": "2026-12-28T00:39:38+00:00"
     }
   ],
   "trials_paused": {
