@@ -4326,6 +4326,84 @@
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-29T00:40:29+00:00"
+    },
+    {
+      "id": "2026-12-29-s-dov-e-l-uscita",
+      "lesson_id": "IBI-S1229",
+      "type": "story",
+      "scheduled_utc": "2026-12-29T12:30:00Z",
+      "media": [
+        "2026-12-29-s-dov-e-l-uscita.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-29",
+      "asset_hashes": {
+        "2026-12-29-s-dov-e-l-uscita.jpg": "3ade31620a8d2dd23500038eaaa7100fa8557190d520a8f0de00419c24f71553"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-29-r-pesce-or-pesche",
+      "lesson_id": "IBI-R1229A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-29T17:35:00Z",
+      "media": [
+        "2026-12-29-r-pesce-or-pesche.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-29-r-pesce-or-pesche.clean.txt",
+      "cover": "2026-12-29-r-pesce-or-pesche-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-29",
+      "asset_hashes": {
+        "2026-12-29-r-pesce-or-pesche.mp4": "4482502fc60c121905dde4a9ea8454be0c71fe2333912876ea1ab25aab12f864",
+        "2026-12-29-r-pesce-or-pesche-cover.jpg": "b30363ce923b3a65834e0a759546fb1da67d18afcf25d05a53a4ef2f449fbcc2",
+        "caption": "3ccbaaa68395d20c84f8b2414229fddd1aae96c596f61d418223e3f49b897f30"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-29-r-fermata-or-biglietto",
+      "lesson_id": "IBI-R1229B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-30T00:05:00Z",
+      "media": [
+        "2026-12-29-r-fermata-or-biglietto.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-29-r-fermata-or-biglietto.clean.txt",
+      "cover": "2026-12-29-r-fermata-or-biglietto-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-29",
+      "asset_hashes": {
+        "2026-12-29-r-fermata-or-biglietto.mp4": "bd3f593f0dfe7d8f232558e4c2eff4e6c820c87800bee1315f9f44a9cbd3dcfe",
+        "2026-12-29-r-fermata-or-biglietto-cover.jpg": "34dfac984b0f6d9e79d2a764752b64d5747b8933df0931661acb39ef87713e34",
+        "caption": "5053d687a4234abdfeb0700369155762f628a97119e7879da297fc4aee0387b7"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved"
     }
   ],
   "trials_paused": {

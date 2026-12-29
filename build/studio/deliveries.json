@@ -58,5 +58,17 @@
   "version": "v1",
   "sha256": "0cdda05f732375d48353218aeef9b5977380df6946cbfc396c6020018e02c370",
   "source": "gh_v1.py"
+ },
+ {
+  "production": "IBI-pesce",
+  "version": "v1",
+  "sha256": "4482502fc60c121905dde4a9ea8454be0c71fe2333912876ea1ab25aab12f864",
+  "source": "pesce_v1.py"
+ },
+ {
+  "production": "IBI-fermata",
+  "version": "v1",
+  "sha256": "bd3f593f0dfe7d8f232558e4c2eff4e6c820c87800bee1315f9f44a9cbd3dcfe",
+  "source": "fermata_v1.py"
  }
 ]
