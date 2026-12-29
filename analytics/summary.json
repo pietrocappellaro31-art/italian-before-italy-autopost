@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-28T20:48:04+00:00",
+ "generated_utc": "2026-12-29T08:16:54+00:00",
  "days": 7,
- "followers": 222,
- "followers_gained": 31,
+ "followers": 224,
+ "followers_gained": 29,
  "by_type": {
   "reel": {
-   "reach": 186.7,
-   "views": 216.4,
-   "saved": 2.0,
-   "shares": 0.3,
-   "likes": 3.6,
+   "reach": 209.5,
+   "views": 246.5,
+   "saved": 2.1,
+   "shares": 0.4,
+   "likes": 3.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.06,
-   "posts": 10
+   "score_pct": 1.11,
+   "posts": 11
   },
   "carousel": {},
   "story": {
@@ -31,18 +31,7 @@
   }
  },
  "by_type_previous": {
-  "reel": {
-   "reach": 0.0,
-   "views": 0.0,
-   "saved": 0.0,
-   "shares": 0.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 0.0,
-   "posts": 1
-  },
+  "reel": {},
   "carousel": {
    "reach": 0.0,
    "views": 0.0,
@@ -83,7 +72,7 @@
   },
   "reel 10:07": {
    "reach": 148.0,
-   "views": 172.0,
+   "views": 173.0,
    "saved": 1.0,
    "shares": 0.0,
    "likes": 2.0,
@@ -94,28 +83,28 @@
    "posts": 1
   },
   "reel 12:35": {
-   "reach": 104.5,
-   "views": 126.8,
-   "saved": 1.5,
+   "reach": 118.0,
+   "views": 143.8,
+   "saved": 2.0,
    "shares": 0.0,
    "likes": 2.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.54,
+   "score_pct": 1.8,
    "posts": 4
   },
   "reel 19:05": {
-   "reach": 325.2,
-   "views": 371.2,
-   "saved": 3.2,
+   "reach": 336.8,
+   "views": 392.6,
+   "saved": 2.8,
    "shares": 0.8,
-   "likes": 6.2,
+   "likes": 5.4,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.95,
-   "posts": 4
+   "score_pct": 0.86,
+   "posts": 5
   },
   "story 07:30": {
    "reach": 5.8,
@@ -132,41 +121,46 @@
  },
  "top_by_score": [
   {
+   "id": "2026-12-28-r-questo-autobus",
+   "title": "Is this your bus? How do you ask if it goes to the city centre? A or B? Write it in the co",
+   "score_pct": 2.65,
+   "reach": 113
+  },
+  {
    "id": "2026-12-25-r-non-dovevi",
    "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
-   "score_pct": 2.33,
-   "reach": 86
+   "score_pct": 2.3,
+   "reach": 87
   },
   {
    "id": "2026-12-25-r-questo-or-questa",
    "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
-   "score_pct": 1.72,
-   "reach": 116
-  },
-  {
-   "id": "2026-12-28-r-questo-autobus",
-   "title": "Is this your bus? How do you ask if it goes to the city centre? A or B? Write it in the co",
-   "score_pct": 1.56,
-   "reach": 64
+   "score_pct": 1.69,
+   "reach": 118
   },
   {
    "id": "2026-12-27-r-quanto-ci-vuole",
    "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
-   "score_pct": 1.55,
-   "reach": 129
+   "score_pct": 1.53,
+   "reach": 131
   },
   {
    "id": "2026-12-26-r-capello-or-cappello",
    "title": "Capello or cappello: one P is a hair, two Ps is a hat. Which do you wear? Answer in the co",
-   "score_pct": 1.22,
-   "reach": 1068
+   "score_pct": 1.21,
+   "reach": 1072
   }
  ],
  "top_by_reach": [
   {
    "id": "2026-12-26-r-capello-or-cappello",
    "title": "Capello or cappello: one P is a hair, two Ps is a hat. Which do you wear? Answer in the co",
-   "reach": 1068
+   "reach": 1072
+  },
+  {
+   "id": "2026-12-28-r-spaghetti-hard-g",
+   "title": "Spaghetti: hard G or soft G? Type 1 for hard or 2 for soft in the comments.",
+   "reach": 377
   },
   {
    "id": "2026-12-24-r-sono-pieno",
@@ -176,17 +170,12 @@
   {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
-   "reach": 139
+   "reach": 141
   },
   {
    "id": "2026-12-27-r-quanto-ci-vuole",
    "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
-   "reach": 129
-  },
-  {
-   "id": "2026-12-24-r-open-tomorrow",
-   "title": "Christmas Eve in Italy: is the shop open tomorrow? Listen and write OPEN or CLOSED in the ",
-   "reach": 117
+   "reach": 131
   }
  ],
  "bottom_by_score": [
@@ -203,21 +192,13 @@
    "reach": 0
   },
   {
-   "id": "2026-12-24-r-sono-pieno",
-   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "score_pct": 0.68,
-   "reach": 148
+   "id": "2026-12-28-r-spaghetti-hard-g",
+   "title": "Spaghetti: hard G or soft G? Type 1 for hard or 2 for soft in the comments.",
+   "score_pct": 0.53,
+   "reach": 377
   }
  ],
  "account_daily": {
-  "2026-12-22": {
-   "accounts_engaged": 0,
-   "follows_and_unfollows": null,
-   "profile_views": 28,
-   "reach": 12,
-   "total_interactions": 0,
-   "website_clicks": 1
-  },
   "2026-12-23": {
    "accounts_engaged": 1,
    "follows_and_unfollows": null,
@@ -265,6 +246,14 @@
    "reach": 595,
    "total_interactions": 23,
    "website_clicks": 1
+  },
+  "2026-12-29": {
+   "accounts_engaged": 9,
+   "follows_and_unfollows": null,
+   "profile_views": 25,
+   "reach": 515,
+   "total_interactions": 9,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
@@ -275,7 +264,7 @@
    "seconds": 0,
    "avg_watch_s": 5.0,
    "pct_watched": null,
-   "skip_rate": 67,
+   "skip_rate": 67.2,
    "reach": 117
   },
   {
@@ -285,7 +274,7 @@
    "seconds": 0,
    "avg_watch_s": 5.7,
    "pct_watched": null,
-   "skip_rate": 63.1,
+   "skip_rate": 63.4,
    "reach": 148
   },
   {
@@ -293,10 +282,10 @@
    "title": "Someone gives you a gift in Italy. What do you say? Write your answer in Italian in the co",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 3.9,
+   "avg_watch_s": 3.8,
    "pct_watched": null,
-   "skip_rate": 69.4,
-   "reach": 86
+   "skip_rate": 70.1,
+   "reach": 87
   },
   {
    "id": "2026-12-25-r-questo-or-questa",
@@ -306,7 +295,7 @@
    "avg_watch_s": 3.9,
    "pct_watched": null,
    "skip_rate": 68.1,
-   "reach": 116
+   "reach": 118
   },
   {
    "id": "2026-12-26-r-capello-or-cappello",
@@ -315,8 +304,8 @@
    "seconds": 0,
    "avg_watch_s": 5.6,
    "pct_watched": null,
-   "skip_rate": 45.5,
-   "reach": 1068
+   "skip_rate": 45.8,
+   "reach": 1072
   },
   {
    "id": "2026-12-26-r-ti-piace",
@@ -325,28 +314,38 @@
    "seconds": 0,
    "avg_watch_s": 4.5,
    "pct_watched": null,
-   "skip_rate": 66.2,
-   "reach": 139
+   "skip_rate": 65.5,
+   "reach": 141
   },
   {
    "id": "2026-12-27-r-quanto-ci-vuole",
    "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.0,
+   "avg_watch_s": 4.2,
    "pct_watched": null,
-   "skip_rate": 71.5,
-   "reach": 129
+   "skip_rate": 70.7,
+   "reach": 131
   },
   {
    "id": "2026-12-28-r-questo-autobus",
    "title": "Is this your bus? How do you ask if it goes to the city centre? A or B? Write it in the co",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 3.6,
+   "avg_watch_s": 3.8,
    "pct_watched": null,
-   "skip_rate": 69.1,
-   "reach": 64
+   "skip_rate": 70.1,
+   "reach": 113
+  },
+  {
+   "id": "2026-12-28-r-spaghetti-hard-g",
+   "title": "Spaghetti: hard G or soft G? Type 1 for hard or 2 for soft in the comments.",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 6.9,
+   "pct_watched": null,
+   "skip_rate": 34,
+   "reach": 377
   }
  ]
 }
