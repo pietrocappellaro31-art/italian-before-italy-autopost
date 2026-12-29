@@ -4379,10 +4379,13 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "attempts": 1,
       "last_attempt_utc": "2026-12-29T17:40:44+00:00",
-      "container_id": "17912371950395055"
+      "container_id": "17912371950395055",
+      "published_id": "18180669535462188",
+      "published_at_utc": "2026-12-29T17:42:13+00:00",
+      "last_error": null
     },
     {
       "id": "2026-12-29-r-fermata-or-biglietto",
