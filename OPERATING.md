@@ -14,6 +14,14 @@ Where the runbook and this file disagree on schedule or formats, this file wins.
   with a one-line why on the same card). API Stories cannot carry polls or quiz stickers; none are simulated.
 - If nothing qualifies, publish nothing for that slot. Never catch up a missed slot with extra posts.
 
+## Instagram music (owner, 30 Dec 2026)
+Build every Reel with its own music, exactly as before. `encode()` in `build/studio/ibi_studio.py` also writes `<reel>-clean.mp4` (voice
+and effects only). Queue with `python3 build/schedule.py ... --clean OUT_DIR/<reel>-clean.mp4`: it pushes that copy to the branch
+`music-free`, and at publishing Instagram's own trending track goes on it. Do not put the clean copy in `media/`. If the finished
+Reel's sound was changed after `encode()` (e.g. `fix_loud.py`), run the same step on the clean copy. If anything about the music
+fails, the finished Reel posts with its own music. Facebook and YouTube always get the finished Reel. Guide and off switch:
+`docs/instagram-music.md`.
+
 ## Quality
 - OWNER RULE 24 Dec 2026: two Reels EVERY day, each 80/100 or more, on a scale where the reference
   `reference/IBI-peperoni-v16.mp4` = 98. There is no Story-only day and no Reel below 80. The plain motion-engine look

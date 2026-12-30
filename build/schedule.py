@@ -21,6 +21,7 @@ import argparse
 import hashlib
 import json
 import pathlib
+import subprocess
 import sys
 from datetime import date, datetime, time, timezone
 from zoneinfo import ZoneInfo
@@ -39,6 +40,20 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def push_clean(manifest, name, path, branch="music-free"):
+    """Puts the music-free copy on its own branch, which holds only the copies of Reels still waiting and has no history, so
+    the repository does not grow by a second video per Reel."""
+    git = lambda *c, **k: subprocess.run(["git", *c], cwd=REPO, check=True, capture_output=True, text=True, **k).stdout.strip()
+    waiting = {p.get("video_clean") for p in manifest["posts"] if p["status"] in ("approved", "retryable_error")}
+    rows = []
+    if git("ls-remote", "origin", f"refs/heads/{branch}"):
+        git("fetch", "-q", "--depth", "1", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
+        rows = [r for r in git("ls-tree", f"refs/remotes/origin/{branch}").splitlines() if r.split("\t")[1] in waiting - {name}]
+    rows.append(f"100644 blob {git('hash-object', '-w', str(pathlib.Path(path).resolve()))}\t{name}")
+    commit = git("commit-tree", git("mktree", input="\n".join(rows) + "\n"), "-m", "Music-free copies of the waiting Reels")
+    git("push", "-q", "-f", "origin", f"{commit}:refs/heads/{branch}")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--type", required=True, choices=sorted(SLOTS_ET))
@@ -50,6 +65,7 @@ def main(argv=None):
     ap.add_argument("--media", nargs="+", required=True)
     ap.add_argument("--caption")
     ap.add_argument("--cover")
+    ap.add_argument("--clean", help="path of the music-free copy the build made (<out>-clean.mp4); see docs/instagram-music.md")
     ap.add_argument("--audio-kind", default="none")
     ap.add_argument("--requires")
     ap.add_argument("--at", help="HH:MM Eastern, overrides the format's slot (owner-approved only)")
@@ -98,6 +114,17 @@ def main(argv=None):
         cap = REPO / a.caption
         hashes["caption"] = hashlib.sha256(cap.read_text(encoding="utf-8").strip().encode()).hexdigest()
 
+    clean = None
+    if a.type == "reel":
+        if a.clean:
+            if not pathlib.Path(a.clean).is_file():
+                sys.exit(f"missing {a.clean}")
+            clean = a.media[0][:-4] + "-clean.mp4"
+            hashes[clean] = sha(pathlib.Path(a.clean))
+            push_clean(manifest, clean, a.clean)
+        else:
+            print("WARNING: no --clean file, so this Reel gets no Instagram music (docs/instagram-music.md)")
+
     entry = {
         "id": a.id, "lesson_id": a.lesson, "type": a.type, "scheduled_utc": scheduled,
         "media": a.media, "caption_file": a.caption, "cover": a.cover,
@@ -107,6 +134,8 @@ def main(argv=None):
         "cap_exempt": a.cap_exempt, "promo": a.promo, "trial": a.trial, "experiment": a.experiment, "status": "approved", "container_id": None, "published_id": None,
         "published_at_utc": None, "attempts": 0, "last_error": None,
     }
+    if clean:
+        entry["video_clean"] = clean
     manifest["posts"].append(entry)
     manifest["posts"].sort(key=lambda p: p["scheduled_utc"])
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

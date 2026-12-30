@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add analytics/insights.json analytics/report.md analytics/summary.json
+          git add analytics/insights.json analytics/report.md analytics/summary.json; [ ! -f analytics/music-log.json ] || git add analytics/music-log.json
           git diff --cached --quiet && exit 0
           git commit -m "insights $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do

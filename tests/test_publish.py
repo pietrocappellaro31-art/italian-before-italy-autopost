@@ -61,13 +61,15 @@ class FakeGraph:
 
 class Base(unittest.TestCase):
     def setUp(self):
+        self.logged = []
         self.env = mock.patch.dict(os.environ, {"IG_ACCESS_TOKEN": "dummy-token-123456", "PUBLISH_ENABLED": "true",
                                                 "IG_EXPECTED_HANDLE": "italianbeforeitaly"}, clear=False)
         self.env.start()
         os.environ.pop("IG_USER_ID", None)
         os.environ.pop("STATE_PUSH", None)
         for target, value in (("verify_public_media", lambda m, p, fetch=None: None),
-                              ("read_caption", lambda p: "caption"), ("time.sleep", lambda s: None)):
+                              ("read_caption", lambda p: "caption"), ("time.sleep", lambda s: None),
+                              ("record_music", lambda *a: self.logged.append(a[2]))):
             patcher = mock.patch(f"publish.{target}", value)
             patcher.start()
             self.addCleanup(patcher.stop)
@@ -277,6 +279,77 @@ class Publishing(Base):
 
     def test_token_redacted(self):
         self.assertNotIn("dummy-token-123456", publish.redact("error ... dummy-token-123456 ..."))
+
+
+class Music(Base):
+    """Instagram's own music on the music-free copy; the finished Reel is always the way back."""
+
+    def setUp(self):
+        super().setUp()
+        cfg = dict(publish.trending_audio.load_config(), enabled=True)
+        self.audio, self.refuse, self.match, self.made, self.pub, self.data = "ok", "", False, [], [], b"clean"
+        for target, value in (("trending_audio.load_config", lambda *a: dict(cfg)), ("trending_audio.ensure_tools", lambda: False),
+                              ("trending_audio.Engine.save_cache", lambda s: None), ("_fetch", lambda url: self.data)):
+            p = mock.patch(f"publish.{target}", value); p.start(); self.addCleanup(p.stop)
+
+    def graph(self, path, params=None, method="GET"):
+        params = params or {}
+        if path == "ig_audio":
+            if self.audio == "denied":
+                raise publish.StopRun("Graph API 403")
+            return {"data": [{"audio_id": str(i), "title": f"Dolce vita {i}", "display_artist": f"A{i}",
+                              "duration_in_ms": 90000, "is_ads_eligible": self.audio != "chart" and None} for i in range(3)]}
+        if len(path) == 1:
+            return {"audio_id": path}
+        if path.endswith("/media"):
+            self.made.append(params)
+            if "audio_configuration" in params and self.refuse == "container":
+                raise RuntimeError("Graph API 400 on media")
+            return {"id": "MUSIC" if "audio_configuration" in params else "OWN"}
+        if path.endswith("/media_publish"):
+            self.pub.append(params["creation_id"])
+            if params["creation_id"] == "MUSIC" and self.refuse == "publish":
+                raise RuntimeError("Graph API 400 on media_publish")
+            return {"id": "live"}
+        if params.get("fields") == "copyright_check_status":
+            return {"copyright_check_status": {"status": "complete", "matches_found": self.match}}
+        return FakeGraph()(path, params, method)
+
+    def go(self, **extra):
+        p = post("r", "reel", "2026-12-01T17:35:00Z", **{"video_clean": "r-clean.mp4", **extra})
+        p["asset_hashes"]["r-clean.mp4"] = hashlib.sha256(b"clean").hexdigest()
+        self.assertEqual(self.run_publish(manifest(p), self.graph), 0)
+        self.assertEqual(p["status"], "published")
+        return p
+
+    def own_file(self, **extra):
+        p = self.go(**extra)
+        self.assertEqual(self.pub[-1], "OWN")
+        self.assertTrue(self.made[-1]["video_url"].endswith("/main/media/r.mp4") and "audio_configuration" not in self.made[-1])
+        self.assertLessEqual(len(self.made), 5)
+        self.assertEqual((self.logged, "ig_music" in p), ([None], False))
+
+    def test_track_on_the_music_free_copy(self):
+        p = self.go()
+        self.assertEqual((self.pub, len(self.made)), (["MUSIC"], 1))
+        self.assertTrue(self.made[0]["video_url"].endswith("/music-free/r-clean.mp4"))
+        self.assertIn("Dolce vita", p["ig_music"])
+
+    def test_audio_api_denied(self): self.audio = "denied"; self.own_file()
+    def test_container_refused(self): self.refuse = "container"; self.own_file()
+    def test_publish_refused(self): self.refuse = "publish"; self.own_file()
+    def test_copyright_match(self): self.match = True; self.own_file()
+    def test_wrong_bytes(self): self.data = b"other"; self.own_file()
+    def test_no_copy(self): self.own_file(video_clean=None)
+
+    def test_switch(self):
+        with mock.patch.dict(os.environ, {"MUSIC_ENABLED": "false"}):
+            self.own_file()
+
+    def test_chart_song_never_under_a_promotional_caption(self):
+        self.audio = "chart"
+        with mock.patch("publish.read_caption", lambda p: "Ciao. Book an intro session with Pietro: link in bio."):
+            self.own_file()
 
 
 if __name__ == "__main__":

@@ -229,7 +229,8 @@ def env(n, a, d, k):
 
 def mix(total, voices, events, music, duck, out_wav):
     """voices: [(array, t)], events: [(array, t, gain)], music: array. Ducks music under voices and in `duck`
-    windows; two-pass loudnorm to -14 LUFS, true peak -1.5 dBTP."""
+    windows; two-pass loudnorm to -14 LUFS, true peak -1.5 dBTP. Also writes <out_wav>.nomusic.wav, the same mix without
+    the music, for the copy Instagram's own track goes on (encode() makes it; docs/instagram-music.md)."""
     n = int(total * SR)
     bed = np.zeros(n, np.float32)
     bed[:min(n, len(music))] = music[:n]
@@ -249,7 +250,11 @@ def mix(total, voices, events, music, duck, out_wav):
     fade = np.ones(n, np.float32)
     fade[:int(0.05 * SR)] = np.linspace(0, 1, int(0.05 * SR))
     fade[-int(0.25 * SR):] = np.linspace(1, 0.35, int(0.25 * SR))
-    y = (bed * 0.30 * g * fade + vo * 0.9 + fx * 0.5)
+    _master(vo * 0.9 + fx * 0.5, out_wav + ".nomusic.wav")
+    return _master(bed * 0.30 * g * fade + vo * 0.9 + fx * 0.5, out_wav)
+
+
+def _master(y, out_wav):
     y = y / (np.abs(y).max() + 1e-6) * 0.6
     raw = out_wav + ".raw.wav"
     st = np.stack([y, y], 1)
@@ -283,6 +288,10 @@ def encode(frame_fn, total, out, wav):
         p.stdin.write(np.clip(f, 0, 255).astype(np.uint8).tobytes())
     p.stdin.close()
     p.wait()
+    if os.path.exists(wav + ".nomusic.wav"):     # <out>-clean.mp4: same picture, voice and effects only
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", out, "-i", wav + ".nomusic.wav", "-map", "0:v",
+                        "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest",
+                        "-movflags", "+faststart", out[:-4] + "-clean.mp4"], check=True)
 
 
 def probe(path):

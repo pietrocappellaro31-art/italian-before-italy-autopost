@@ -22,6 +22,7 @@ and hardened per the IBI implementation contract:
 
 Modes:
     python publish.py --dryrun     validate + show what would publish; no network
+    python publish.py --music-selftest   an unpublished Reel container with an Instagram track; publishes nothing
     python publish.py --selftest   identity, quota, one carousel item container; publishes nothing
     python publish.py              publish what is due (requires PUBLISH_ENABLED=true)
 
@@ -46,9 +47,12 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import trending_audio
+
 EASTERN = ZoneInfo("America/New_York")
 HERE = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = os.path.join(HERE, "posts.json")
+MUSIC_FILES = ("analytics/music-log.json", "analytics/music-cache.json")       # music.json names them
 
 # ---------------------------------------------------------------- fixed launch rules (owner decision)
 FORMATS = ("carousel", "reel", "story")
@@ -63,7 +67,7 @@ GRACE_HOURS = 8            # GitHub cron is unreliable (sister measured gaps of 
 MAX_ATTEMPTS = 3           # then the entry is blocked and waits for a person
 
 POLL_SECONDS = 10
-POLL_ATTEMPTS = {"carousel": 30, "story": 30, "reel": 60}
+POLL_ATTEMPTS = {"carousel": 30, "story": 30, "reel": 60, "music": 25}
 HTTP_TIMEOUT = 60
 
 ALLOWED_MEDIA_HOST = "raw.githubusercontent.com"
@@ -154,7 +158,7 @@ def persist(manifest, message, path=MANIFEST):
     save_manifest(manifest, path)
     if os.environ.get("STATE_PUSH") != "1":
         return
-    cmds = [["git", "add", os.path.relpath(path, HERE)],
+    cmds = [["git", "add", os.path.relpath(path, HERE)] + [f for f in MUSIC_FILES if os.path.exists(os.path.join(HERE, f))],
             ["git", "commit", "-q", "-m", f"state: {message}"]]
     for cmd in cmds:
         subprocess.run(cmd, cwd=HERE, check=False, capture_output=True)
@@ -459,7 +463,61 @@ def read_caption(post):
 
 # ---------------------------------------------------------------- containers
 
-def create_container(ig_user_id, manifest, post):
+# ---------------------------------------------------------------- Instagram music (owner, 30 Dec 2026)
+# A trending track from Instagram's own library goes on `video_clean`, the same picture with voice and effects only.
+# Any trouble, and the usual file is published as before; two tracks never play together. docs: docs/instagram-music.md
+def clean_url(manifest, name):
+    """Music-free copies live on the branch `music-free` (build/schedule.py --clean), finished Reels in media/ on main."""
+    base = manifest["media_base"]
+    return media_url(manifest, name) if not name.endswith("-clean.mp4") else base.replace("/main/media/", "/music-free/") + urllib.parse.quote(name)
+
+
+def music_engine(ig_user_id):
+    return trending_audio.Engine(call_graph, ig_user_id, fatal=lambda e: isinstance(e, StopRun), log=log, root=HERE)
+
+
+def with_music(ig_user_id, manifest, post, fetch=None):
+    """A finished, unpublished container with an Instagram track, or None. Never raises."""
+    if post["type"] != "reel" or not post.get("video_clean"):
+        return None
+    try:
+        engine = music_engine(ig_user_id)
+        if not trending_audio.switched_on(engine.cfg):
+            log("  music: switched off")
+            return None
+        name = post["video_clean"]
+        if sha256((fetch or _fetch)(clean_url(manifest, name))) != post["asset_hashes"].get(name):
+            log("  music: the music-free copy does not match its approved hash; not used")
+            return None
+        got, _ = trending_audio.attach(
+            engine, dict(id=post["id"], text=read_caption(post), profile=post.get("audio_profile"),
+                         seconds=post.get("seconds"), voice_lufs=-14, commercial=post.get("commercial")),
+            lambda audio: create_container(ig_user_id, manifest, post, audio),
+            lambda cid: wait_until_finished(cid, "music"))
+        return got
+    except Exception as error:
+        log(f"  music: not used ({type(error).__name__}: {str(error)[:200]})")
+        return None
+
+
+def record_music(ig_user_id, post, music):
+    """One line per published Reel in the music log. Best effort."""
+    if post["type"] != "reel":
+        return
+    try:
+        music = music or {}
+        music_engine(ig_user_id).record(post["id"], post["published_id"], os.environ.get("IG_EXPECTED_HANDLE", "italianbeforeitaly"),
+                                        music.get("track"), None if music else "own music",
+                                        music.get("copyright_check"), {"trial": True} if post.get("trial") else None)
+    except Exception as error:
+        warn(f"music log skipped: {str(error)[:200]}")
+
+
+def publish_container(ig_user_id, container_id):
+    return call_graph(f"{ig_user_id}/media_publish", {"creation_id": container_id}, "POST")
+
+
+def create_container(ig_user_id, manifest, post, audio=None):
     kind = post["type"]
     if kind == "story":
         return call_graph(f"{ig_user_id}/media",
@@ -477,7 +535,10 @@ def create_container(ig_user_id, manifest, post):
             params["is_ai_generated"] = "true"
         return call_graph(f"{ig_user_id}/media", params, "POST")["id"]
     # reel: sister measured video_url as reliable (resumable refused some 40 s+ files, 16 Nov 2026)
-    params = {"media_type": "REELS", "video_url": media_url(manifest, post["media"][0]), "caption": caption}
+    params = {"media_type": "REELS", "video_url": clean_url(manifest, post["video_clean"]) if audio else media_url(manifest, post["media"][0]),
+              "caption": caption}
+    if audio:
+        params["audio_configuration"] = audio
     if post.get("trial"):
         params["trial_params"] = json.dumps(TRIAL_PARAMS)
     else:
@@ -493,19 +554,35 @@ def publish_post(ig_user_id, manifest, post, persist_fn):
     """Run one post through the state machine. Every state change is persisted before the next API call."""
     post["attempts"] = post.get("attempts", 0) + 1
     post["last_attempt_utc"] = now_iso()
-    post["container_id"] = create_container(ig_user_id, manifest, post)
+    music = with_music(ig_user_id, manifest, post)
+    post["container_id"] = music["container_id"] if music else create_container(ig_user_id, manifest, post)
     post["status"] = "container_created"
     persist_fn(f"{post['id']} container_created")
-
-    wait_until_finished(post["container_id"], post["type"])
+    if not music:
+        wait_until_finished(post["container_id"], post["type"])
     post["status"] = "publish_pending"
     persist_fn(f"{post['id']} publish_pending")      # durable BEFORE media_publish
-
-    result = call_graph(f"{ig_user_id}/media_publish", {"creation_id": post["container_id"]}, "POST")
+    try:
+        result = publish_container(ig_user_id, post["container_id"])
+    except RuntimeError as error:
+        # A clear refusal (400) of the version with music, and Meta still shows it unpublished: use our own file instead.
+        if not music or "Graph API 400" not in str(error):
+            raise
+        time.sleep(20)
+        if container_status(post["container_id"]) != "FINISHED":
+            raise
+        log(f"  music: publishing refused, using our own file ({str(error)[:200]})")
+        music, post["container_id"] = None, create_container(ig_user_id, manifest, post)
+        wait_until_finished(post["container_id"], "reel")
+        persist_fn(f"{post['id']} publish_pending without Instagram music")
+        result = publish_container(ig_user_id, post["container_id"])
     post["published_id"] = result["id"]
     post["published_at_utc"] = now_iso()
     post["status"] = "published"
     post["last_error"] = None
+    if music:
+        post["ig_music"] = f"{music['track']['title']} - {music['track']['artist']}"
+    record_music(ig_user_id, post, music)
     persist_fn(f"{post['id']} published")
     log(f"  published {post['id']} ({post['type']})")
 
@@ -681,6 +758,30 @@ def run_day(until_et="13:20", poll=60):
         time.sleep(poll)
 
 
+def run_music_selftest(manifest, wanted=None):
+    """The real path up to the last step: identity, track choice, a finished container with music. Never publishes."""
+    ready = [p for p in manifest["posts"] if p["type"] == "reel" and (p["id"] == wanted if wanted else p["status"] == "approved")]
+    post = next((p for p in ready if p.get("video_clean")), ready[0] if ready else None)
+    if post and not post.get("video_clean"):     # only to test the API: nothing here is ever published
+        post = dict(post, video_clean=post["media"][0])
+        log("No music-free copy is queued; testing with the finished file instead.")
+    if not post:
+        warn("MUSIC SELFTEST FAILED: no Reel is queued")
+        return 1
+    os.environ["MUSIC_ENABLED"] = "true"         # this process only: the test runs while the switch is still off
+    log(f"Testing {post['id']}")
+    try:
+        music = with_music(resolve_identity(), manifest, post)
+    except (StopRun, RuntimeError, TimeoutError) as error:
+        warn(f"MUSIC SELFTEST FAILED: {error}")
+        return 1
+    if not music:
+        warn("MUSIC SELFTEST FAILED: see the lines above")
+        return 1
+    log("MUSIC SELFTEST PASS: a Reel with an Instagram track is ready. Nothing was published.")
+    return 0
+
+
 def main(argv):
     now = datetime.now(timezone.utc)
     manifest = load_manifest()
@@ -694,12 +795,15 @@ def main(argv):
         return run_day(os.environ.get("DAY_UNTIL_ET", "13:20"))
     if "--dryrun" in argv:
         return run_dryrun(manifest, now)
-    if "--selftest" not in argv and not publishing_enabled(manifest):
+    if "--selftest" not in argv and "--music-selftest" not in argv and not publishing_enabled(manifest):
         log("Publishing is paused. Nothing touched.")
         return 0                      # paused scheduled runs stay green and never need the token
     if not os.environ.get("IG_ACCESS_TOKEN"):
         warn("IG_ACCESS_TOKEN is not set")
         return 1
+    if "--music-selftest" in argv:
+        extra = [x for x in argv if not x.startswith("--") and x]
+        return run_music_selftest(manifest, extra[0] if extra else None)
     if "--selftest" in argv:
         return run_selftest(manifest)
     return run_publish(manifest, now)

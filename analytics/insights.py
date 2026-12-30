@@ -122,6 +122,11 @@ def main(argv):
         publish.warn(f"STOP: {error}")
         return 1
     OUT.write_text(json.dumps(store, indent=1, sort_keys=True) + "\n")
+    try:                                         # the same figures beside each Reel's song in analytics/music-log.json
+        publish.trending_audio.Engine(None, "", root=publish.HERE).update_metrics(
+            [dict(p["metrics"], id=p["media_id"]) for p in store["posts"].values() if isinstance(p.get("metrics"), dict)])
+    except Exception as error:
+        print(f"music log not updated: {str(error)[:120]}")
     print(f"insights: account {store['account']}, {len(due)} posts refreshed, {len(store['posts'])} stored")
     return 0
 

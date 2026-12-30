@@ -24,7 +24,8 @@ SECRET_PATTERNS = [
 ]
 ALLOWED_TOP = {"README.md", ".gitignore", "publish.py", "posts.json", "requirements.txt", ".github", ".devcontainer",
                "build", "tests", "media", "docs", "skills", "analytics", "crosspost.json",
-               "OPERATING.md", "reference"}  # owner constitution 23 Dec 2026: OPERATING.md + reference/ final Reel
+               "OPERATING.md", "reference",
+               "trending_audio.py", "music.json"}  # owner constitution 23 Dec 2026: OPERATING.md + reference/ final Reel
 MEDIA_EXT = {".jpg", ".jpeg", ".mp4"}
 MAX_MEDIA_BYTES = 100 * 1024 * 1024
 
