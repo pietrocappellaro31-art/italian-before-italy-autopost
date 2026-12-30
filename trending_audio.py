@@ -28,9 +28,10 @@ import shutil
 import subprocess
 import sys
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.2"
+VERSION = "1.3"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 DEFAULTS = {
@@ -53,6 +54,8 @@ DEFAULTS = {
     "likes": {},                     # how well each kind of artist suits the channel, 0 to 1
     "trend_pages": 2,                # Meta gives 25 tracks a page
     "min_score": 45,                 # a trending track under this waits behind the licensed music that does fit
+    "favourites": [],                # songs the owner asked for: {"title", "artist" (optional), "search" (optional)}
+    "favourites_hours": 72,          # how often Instagram's licensed library is searched for them
     "blocked_words": [],
     "promo_words": [],               # a caption with one of these sells something: no song Meta marks "not ads eligible"
     "blocked_artists": [],
@@ -365,6 +368,34 @@ class Engine:
             self.say(f"  music: list not available ({e})")
         return list(pool.values())
 
+    def favourites(self):
+        """The owner's own songs, where Instagram's licensed music has them. Copies uploaded by other users as "original
+        sounds" are never used: whoever uploaded them does not own the song, and Instagram can mute the Reel."""
+        wanted = self.cfg["favourites"]
+        if not wanted:
+            return []
+        plain = lambda x: re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()).strip()
+        key = json.dumps(wanted, sort_keys=True)
+        hit = self.cache.get("favourites") or {}
+        if hit.get("for") == key and self.now - datetime.fromisoformat(hit["at"]) < timedelta(hours=self.cfg["favourites_hours"]):
+            return [dict(t) for t in hit["tracks"]]
+        found, complete = [], True
+        for w in wanted:
+            try:
+                items = self.fetch("music", w.get("search") or f"{w['title']} {w.get('artist', '')}".strip())
+            except Exception as error:
+                if self.fatal(error):
+                    raise
+                complete = False
+                continue
+            title, artist = plain(w["title"]), plain(w.get("artist", ""))
+            found += [t for t in items if (plain(t["title"]) + " ").startswith(title + " ") and artist in plain(t["artist"])
+                      and t["audio_id"] not in [f["audio_id"] for f in found]]
+        self.say(f"  music: {len(found)} of the owner's {len(wanted)} songs found in Instagram's licensed library")
+        if complete:
+            self.cache["favourites"] = {"for": key, "at": self.now.isoformat(timespec="seconds"), "tracks": found}
+        return [dict(t) for t in found]
+
     # -------------------------------------------------------- eligibility
     def refusal(self, t, post, profile, seconds):
         """Why a track may not be used, or None."""
@@ -540,6 +571,15 @@ class Engine:
                 dropped[why] = dropped.get(why, 0) + 1
             else:
                 pool.append(t)
+        chosen = []                              # the owner's songs take every other Reel, trending songs the rest
+        for t in self.favourites():
+            if not self.refusal(t, post, profile, post.get("seconds")):
+                known = next((p for p in pool if p["audio_id"] == t["audio_id"]), None)
+                if not known:
+                    pool.append(dict(t, trending=False, query=None))
+                    known = pool[-1]
+                known["favourite"] = True
+                chosen.append(known)
         self.say(f"  music: {len(pool)} eligible tracks; left out: {dropped or 'none'}")
         for t in pool:
             t["metrics"] = self.metrics(t, text)
@@ -549,7 +589,7 @@ class Engine:
         groups = [[t for t in pool if t["trending"]][:cfg["listen_to"]],
                   [t for t in pool if t["type"] == "original_sound"][:2],
                   [t for t in pool if not t["trending"] and t["type"] == "music"][:3]]
-        for t in sum(groups, []):
+        for t in sum(groups, []) + [t for t in chosen if not any(t is x for g in groups for x in g)]:
             f = None
             if can_listen:
                 try:
@@ -570,6 +610,10 @@ class Engine:
         trending = fits if fits or not (sounds or licensed) else []
         order = trending[:2] + sounds[:1] + licensed[:1]
         order += [t for t in trending[2:] + licensed[1:] if t not in order]
+        last = [r for r in self.log["reels"] if r.get("music")][-1:]
+        if chosen and not (last and last[0].get("favourite")):
+            turn = sorted(chosen, key=lambda t: -t["score"])[:2]
+            order = turn + [t for t in order if not any(t is x for x in turn)]
         order = order[:cfg["candidates"]]
         for t in order:
             shown = {k: (None if v is None else round(v, 2)) for k, v in t["metrics"].items()}
@@ -600,7 +644,7 @@ class Engine:
         if track:
             row.update(title=track["title"], artist=track["artist"], audio_id=track["audio_id"], audio_type=track["type"],
                        trend_rank=track.get("trend_rank"), trend_of=track.get("trend_of"), search=track.get("query"),
-                       volume=track["volume"], profile=track.get("profile"), score=track["score"],
+                       favourite=bool(track.get("favourite")), volume=track["volume"], profile=track.get("profile"), score=track["score"],
                        score_parts={k: (None if v is None else round(v, 2)) for k, v in track["metrics"].items()},
                        sound=track.get("features"))
         if reason:
