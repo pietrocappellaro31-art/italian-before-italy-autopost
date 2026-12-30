@@ -31,7 +31,7 @@ import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.3"
+VERSION = "1.4"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 DEFAULTS = {
@@ -370,7 +370,8 @@ class Engine:
 
     def favourites(self):
         """The owner's own songs, where Instagram's licensed music has them. Copies uploaded by other users as "original
-        sounds" are never used: whoever uploaded them does not own the song, and Instagram can mute the Reel."""
+        sounds" are never used: whoever uploaded them does not own the song, and Instagram can mute the Reel. The one
+        exception is an entry with "account": the artist's own Instagram account, which the owner has approved."""
         wanted = self.cfg["favourites"]
         if not wanted:
             return []
@@ -382,16 +383,20 @@ class Engine:
         found, complete = [], True
         for w in wanted:
             try:
-                items = self.fetch("music", w.get("search") or f"{w['title']} {w.get('artist', '')}".strip())
+                items = self.fetch("original_sound" if w.get("account") else "music", w.get("search") or f"{w['title']} {w.get('artist', '')}".strip())
             except Exception as error:
                 if self.fatal(error):
                     raise
                 complete = False
                 continue
             title, artist = plain(w["title"]), plain(w.get("artist", ""))
+            if w.get("account"):                 # the longest cut of it, and only from exactly that account
+                own = [t for t in items if t["artist"].lower() == w["account"].lower() and (plain(t["title"]) + " ").startswith(title + " ")]
+                found += [dict(t, approved=True) for t in sorted(own, key=lambda t: -t["duration_ms"])[:1]]
+                continue
             found += [t for t in items if (plain(t["title"]) + " ").startswith(title + " ") and artist in plain(t["artist"])
                       and t["audio_id"] not in [f["audio_id"] for f in found]]
-        self.say(f"  music: {len(found)} of the owner's {len(wanted)} songs found in Instagram's licensed library")
+        self.say(f"  music: {len(found)} of the owner's {len(wanted)} songs available from Instagram")
         if complete:
             self.cache["favourites"] = {"for": key, "at": self.now.isoformat(timespec="seconds"), "tracks": found}
         return [dict(t) for t in found]
@@ -420,11 +425,11 @@ class Engine:
             return "not cleared for a promotional caption"
         if seconds and t["duration_ms"] and t["duration_ms"] < seconds * 1000:
             return "shorter than the Reel"
-        if t["type"] == "original_sound" and re.match(r"(original|audio|sonido|son|som)\s*(original\w*|audio|sound)\b", t["title"].strip().lower()):
+        if t["type"] == "original_sound" and not t.get("approved") and re.match(r"(original|audio|sonido|son|som)\s*(original\w*|audio|sound)\b", t["title"].strip().lower()):
             return "unnamed original sound"
-        if t["type"] == "original_sound" and re.search(r"\b(remix|mashup|sped up|speed up|slowed|reverb|bootleg|cover|edit|instrumental of)\b", name):
+        if t["type"] == "original_sound" and not t.get("approved") and re.search(r"\b(remix|mashup|sped up|speed up|slowed|reverb|bootleg|cover|edit|instrumental of)\b", name):
             return "an edit of someone else's song"
-        if t["type"] == "original_sound" and profile in ("voiceover", "dialogue", "tutorial") and not any(w in name for w in MUSICAL):
+        if t["type"] == "original_sound" and not t.get("approved") and profile in ("voiceover", "dialogue", "tutorial") and not any(w in name for w in MUSICAL):
             return "may contain speech, which would fight the narration"
         used = self.uses(t["audio_id"])
         if used and (self.now - used[-1]).total_seconds() < cfg["repeat_days"] * 86400 and (self.track_ratio(t) or 0) < 1.3:
