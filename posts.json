@@ -4470,10 +4470,13 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "attempts": 1,
       "last_attempt_utc": "2026-12-30T17:40:34+00:00",
-      "container_id": "17912579589395055"
+      "container_id": "17912579589395055",
+      "published_id": "18124131605071068",
+      "published_at_utc": "2026-12-30T17:41:14+00:00",
+      "last_error": null
     },
     {
       "id": "2026-12-30-r-buon-anno-double-n",
