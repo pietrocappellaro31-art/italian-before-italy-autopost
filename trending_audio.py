@@ -30,7 +30,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.1"
+VERSION = "1.2"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 DEFAULTS = {
@@ -391,6 +391,8 @@ class Engine:
             return "shorter than the Reel"
         if t["type"] == "original_sound" and re.match(r"(original|audio|sonido|son|som)\s*(original\w*|audio|sound)\b", t["title"].strip().lower()):
             return "unnamed original sound"
+        if t["type"] == "original_sound" and re.search(r"\b(remix|mashup|sped up|speed up|slowed|reverb|bootleg|cover|edit|instrumental of)\b", name):
+            return "an edit of someone else's song"
         if t["type"] == "original_sound" and profile in ("voiceover", "dialogue", "tutorial") and not any(w in name for w in MUSICAL):
             return "may contain speech, which would fight the narration"
         used = self.uses(t["audio_id"])

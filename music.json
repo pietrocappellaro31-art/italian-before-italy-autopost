@@ -1,6 +1,6 @@
 {
  "_about": "Instagram music for @italianbeforeitaly. enabled=false: every Reel posts with its own music, as before. Everything not set here comes from DEFAULTS and the 'italian' preset in trending_audio.py. Guide: docs/instagram-music.md",
- "enabled": false,
+ "enabled": true,
  "category": "italian",
  "languages": ["en", "it"],
  "default_profile": "voiceover",
