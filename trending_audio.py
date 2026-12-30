@@ -31,7 +31,7 @@ import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.4"
+VERSION = "1.5"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 DEFAULTS = {
@@ -44,6 +44,7 @@ DEFAULTS = {
     # music volume, 1 to 100 (Meta's scale). The exact figure inside the range comes from the track's measured loudness.
     "volumes": {"voiceover": [8, 15], "dialogue": [8, 15], "tutorial": [5, 12], "text": [30, 60], "cinematic": [40, 80]},
     "voice_gap_db": 14,              # how far under the narration the music should sit
+    "usual_lufs": {"cinematic": -17, "soft": -11, "classic": -12, "other": -9},   # our estimate, for songs without a preview to measure
     "video_volume": 100,
     "search_terms": [],
     "affinity": [],                  # words in a title that suit this channel
@@ -542,14 +543,16 @@ class Engine:
         self.cache["features"][t["audio_id"]] = f
         return f
 
-    def volume(self, profile, features, voice_lufs):
+    def volume(self, profile, features, voice_lufs, kind=None, louder=0):
         """Inside the profile's range: loud masters get less, quiet ones more. Meta documents a 1 to 100 scale and not its
-        curve; it is read as linear amplitude here."""
+        curve; it is read as linear amplitude here. A song nobody can measure is taken at the usual loudness of its kind: a film
+        score is mastered far quieter than a pop song, so the same figure would leave it unheard (owner, 30 Dec 2026)."""
         lo, hi = self.cfg["volumes"].get(profile) or self.cfg["volumes"]["voiceover"]
-        if not features:
+        if not features and profile not in ("voiceover", "dialogue", "tutorial"):
             return round((lo + hi) / 2)
-        gap = self.cfg["voice_gap_db"] if profile in ("voiceover", "dialogue", "tutorial") else 4
-        want = 100 * 10 ** (((voice_lufs if voice_lufs is not None else -14) - gap - features["lufs"]) / 20)
+        loud = features["lufs"] if features else self.cfg["usual_lufs"].get(kind, self.cfg["usual_lufs"]["other"])
+        gap = (self.cfg["voice_gap_db"] if profile in ("voiceover", "dialogue", "tutorial") else 4) - louder
+        want = 100 * 10 ** (((voice_lufs if voice_lufs is not None else -14) - gap - loud) / 20)
         return int(min(hi, max(lo, round(want))))
 
     def choose(self, post):
@@ -606,7 +609,7 @@ class Engine:
             t["features"] = f
             t["metrics"] = self.metrics(t, text, f)
             t["score"] = self.score(t["metrics"])
-            t["volume"] = self.volume(profile, f, post.get("voice_lufs"))
+            t["volume"] = self.volume(profile, f, post.get("voice_lufs"), self.kind(t["artist"]), post.get("louder_db") or 0)
             t["profile"] = profile
         for g in groups:
             g.sort(key=lambda t: -t["score"])

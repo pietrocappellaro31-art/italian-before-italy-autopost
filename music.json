@@ -4,7 +4,7 @@
  "category": "italian",
  "languages": ["en", "it"],
  "default_profile": "voiceover",
- "volumes": {"voiceover": [13, 18]},
+ "volumes": {"voiceover": [13, 40]},
  "voice_gap_db": 12,
  "promo_words": ["book an intro session", "book a session", "link in bio"],
  "blocked_words": ["patria"],
