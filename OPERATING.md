@@ -15,35 +15,31 @@ Where the runbook and this file disagree on schedule or formats, this file wins.
 - If nothing qualifies, publish nothing for that slot. Never catch up a missed slot with extra posts.
 
 ## Instagram music (owner, 30 Dec 2026)
-Build every Reel with its own music, exactly as before. `encode()` in `build/studio/ibi_studio.py` also writes `<reel>-clean.mp4` (voice
-and effects only). Queue with `python3 build/schedule.py ... --clean OUT_DIR/<reel>-clean.mp4`: it pushes that copy to the branch
+Build every Reel with its own music. `build/story/story.py all` also writes `reel-clean.mp4` (voice and effects only); so does `encode()` in
+the older `build/studio/ibi_studio.py`. Queue with `python3 build/schedule.py ... --clean WORK_DIR/reel-clean.mp4`: it pushes that copy to the branch
 `music-free`, and at publishing Instagram's own trending track goes on it. Do not put the clean copy in `media/`. If the finished
 Reel's sound was changed after `encode()` (e.g. `fix_loud.py`), run the same step on the clean copy. If anything about the music
 fails, the finished Reel posts with its own music. Facebook and YouTube always get the finished Reel. Guide and off switch:
 `docs/instagram-music.md`.
 
 ## Quality
-- OWNER RULE 24 Dec 2026: two Reels EVERY day, each 80/100 or more, on a scale where the reference
-  `reference/IBI-peperoni-v16.mp4` = 98. There is no Story-only day and no Reel below 80. The plain motion-engine look
-  (cream background, small answer cards, empty lower half) scores about 65 and is never published.
-  Every Reel is hand-built with the studio kit in `build/studio/` (worked examples: `peperoni_v16.py` with
-  `peperoni_art.py`; `natale_v3.py` with `xmas_art.py`, about 86; `negozio_v1.py` with `shop_art.py`, about 83):
-  one illustrated hero object and one transformation, action in the first half second, Pietro's clips for the
-  Italian, big readable type, pronunciation, meaning, the travel-buddy ending, a seamless loop.
-- Reels interface (safe zones, 1080x1920): keep all text between y 270 and y 1250 and 65 px from each side; art may
-  reach y 1500; nothing important right of x 950 between y 1000 and 1500 (like/comment/share rail). Check every key
-  frame with `build/studio/safe_zone.py`. Do not shrink the hero to fit: re-lay the frame so it stays large.
-- Cover: its own designed image (a question headline plus the hero), everything essential inside the centred 1:1
-  square, so it also survives the 3:4 grid crop.
-- Target 90+/100, minimum 80/100 on the reel rubric (hook 12, educational usefulness 15, linguistic accuracy 15,
-  artwork 12, animation 12, voice and sound 10, typography 8, efficiency 6, shareability 7, technical 3), scored
-  conservatively on the rendered media. Covers: curiosity 20, thumbnail readability 20, artwork 15, colour and
-  composition 15, grid fit 15, brand 10, follow potential 5; same thresholds.
+- OWNER RULE 30 Dec 2026 ("Amazing. Make this the standard"): both daily Reels are **Fox stories**, bright cartoon stories told by a
+  sly fox who confesses the trick she plays on tourists and lets slip the Italian line that beats her. Reference:
+  `reference/IBI-fox-v2.mp4` = **98**. Everything about the format, the kit, the safe zones and the scoring is in
+  **`build/story/README.md`**; read it before building. Worked example: `build/story/episodes/01-overcharge/`.
+- This replaces the ivory-paper studio look (Peperoni V16, `build/studio/`) and the motion engine. The studio kit stays only as the emergency
+  fallback: if a Fox story cannot be finished at 80 in time, a studio Reel at 80 or more fills the slot. The plain motion-engine look
+  (about 65) is never published.
+- OWNER RULE 24 Dec 2026, still in force: two Reels EVERY day, each 80/100 or more. No Story-only day, no Reel below 80.
+- Length 25 to 36 s. Original drawings only; the videos that inspired the format belong to others, so never copy their characters or lines.
+- Cover: its own designed image (a two to four word question plus the Fox), everything essential inside the centred 1:1
+  square, so it also survives the 3:4 grid crop. Covers are scored on curiosity 20, thumbnail readability 20, artwork 15, colour and
+  composition 15, grid fit 15, brand 10, follow potential 5; minimum 80.
+- Target 90+/100, minimum 80/100 on the rubric in `build/story/README.md`, scored conservatively on the rendered media.
 - Hard gates regardless of score: incorrect Italian or translation, pronunciation errors, misleading cultural
   claims, unauthorised voice, unreadable or cropped essentials, corrupted media, missing audio, unlicensed assets,
   placeholders, wrong dimensions, misleading cover, duplicate publication, wrong account.
-- Creative reference: `reference/IBI-peperoni-v16.mp4` (source in `build/studio/`, delivery ledger
-  `build/studio/deliveries.json`).
+- Creative reference: `reference/IBI-fox-v2.mp4` (source in `build/story/`). Before 30 Dec 2026: `reference/IBI-peperoni-v16.mp4`.
 
 ## Voices (both, never a third)
 - Voice A: Pietro's own approved recordings only (`audio/clips` in the private repo, exact text in

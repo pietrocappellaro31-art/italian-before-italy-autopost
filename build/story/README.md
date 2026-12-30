@@ -1,0 +1,86 @@
+# Fox stories: the house format for every Reel
+
+Owner decision, 30 Dec 2026, on `reference/IBI-fox-v2.mp4`: "Amazing. Make this the standard". It replaces the ivory-paper
+studio look (`build/studio/`, Peperoni V16) and the motion engine for both daily Reels. The reference scores **98**; every Reel must
+score at least 80 next to it. Worked example: `episodes/01-overcharge/` (`episode.json` = words, voices, sound; `shots.js` = pictures).
+
+## The format
+A bright cartoon told by **the Fox**, a charming villain ("furbo come una volpe") who confesses the trick she plays on you, then lets
+slip the Italian line that beats her.
+
+1. **Hook, 0 to 2.5 s.** "If I wanted to [something that hurts you] in Italy, I wouldn't [the obvious way]." The whole hook is readable on
+   the very first frame, words light up as she speaks, and the trick is already happening in the picture.
+2. **"TOO OBVIOUS."** The obvious way gets crossed out, music stops for a beat.
+3. **"I'd just..."** The tiny real thing: a question, a letter, a nod.
+4. **The trap.** Pietro's clip is the thing you didn't catch. You react wrongly, the meter climbs, there is a visual joke in every shot.
+5. **The confession.** Why it worked: the fact worth learning.
+6. **"HOW TO BEAT ME."** One or two of Pietro's lines, big, with the English. The Fox panics, you win, the meter drops.
+7. **Ending.** The lines to save on cards, the follow button, "Follow Italian Before Italy, for the lines I hope you never learn."
+   and the credit "Italian: Pietro, a native speaker. English: AI voice."
+
+Numbers: 25 to 36 s, 11 to 15 shots, a cut every 2 to 3 s, a new saturated background colour at every place, 1 to 4 clips from Pietro.
+Vary the hook so two Reels never open alike: "If I wanted to...", "Three ways I...", "The word I love hearing from tourists", "I only need to
+steal one letter". The Fox is the constant, the sentence is not. The two Reels of a day differ in place, trick, colours and tempo.
+
+### Sound contrasts are the best subjects
+Our own numbers say one-letter contrasts win (capello or cappello: reach 1067). They fit the Fox perfectly: she steals or
+adds a letter, and the picture changes (a hat becomes a hair). The meter can be "YOUR ITALIAN" or "LETTERS STOLEN". Let the viewer hear the clip and
+guess before the answer.
+
+### Truth and taste
+- Only the Fox is sly. Baristas, waiters, clerks and all Italians are honest and kind. Never "Italians always/never", never a scam presented as
+  common, never a price or statistic we cannot support. Write "can", not "will". The hook must be paid off by the story.
+- The Fox teaches tricks of *language*, never real crime technique. No danger, no weapons, no drugs, no romance, no politics.
+- The example videos that inspired the format belong to someone else: never copy their characters, drawings, lines or music.
+- Spoken Italian is only Pietro's recordings, exact manifest text on screen, no splicing. The Fox (Kokoro `af_heart`) speaks English
+  only; `build/voice.py` refuses Italian words. The Fox never mouths Pietro's Italian; the figure who speaks does.
+- Italian painted in the scene (LISTINO, IL CONTO) must be correct too.
+
+## Safe zones (1080x1920)
+Text y 270 to 1250, except the caption line (y 1345) and the handle or credit (y 1436 to 1455), all at least 65 px from the sides. Nothing important right of
+x 950 between y 1000 and 1500. Meter y 262 to 312. Bubbles are centred near y 470 to 480, so keep faces below about y 640: lower the camera or the figures, do not shrink them.
+Cover: everything that matters inside y 420 to 1500, a question of two to four words plus the Fox.
+
+## Build
+```
+bash build/setup_voice.sh && source ~/voice-tools/env.sh
+C=<private repo>/audio/clips ; E=build/story/episodes/<date>-<slug> ; W=/tmp/<slug>      # W stays outside the repo
+python3 build/story/story.py audio  $E $C $W          # prints the start and end of each line: write the shots against these
+python3 build/story/story.py stills $E $C $W 0,1.5,3,5,7.5,10,13,16,19,22   # look, fix, repeat; at least one per shot
+python3 build/story/story.py all    $E $C $W          # 2 to 3 minutes: reel.mp4, reel-clean.mp4, cover.jpg, sheet.jpg, cover-1x1.jpg
+```
+Run one `all` at a time. Then read `sheet.jpg`, the cover, `cover-1x1.jpg` and full-size stills of the hook, each Pietro line and the ending.
+
+## episode.json
+`title`, `lesson_groups`, `narration` {n1..}, `clips` {c1: clip id}, `order` [[key, silence before it in seconds]] (first at most 0.2; leave about
+0.95 after the "too obvious" line, 0.6 after a clip people should repeat), `tail` 1.5,
+`music` {`bpm` 108 to 124, `semitones` -4 to 4, `drums_from`, `stops` [[from, to]]}: change bpm and semitones every episode;
+`sfx` [[name, time, gain]], names: boom whoosh pop tick ding coin kaching rewind swoop_up swoop_down lock_click chime reveal.
+Times are `n2`, `n2+0.3`, `n2.end-0.1` or seconds. Put a whoosh 0.26 s before each sliding cut. If the narrator lacks a word, rephrase.
+
+## shots.js
+Plain functions `s1(t)...` that draw one frame at second `t`, plus `cover()` and `episode()`. Always time things with
+`e('n3')` / `z('n3')` (start / end of a line), never with fixed seconds. `episode()` returns:
+`shots` [[start, fn, transition]] (transitions: tail = the Fox's tail sweeps the screen, l and u = whip pans, zoom, iris, cut),
+`caps` {n2: "words with *highlights"} (do not caption the hook when it is drawn as a headline), `capOpt`, `meter`, `blur`, `handleUntil`, `cover`.
+
+From `kit.js`: `cam(x,y,scale,fn)` camera, `bg(...colors)`, `beam`, `halo`, `rays`, `bokeh`, `floor`, `roofs`, `bulbs`; figures `fox(t,o)`,
+`you(t,o)` (the tourist), `bar_`, `ext(t,i,o,dark,light)` passers-by, all built on `fig`, with feet at x,y, scale s, hands `lh`/`rh`
+relative to the feet, `sit`, `walk`, `flip`, `tilt`, `rot`, `hat`, `camera`, `shades`, `halo`, `hold(leftHand,rightHand)` and face
+`f:{wide,happy,sad,ang,open,sweat,lx,ly,m,brow}`; `bubble(t,{it,en,a,b,out,x,y,tx,ty,size})`, `tag`, `stat`, `cross`, `coin`, `bigcup`, `steam`, `timed`, `T`; easing `io eo ei pop seg lerp wob`;
+`mouth('c1',t)` for lip sync. Places in `sets.js`: `piazzaTeal`, `barSet` with `counter` and `barista`, `terrace`, `table`, `chair`.
+**Add at least one new place or prop per episode to `sets.js`** (station platform, hotel desk, market stall, pharmacy, taxi, pizzeria, wardrobe...), so
+the world grows and episodes stop sharing backgrounds. Never change what an existing function draws in a way that breaks earlier episodes.
+
+## Score (reference = 98)
+Hook 15 (would a stranger stop at frame 0 with the sound off?), story and joke 15, usefulness 15, Italian accuracy 15, drawing and colour 12, movement and pace 12,
+voice and sound 6, readability 5, share and save 5. Common reasons to fail: a story without a turn, the same background twice, figures standing still, a
+bubble over a face, empty lower half, a hook that is a statement about language ("Here's how to say...").
+
+## Ideas matched to the calendar (check clips and facts before using)
+- Capello / cappello, nono / nonno, sono / sonno: "If I wanted to ruin your Italian, I'd steal one letter."
+- Toasts: "If I wanted you to stay a tourist at midnight, I'd let you say nothing."
+- "Non ho capito": "The most dangerous word for me is not a swear word."
+- Station: "If I wanted you to miss your train, I wouldn't hide the station. I'd hide one word."
+- Weather and cold: "Fa freddo or ho freddo? I love when you mix them up."
+- Hotel, pizzeria, taxi, pharmacy, market: one question the tourist nods at, one line that fixes it.
