@@ -7,7 +7,7 @@ Every automatic Reel carries a relevant, trending track from Instagram's own lib
    `music-free`, which holds only waiting Reels, and records its hash.
 2. At the slot `publish.py` asks `trending_audio.py` for up to 4 tracks: Meta's trending list, two searches from the channel's taste,
    original sounds; scored on trend 35, relevance 30, emotion 20, performance 10, variety 5.
-3. The track is attached by id to the clean copy, at volume 8 to 12 of 100 so the Italian stays clear. Instagram plays its own
+3. The track is attached by id to the clean copy, at volume 13 to 18 of 100 (owner, 30 Dec: a little louder) so the Italian stays clear. Instagram plays its own
    licensed song; no song is ever saved here. Meta's copyright check is read before publishing.
 4. Any trouble, and the finished Reel is published as before. Two tracks never play together. Music never stops a Reel.
 5. `analytics/music-log.json` keeps one line per Reel (song, artist, volume, score); insights.yml adds the figures.
