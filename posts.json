@@ -4417,6 +4417,84 @@
       "published_id": "17925051693263025",
       "published_at_utc": "2026-12-30T00:40:27+00:00",
       "last_error": null
+    },
+    {
+      "id": "2026-12-30-s-manca-un-minuto",
+      "lesson_id": "IBI-S1230",
+      "type": "story",
+      "scheduled_utc": "2026-12-30T12:30:00Z",
+      "media": [
+        "2026-12-30-s-manca-un-minuto.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-30",
+      "asset_hashes": {
+        "2026-12-30-s-manca-un-minuto.jpg": "b032286d2b8d8884b86c35eb0cdcfbce8eb0a975e925607430655b847f39f20a"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-30-r-a-che-ora",
+      "lesson_id": "IBI-R1230A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-30T17:35:00Z",
+      "media": [
+        "2026-12-30-r-a-che-ora.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-30-r-a-che-ora.clean.txt",
+      "cover": "2026-12-30-r-a-che-ora-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-30",
+      "asset_hashes": {
+        "2026-12-30-r-a-che-ora.mp4": "bb304c4aec323f351d00e1402832e883de273fb08c58d7add99e72d532765c0f",
+        "2026-12-30-r-a-che-ora-cover.jpg": "5af3c3623ae6bb45a0c17282bc85927c74cbf7a3a0a3ed02b20c0cfe3aba284d",
+        "caption": "5ce8c8ecc3bc2d371f0962895fce3df04b6e42a008a824cb4370fef911cc1ac8"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-30-r-buon-anno-double-n",
+      "lesson_id": "IBI-R1230B",
+      "type": "reel",
+      "scheduled_utc": "2026-12-31T00:05:00Z",
+      "media": [
+        "2026-12-30-r-buon-anno-double-n.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-30-r-buon-anno-double-n.clean.txt",
+      "cover": "2026-12-30-r-buon-anno-double-n-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-30",
+      "asset_hashes": {
+        "2026-12-30-r-buon-anno-double-n.mp4": "f5f5a80504476ff76b56cf424a4c9350f92556932c5db1144b2b3130d905a78a",
+        "2026-12-30-r-buon-anno-double-n-cover.jpg": "b5fc6a679746f6f784234180558b2217a0fab54cdc9de3867b8385cba2f7e294",
+        "caption": "33481a7c064ca25f4811b2d308fb87009c1483e051bcc407b06765de38b571cc"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved"
     }
   ],
   "trials_paused": {

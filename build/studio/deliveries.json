@@ -70,5 +70,17 @@
   "version": "v1",
   "sha256": "bd3f593f0dfe7d8f232558e4c2eff4e6c820c87800bee1315f9f44a9cbd3dcfe",
   "source": "fermata_v1.py"
+ },
+ {
+  "production": "IBI-fuochi",
+  "version": "v1",
+  "sha256": "bb304c4aec323f351d00e1402832e883de273fb08c58d7add99e72d532765c0f",
+  "source": "fuochi_v1.py"
+ },
+ {
+  "production": "IBI-anno",
+  "version": "v1",
+  "sha256": "f5f5a80504476ff76b56cf424a4c9350f92556932c5db1144b2b3130d905a78a",
+  "source": "anno_v1.py"
  }
 ]
