@@ -92,17 +92,7 @@
   ]
  ],
  "tail": 1.5,
- "music": {
-  "bpm": 110,
-  "semitones": -3,
-  "drums_from": "n8",
-  "stops": [
-   [
-    "n2.end-0.1",
-    "n3-0.2"
-   ]
-  ]
- },
+ "music": {"style": "spy", "bpm": 118, "semitones": -3, "drums_from": "n8", "stops": [["n2.end-0.1", "n3-0.2"]]},
  "sfx": [
   [
    "boom",

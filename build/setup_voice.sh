@@ -14,4 +14,10 @@ cat > env.sh <<ENV
 export KOKORO_DIR=$T/kokoro-multi-lang-v1_0
 export SHERPA_DIR=$T/sherpa-onnx-v2.0.1-linux-x64-shared
 ENV
+# The band for Fox stories (build/story/band.py): fluidsynth and the MIT-licensed FluidR3 sound bank, about 150 MB. Without it the film gets plainer music.
+command -v fluidsynth >/dev/null && [ -f /usr/share/sounds/sf2/FluidR3_GM.sf2 ] || {
+  S=$(command -v sudo || true)
+  { $S apt-get install -y --no-install-recommends fluidsynth fluid-soundfont-gm || { $S apt-get update -q && $S apt-get install -y --no-install-recommends fluidsynth fluid-soundfont-gm; }; } >/dev/null 2>&1 \
+    || echo "WARNING: fluidsynth could not be installed"
+}
 echo "ready: source $T/env.sh"

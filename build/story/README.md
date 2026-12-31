@@ -37,6 +37,7 @@ guess before the answer.
   common, never a price or statistic we cannot support. Write "can", not "will". The hook must be paid off by the story.
 - The Fox teaches tricks of *language*, never real crime technique. No danger, no weapons, no drugs, no romance, no politics.
 - The example videos that inspired the format belong to someone else: never copy their characters, drawings, lines or music.
+- Music is only our own (`band.py`): never paste in a known tune.
 - Spoken Italian is only Pietro's recordings, exact manifest text on screen, no splicing. The Fox (Kokoro `af_heart`) speaks English
   only; `build/voice.py` refuses Italian words. The Fox never mouths Pietro's Italian; the figure who speaks does.
 - Italian painted in the scene (LISTINO, IL CONTO) must be correct too.
@@ -76,7 +77,10 @@ Run one `all` at a time. Then read `sheet.jpg`, the cover, `cover-1x1.jpg` and f
 ## episode.json
 `title`, `lesson_groups`, `narration` {n1..}, `clips` {c1: clip id}, `order` [[key, silence before it in seconds]] (first at most 0.2; leave about
 0.95 after the "too obvious" line, 0.6 after a clip people should repeat), `tail` 1.5,
-`music` {`bpm` 108 to 124, `semitones` -4 to 4, `drums_from`, `stops` [[from, to]]}: change bpm and semitones every episode;
+`music` {`style`, `bpm`, `semitones` -4 to 4, `drums_from`, `stops` [[from, to]]}: the band in `band.py` plays an original score that follows the story.
+Styles: `tiptoe` (sneaky swing, clarinet, about 116), `tarantella` (6/8 party, accordion, about 124), `spy` (60s twang guitar and organ, about 118), `mambo` (latin brass and
+flute, about 120). The two Reels of a day never share a style, nor does a Reel repeat the last one in its slot; change bpm and semitones too. `stops` = the comic sting and silence of TOO OBVIOUS;
+`drums_from` = the line where "HOW TO BEAT ME" starts, where the music turns bright. If the build prints that fluidsynth is missing, run `build/setup_voice.sh` again;
 `sfx` [[name, time, gain]], names: boom whoosh pop tick ding coin kaching rewind swoop_up swoop_down lock_click chime reveal.
 Times are `n2`, `n2+0.3`, `n2.end-0.1` or seconds. Put a whoosh 0.26 s before each sliding cut. If the narrator lacks a word, rephrase.
 

@@ -20,7 +20,8 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
-sys.path[:0] = [os.path.dirname(HERE), os.path.join(os.path.dirname(HERE), "motion")]
+sys.path[:0] = [HERE, os.path.dirname(HERE), os.path.join(os.path.dirname(HERE), "motion")]
+import band  # noqa: E402
 import music  # noqa: E402
 import sfx  # noqa: E402
 import voice  # noqa: E402
@@ -76,7 +77,7 @@ def when(expr, E):
 
 
 def score(T, cfg, E):
-    """Original sneaky pizzicato and walking bass, synthesised here. Vary bpm (108 to 124) and semitones (-4 to 4) per episode."""
+    """Fallback only (see band.py). Original sneaky pizzicato and walking bass, synthesised here. Vary bpm (108 to 124) and semitones (-4 to 4) per episode."""
     n, b, k = int(T * SR), 60 / cfg.get("bpm", 116), 2 ** (cfg.get("semitones", 0) / 12)
     m, rng, cache = np.zeros(n + SR * 2), np.random.default_rng(4), {}
     late = when(cfg["drums_from"], E) if cfg.get("drums_from") else 0
@@ -118,12 +119,21 @@ def measure(path):
     return float(js["input_i"]), float(js["input_tp"])
 
 
+MUSIC = 1.35                                         # loudness of the band against the voices
+
+
+def level(x):
+    """Loudness of the spoken parts."""
+    y = x[np.abs(x) > .02]
+    return float(np.sqrt(np.mean(y ** 2)))
+
+
 def master(x, out):
-    """-14 LUFS with true peak under -1 dBTP: gain and an oversampled limiter, repeated until it lands."""
+    """-14 LUFS with true peak under -1 dBTP: gain and an oversampled limiter, repeated until it lands. x is mono or (n, 2) stereo."""
     x.astype(np.float32).tofile(out + ".f32")
     gain = 0.0
     for _ in range(6):
-        sh("ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", out + ".f32", "-af",
+        sh("ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", str(x.ndim), "-i", out + ".f32", "-af",
            f"volume={gain:.2f}dB,aresample=192000,alimiter=limit=0.8:attack=2:release=60:level=false,aresample=48000",
            "-ac", "2", out)
         lufs, _tp = measure(out)
@@ -168,7 +178,12 @@ def audio(ep, clips, work):
     for a, b in cfg["music"].get("stops", []):
         g[int(when(a, E) * SR):int(when(b, E) * SR)] *= .05
     g = np.convolve(g, np.ones(1200) / 1200, "same")
-    master(voc + fx * .75 + score(T, cfg["music"], E) * g * .34, f"{work}/mix.wav")
+    if band.ready():                                 # real instruments that follow the story (band.py)
+        m = band.under_voice(band.play(T, cfg["music"], E, when, work), voc) * level(voc) * MUSIC
+        master((voc + fx * .75)[:, None] + m, f"{work}/mix.wav")
+    else:
+        print("WARNING: fluidsynth is missing (run build/setup_voice.sh), so this film gets the old, plainer music")
+        master(voc + fx * .75 + score(T, cfg["music"], E) * g * .34, f"{work}/mix.wav")
     master(voc + fx * .75, f"{work}/mix-clean.wav")
     mouth = {}
     for k in cfg["clips"]:
@@ -206,6 +221,8 @@ def check(ep, work, manifest):
     js = open(f"{ep}/shots.js", encoding="utf-8").read()
     if cfg.get("look") != "3d":
         bad.append('every new Reel is real 3D: set "look": "3d" in episode.json and draw with kit3d.js (owner 31 Dec 2026)')
+    if cfg["music"].get("style") not in band.STYLES:
+        bad.append(f"music needs a style: {', '.join(band.STYLES)} (README, episode.json)")
     if not 24 <= tl["T"] <= 42:
         bad.append(f"length {tl['T']}s, must be 24 to 42")
     if tl["E"][cfg["order"][0][0]][0] > .2:

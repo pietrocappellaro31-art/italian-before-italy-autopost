@@ -86,17 +86,7 @@
   ]
  ],
  "tail": 1.5,
- "music": {
-  "bpm": 122,
-  "semitones": 2,
-  "drums_from": "n9",
-  "stops": [
-   [
-    "n2.end-0.1",
-    "n3-0.2"
-   ]
-  ]
- },
+ "music": {"style": "tarantella", "bpm": 124, "semitones": 2, "drums_from": "n9", "stops": [["n2.end-0.1", "n3-0.2"]]},
  "sfx": [
   [
    "boom",
