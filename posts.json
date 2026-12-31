@@ -5,15 +5,15 @@
   "publishing_enabled": true,
   "selftest_image": "2026-11-22-r1-cover.jpg",
   "caps": {
-    "note": "Owner constitution 23 Dec 2026: exactly 2 Reels and 1 Story a day, nothing else",
+    "note": "Owner constitution 23 Dec 2026: exactly 2 Reels and 1 Story a day, nothing else; 31 Dec 2026: plus 1 sponsored Story a day (lessons and products, 18:30, promo)",
     "per_format_per_day": {
       "reel": 2,
       "story": 1,
       "carousel": 0
     },
     "per_day": 3,
-    "per_week": 21,
-    "promo_per_day": 0,
+    "per_week": 28,
+    "promo_per_day": 1,
     "trials_per_day": 0,
     "no_exemptions": true,
     "extra": {
@@ -4601,6 +4601,34 @@
       "attempts": 0,
       "last_error": null,
       "video_clean": "2026-12-31-r-nonno-or-nono-clean.mp4"
+    },
+    {
+      "id": "2027-01-01-s-promo-trip-prep-1",
+      "lesson_id": "IBI-PROMO",
+      "type": "story",
+      "scheduled_utc": "2027-01-01T23:30:00Z",
+      "media": [
+        "2027-01-01-s-promo-trip-prep-1.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2027-01-01",
+      "asset_hashes": {
+        "2027-01-01-s-promo-trip-prep-1.jpg": "00a1dde66603a7ec4bc2ca1bf8590bed690db945faf5296a7c1f929b64d8a32d"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
     }
   ],
   "trials_paused": {

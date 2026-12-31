@@ -8,6 +8,9 @@ Where the runbook and this file disagree on schedule or formats, this file wins.
 - Exactly **2 Reels** (12:35 and 19:05 America/New_York) and **1 Story** (07:30). Nothing else: no carousels,
   no slide Reels, no trial Reels, no booking Stories. Enforced by `publish.py` through the `caps` block in
   `posts.json` (2 Reels, 1 Story, 0 carousels, 3 a day, 21 a week, no exemptions).
+- OWNER, 31 Dec 2026 ("introduce stories sponsorizing lessons and products from my website"): one **sponsored Story** a day at 18:30
+  on top of the above, its own allowance (`promo_per_day` 1 in `caps`). Queue it with `python3 build/promo/promo.py <date>`, which
+  rotates the finished bright 3D cards in `build/promo/ready/`. It replaces "no booking Stories" above. Guide: `build/promo/README.md`.
 - Every Reel has its own designed cover (`cover_url` in the Graph API call), master 1080x1920, essential text and
   artwork inside the centred 1080x1440 (3:4 grid) and 1080x1080 (square) regions. Check both crops before queueing.
 - The daily Story is self-contained (`"self_contained": true` in the Story spec: question, options and the answer
