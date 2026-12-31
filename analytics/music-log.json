@@ -9,16 +9,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 60,
-    "reach": 50,
+    "views": 69,
+    "reach": 57,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "avg_watch_ms": 4238,
-    "total_watch_ms": 203426,
-    "hours_live": 14.2,
-    "read_utc": "2026-12-31T07:56:08+00:00"
+    "avg_watch_ms": 4111,
+    "total_watch_ms": 230257,
+    "hours_live": 19.3,
+    "read_utc": "2026-12-31T13:02:13+00:00"
    }
   },
   {
@@ -30,16 +30,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 49,
-    "reach": 43,
+    "views": 59,
+    "reach": 51,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 2494,
-    "total_watch_ms": 104759,
-    "hours_live": 7.3,
-    "read_utc": "2026-12-31T07:56:08+00:00"
+    "avg_watch_ms": 2622,
+    "total_watch_ms": 133746,
+    "hours_live": 12.4,
+    "read_utc": "2026-12-31T13:02:13+00:00"
    }
   }
  ]
