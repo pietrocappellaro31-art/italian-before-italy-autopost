@@ -79,7 +79,7 @@ function headFill(o,y,K,C,f,t,seed){c.save();c.translate(0,y+60);c.rotate(o.tilt
  if(o.shades)for(const q of[-1,1])rr(q*24+lx-22,y-12+ly,44,30,10,D,0);
  if(f.sweat)drops(t,y);c.restore()}
 function drops(t,y){for(let i=0;i<3;i++){const k=(t*1.7+i*.33)%1;at([-80,82,-64][i]*(1+k*.25),y-50-20*k+k*k*60,1-k*.5,[-.5,.5,-.8][i],()=>{c.beginPath();c.moveTo(0,-15);c.quadraticCurveTo(13,5,0,10);c.quadraticCurveTo(-13,5,0,-15);sh('#8BEBFF',0)})}}
-const fox=(t,o)=>fig({fox:true,C:FX,K:undefined,belly:true,legc:'#D9213A',t,glove:'#8E1230',...o});
+let fox=(t,o)=>fig({fox:true,C:FX,K:undefined,belly:true,legc:'#D9213A',t,glove:'#8E1230',...o});
 const you=(t,o)=>fig({C:YL,K:'#FFD3A8',HC:'#8A4B14',hair:'curl',legc:'#0E9C94',camera:true,hat:true,t,seed:.5,...o});
 const bar_=(t,o)=>fig({C:'#fff',K:'#FFE3CF',HC:INK,hair:'short',stache:true,apron:'#18C08F',bow:'#18C08F',legc:INK,t,seed:2,...o});
 const HS=['afro','bun','long','spike','buns','short'];

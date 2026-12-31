@@ -1,0 +1,298 @@
+{
+ "look": "3d",
+ "title": "Nonno or nono?",
+ "lesson_groups": [
+  "double_consonants_2",
+  "resolutions"
+ ],
+ "narration": {
+  "n1": "One letter, and I turn your grandpa into a number.",
+  "n2": "I wouldn't touch your grammar.",
+  "n3": "I'd just steal one tiny letter.",
+  "n4": "You want to say grandpa. Listen.",
+  "n5": "That's not grandpa. That means ninth.",
+  "n6": "Well done. Your grandpa just came ninth.",
+  "n7": "A double letter is held a little longer. Rush it, and the word changes.",
+  "n8": "Want to beat me? Hold the double letter.",
+  "n9": "Then tell everyone he's sleepy.",
+  "n10": "And make this your promise for the year.",
+  "n11": "Follow Italian Before Italy,",
+  "n12": "for the lines I hope you never learn."
+ },
+ "clips": {
+  "c1": "IBI-W06-018",
+  "c2": "IBI-W06-019",
+  "c3": "IBI-W06-022",
+  "c4": "IBI-W06-028"
+ },
+ "order": [
+  [
+   "n1",
+   0.1
+  ],
+  [
+   "n2",
+   0.12
+  ],
+  [
+   "n3",
+   0.95
+  ],
+  [
+   "n4",
+   0.3
+  ],
+  [
+   "c1",
+   0.15
+  ],
+  [
+   "n5",
+   0.35
+  ],
+  [
+   "n6",
+   0.25
+  ],
+  [
+   "n7",
+   0.35
+  ],
+  [
+   "n8",
+   0.4
+  ],
+  [
+   "c2",
+   0.2
+  ],
+  [
+   "n9",
+   0.5
+  ],
+  [
+   "c3",
+   0.15
+  ],
+  [
+   "n10",
+   0.5
+  ],
+  [
+   "c4",
+   0.15
+  ],
+  [
+   "n11",
+   0.7
+  ],
+  [
+   "n12",
+   0.06
+  ]
+ ],
+ "tail": 1.5,
+ "music": {
+  "bpm": 110,
+  "semitones": -3,
+  "drums_from": "n8",
+  "stops": [
+   [
+    "n2.end-0.1",
+    "n3-0.2"
+   ]
+  ]
+ },
+ "sfx": [
+  [
+   "boom",
+   "0",
+   0.6
+  ],
+  [
+   "swoop_up",
+   "n1+0.6",
+   0.4
+  ],
+  [
+   "pop",
+   "n1.end-0.4",
+   0.5
+  ],
+  [
+   "ding",
+   "n1.end-0.3",
+   0.4
+  ],
+  [
+   "whoosh",
+   "n2-0.26",
+   0.55
+  ],
+  [
+   "boom",
+   "n2.end-0.1",
+   0.75
+  ],
+  [
+   "whoosh",
+   "n3-0.26",
+   0.55
+  ],
+  [
+   "swoop_up",
+   "n3+0.3",
+   0.35
+  ],
+  [
+   "lock_click",
+   "n3+1.1",
+   0.8
+  ],
+  [
+   "whoosh",
+   "n4-0.26",
+   0.55
+  ],
+  [
+   "pop",
+   "c1-0.05",
+   0.5
+  ],
+  [
+   "swoop_down",
+   "c1+0.3",
+   0.4
+  ],
+  [
+   "whoosh",
+   "n5-0.26",
+   0.55
+  ],
+  [
+   "pop",
+   "n5+0.05",
+   0.4
+  ],
+  [
+   "pop",
+   "n5+1.0",
+   0.4
+  ],
+  [
+   "ding",
+   "n5+1.1",
+   0.35
+  ],
+  [
+   "whoosh",
+   "n6-0.26",
+   0.55
+  ],
+  [
+   "chime",
+   "n6+0.5",
+   0.4
+  ],
+  [
+   "kaching",
+   "n6+0.9",
+   0.3
+  ],
+  [
+   "whoosh",
+   "n7-0.26",
+   0.5
+  ],
+  [
+   "swoop_up",
+   "n7+0.5",
+   0.35
+  ],
+  [
+   "whoosh",
+   "n7+2.3",
+   0.5
+  ],
+  [
+   "lock_click",
+   "n7+2.9",
+   0.7
+  ],
+  [
+   "rewind",
+   "n8-0.35",
+   0.3
+  ],
+  [
+   "pop",
+   "n8+0.3",
+   0.45
+  ],
+  [
+   "whoosh",
+   "c2-0.26",
+   0.55
+  ],
+  [
+   "swoop_up",
+   "c2.end-0.3",
+   0.45
+  ],
+  [
+   "reveal",
+   "c2.end",
+   0.5
+  ],
+  [
+   "whoosh",
+   "n9-0.26",
+   0.5
+  ],
+  [
+   "pop",
+   "n9+0.9",
+   0.4
+  ],
+  [
+   "pop",
+   "c3-0.05",
+   0.4
+  ],
+  [
+   "reveal",
+   "c3.end-0.1",
+   0.5
+  ],
+  [
+   "whoosh",
+   "n10-0.26",
+   0.55
+  ],
+  [
+   "swoop_up",
+   "n10+0.3",
+   0.4
+  ],
+  [
+   "whoosh",
+   "c4-0.26",
+   0.5
+  ],
+  [
+   "boom",
+   "c4+0.2",
+   0.4
+  ],
+  [
+   "reveal",
+   "c4.end-0.05",
+   0.5
+  ],
+  [
+   "whoosh",
+   "n11-0.26",
+   0.55
+  ]
+ ]
+}

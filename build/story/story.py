@@ -204,6 +204,8 @@ def check(ep, work, manifest):
     """Mechanical checks only. Looking at the sheet and scoring the Reel is still your job."""
     cfg, tl, bad = json.load(open(f"{ep}/episode.json", encoding="utf-8")), json.load(open(f"{work}/tl.json")), []
     js = open(f"{ep}/shots.js", encoding="utf-8").read()
+    if cfg.get("look") != "3d":
+        bad.append('every new Reel is real 3D: set "look": "3d" in episode.json and draw with kit3d.js (owner 31 Dec 2026)')
     if not 24 <= tl["T"] <= 42:
         bad.append(f"length {tl['T']}s, must be 24 to 42")
     if tl["E"][cfg["order"][0][0]][0] > .2:

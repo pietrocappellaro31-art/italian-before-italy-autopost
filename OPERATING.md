@@ -32,8 +32,10 @@ fails, the finished Reel posts with its own music. Facebook and YouTube always g
 ## Quality
 - OWNER RULE 30 Dec 2026 ("Amazing. Make this the standard"): both daily Reels are **Fox stories**, bright cartoon stories told by a
   sly fox who confesses the trick she plays on tourists and lets slip the Italian line that beats her. Reference:
-  `reference/IBI-fox-v2.mp4` = **98**. Everything about the format, the kit, the safe zones and the scoring is in
+  `reference/IBI-fox-3d.mp4` = **98**. Everything about the format, the kit, the safe zones and the scoring is in
   **`build/story/README.md`**; read it before building. Worked example: `build/story/episodes/01-overcharge/`.
+- OWNER RULE 31 Dec 2026: **every video is in real 3D** (solid lit objects, shadows, depth, bright colours), drawn with `build/story/kit3d.js`.
+  No new flat cartoon Reels.
 - This replaces the ivory-paper studio look (Peperoni V16, `build/studio/`) and the motion engine. The studio kit stays only as the emergency
   fallback: if a Fox story cannot be finished at 80 in time, a studio Reel at 80 or more fills the slot. The plain motion-engine look
   (about 65) is never published.
@@ -48,7 +50,7 @@ fails, the finished Reel posts with its own music. Facebook and YouTube always g
 - Hard gates regardless of score: incorrect Italian or translation, pronunciation errors, misleading cultural
   claims, unauthorised voice, unreadable or cropped essentials, corrupted media, missing audio, unlicensed assets,
   placeholders, wrong dimensions, misleading cover, duplicate publication, wrong account.
-- Creative reference: `reference/IBI-fox-v2.mp4` (source in `build/story/`). Before 30 Dec 2026: `reference/IBI-peperoni-v16.mp4`.
+- Creative reference: `reference/IBI-fox-3d.mp4` (source in `build/story/episodes/2027-01-01-overcharge-3d/`). Before 30 Dec 2026: `reference/IBI-peperoni-v16.mp4`.
 
 ## Voices (both, never a third)
 - Voice A: Pietro's own approved recordings only (`audio/clips` in the private repo, exact text in
