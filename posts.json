@@ -4530,10 +4530,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17912752848395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "18135894964833136",
+      "published_at_utc": "2026-12-31T12:40:26+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2026-12-31T12:40:17+00:00"
