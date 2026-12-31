@@ -1,5 +1,8 @@
 # Instagram music (owner, 30 Dec 2026)
 
+**SWITCHED OFF, owner, 31 Dec 2026** ("ours"): every Reel is published with its own original score (`build/story/band.py`). `"enabled": false` in
+`music.json`; turn it on again only if the owner asks. The rest of this page describes how it works when it is on.
+
 Every automatic Reel carries a relevant, trending track from Instagram's own library, at no cost and with no daily work.
 
 1. The build makes two files: the finished Reel with its own music (`media/`, as before) and `<reel>-clean.mp4` with voice and

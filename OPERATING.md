@@ -22,6 +22,7 @@ Where the runbook and this file disagree on schedule or formats, this file wins.
 - If nothing qualifies, publish nothing for that slot. Never catch up a missed slot with extra posts.
 
 ## Instagram music (owner, 30 Dec 2026)
+**SWITCHED OFF, owner, 31 Dec 2026** ("ours"): Reels keep their own original score. Keep `"enabled": false` in `music.json` unless the owner asks. The clean copy is still made.
 Build every Reel with its own music. `build/story/story.py all` also writes `reel-clean.mp4` (voice and effects only); so does `encode()` in
 the older `build/studio/ibi_studio.py`. Queue with `python3 build/schedule.py ... --clean WORK_DIR/reel-clean.mp4`: it pushes that copy to the branch
 `music-free`, and at publishing Instagram's own trending track goes on it. Do not put the clean copy in `media/`. If the finished
