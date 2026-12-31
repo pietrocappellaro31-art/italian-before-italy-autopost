@@ -4508,6 +4508,98 @@
       "published_id": "18132012889676256",
       "published_at_utc": "2026-12-31T00:40:36+00:00",
       "last_error": null
+    },
+    {
+      "id": "2026-12-31-s-cin-cin",
+      "lesson_id": "IBI-S1231",
+      "type": "story",
+      "scheduled_utc": "2026-12-31T12:30:00Z",
+      "media": [
+        "2026-12-31-s-cin-cin.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2026-12-31",
+      "asset_hashes": {
+        "2026-12-31-s-cin-cin.jpg": "cef4d393a4b213ae505b8e7a4db02641ca8e6881464f2d6c30f27af8170c4179"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2026-12-31-r-brindisi-toast-or-city",
+      "lesson_id": "IBI-R1231A",
+      "type": "reel",
+      "scheduled_utc": "2026-12-31T17:35:00Z",
+      "media": [
+        "2026-12-31-r-brindisi-toast-or-city.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-31-r-brindisi-toast-or-city.clean.txt",
+      "cover": "2026-12-31-r-brindisi-toast-or-city-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-31",
+      "asset_hashes": {
+        "2026-12-31-r-brindisi-toast-or-city.mp4": "ffc667f701cf4824d0d52e570250177ed8c92f4eee2fed5986ab0f0eaee4323f",
+        "2026-12-31-r-brindisi-toast-or-city-cover.jpg": "bce47b871ab6252bcd00fe1832a362c9b7d239b94b59dc04a6fd852aef71c465",
+        "caption": "34562d7762fddff0429625e3c56fb50309f329a609dcca7e931b1d36525f6d96",
+        "2026-12-31-r-brindisi-toast-or-city-clean.mp4": "47435546d5724a3ac0d2d7b7bc2525cc33b26ddb51ac03c6851927db58a76a19"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "video_clean": "2026-12-31-r-brindisi-toast-or-city-clean.mp4"
+    },
+    {
+      "id": "2026-12-31-r-nonno-or-nono",
+      "lesson_id": "IBI-R1231B",
+      "type": "reel",
+      "scheduled_utc": "2027-01-01T00:05:00Z",
+      "media": [
+        "2026-12-31-r-nonno-or-nono.mp4"
+      ],
+      "caption_file": "build/captions/2026-12-31-r-nonno-or-nono.clean.txt",
+      "cover": "2026-12-31-r-nonno-or-nono-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2026-12-31",
+      "asset_hashes": {
+        "2026-12-31-r-nonno-or-nono.mp4": "ebaef74806ff77ecf0073c8a25cfd04ac0eff3e16b2b784f8bb11ec1428dbd5f",
+        "2026-12-31-r-nonno-or-nono-cover.jpg": "f111a5075a3f9731f75d4fd311edc93ae3ab4e1ba8a614b566c406822690fa98",
+        "caption": "aba2274d6c3d5e94fe5176fc18e2c82c13ffa382223e030eb0260d305bd14856",
+        "2026-12-31-r-nonno-or-nono-clean.mp4": "c9b2f9da4230563524f0b27539b921b6be04d2c91f2410cb9c86f9d6792152fc"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "video_clean": "2026-12-31-r-nonno-or-nono-clean.mp4"
     }
   ],
   "trials_paused": {
