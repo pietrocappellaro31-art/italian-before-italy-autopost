@@ -128,8 +128,8 @@ world=function(t){NOW=t;let i=0;EP.shots.forEach((b,k)=>{if(t>=b[0])i=k});const 
  if(ty=='l'||ty=='u'){const N=12;for(let j=0;j<N;j++){const k=io(cl(u+j/N*.034/D*1.3)),d=ty=='l'?[W,0]:[0,H];c.globalAlpha=1/(j+1);c.drawImage(A,-d[0]*k,-d[1]*k);c.drawImage(B,d[0]*(1-k),d[1]*(1-k))}c.globalAlpha=1;return}
  if(ty=='iris'){const k=io(u);c.drawImage(A,0,0);c.save();c.beginPath();c.arc(540,960,1150*k,0,7);c.clip();c.drawImage(B,0,0);c.restore();c.beginPath();c.arc(540,960,1150*k,0,7);sh(null,26,'#fff');return}
  /* tail: the Fox's tail, solid and lit, sweeps the scene away */
- const X=lerp(-1100,W+1100,u);c.drawImage(A,0,0);if(X>0){c.save();c.beginPath();c.rect(0,0,Math.min(W,X),H);c.clip();c.drawImage(B,0,0);c.restore()}
- cam(540,960,1,()=>{const g=get('wipe',()=>{const q=grp(mesh(TAILG(),tailMat()));return q});g.position.set(X3(X)-5.5,Y3(960)-13,3);g.scale.set(9,9,5);g.rotation.set(0,0,.35-u*.5)},{still:true,pitch:0,floor:false,shadow:22})};
+ const X=lerp(-1100,W+1100,u);c.drawImage(u<.185?A:B,0,0); /* the cut is hidden while the tail fills the whole screen */
+ cam(540,960,1,()=>{const g=get('wipe',()=>{const q=grp(mesh(TAILG(),tailMat()));return q});g.position.set(X3(X)-5.5,Y3(960)-13,3);g.scale.set(10.5,9.6,5);g.rotation.set(0,0,.35-u*.5)},{still:true,pitch:0,floor:false,shadow:22})};
 moving=()=>false;
 const init0=init;init=function(j){init3();init0(j)};
 /* ---------- overlay cards: clean white, soft shadow ---------- */
