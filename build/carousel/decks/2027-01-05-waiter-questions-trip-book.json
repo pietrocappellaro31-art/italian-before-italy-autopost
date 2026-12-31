@@ -1,0 +1,268 @@
+{
+ "date": "2027-01-05",
+ "product": "trip-book",
+ "lesson": "IBI-C0105",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "#E3342B",
+   "bg2": "#FF6A4D",
+   "title": "The waiter asks.<br>*Can you answer?*",
+   "sub": "5 questions you can hear at dinner in Italy",
+   "size": 104,
+   "floor": 1080,
+   "pitch": 12,
+   "props": [
+    {
+     "p": "cloche",
+     "x": -90,
+     "s": 1.4
+    },
+    {
+     "p": "bubble",
+     "g": "?",
+     "wd": 250,
+     "h": 210,
+     "fs": 160,
+     "x": 300,
+     "y": 300,
+     "z": -60,
+     "ry": -0.3,
+     "c": "#FFD21F",
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "kind": "ask",
+   "bg": "#0A9DB5",
+   "bg2": "#27C4D9",
+   "floor": 590,
+   "pitch": 11,
+   "props": [
+    {
+     "p": "sign",
+     "g": "RISERVATO",
+     "wd": 600,
+     "h": 230,
+     "c": "#1B1035",
+     "s": 1.0,
+     "ry": -0.25,
+     "x": -70,
+     "pole": 0,
+     "fs": 92
+    },
+    {
+     "p": "glass",
+     "x": 320,
+     "z": 80
+    }
+   ],
+   "hear": {
+    "it": "Avete prenotato?",
+    "en": "Have you booked?"
+   },
+   "say": {
+    "it": "Sì, a nome Smith.",
+    "en": "Yes, under the name Smith.",
+    "say": "see, ah *NO*-meh Smith"
+   }
+  },
+  {
+   "kind": "ask",
+   "bg": "#1F9D55",
+   "bg2": "#3CC878",
+   "floor": 590,
+   "pitch": 11,
+   "props": [
+    {
+     "p": "bottle",
+     "x": -190,
+     "g": "NATURALE",
+     "s": 0.98
+    },
+    {
+     "p": "bottle",
+     "x": 60,
+     "g": "FRIZZANTE",
+     "c": "#1FC99A",
+     "cap": "#FFD21F",
+     "fizz": 1,
+     "s": 0.98
+    },
+    {
+     "p": "glass",
+     "x": 290,
+     "z": 80,
+     "s": 1.0
+    }
+   ],
+   "hear": {
+    "it": "Naturale o frizzante?",
+    "en": "Still or sparkling?"
+   },
+   "say": {
+    "it": "Frizzante, grazie.",
+    "en": "Sparkling, thanks.",
+    "say": "freed-*DZAHN*-teh, *GRAH*-tsyeh"
+   }
+  },
+  {
+   "kind": "ask",
+   "bg": "#FF8A00",
+   "bg2": "#FFB02E",
+   "floor": 590,
+   "pitch": 11,
+   "props": [
+    {
+     "p": "menu",
+     "x": -90,
+     "ry": 0.3,
+     "rz": 0.05,
+     "s": 1.05
+    },
+    {
+     "p": "cloche",
+     "x": 250,
+     "s": 0.756,
+     "z": 90
+    }
+   ],
+   "hear": {
+    "it": "Siete pronti per ordinare?",
+    "en": "Are you ready to order?"
+   },
+   "say": {
+    "it": "Sì. Cosa ci consiglia?",
+    "en": "Yes. What do you recommend?",
+    "say": "see, *KOH*-sah chee kon-*SEEL*-yah"
+   }
+  },
+  {
+   "kind": "ask",
+   "bg": "#7A2BE8",
+   "bg2": "#A25BFF",
+   "floor": 590,
+   "pitch": 11,
+   "props": [
+    {
+     "p": "cup",
+     "s": 1.55,
+     "ry": -0.4
+    }
+   ],
+   "hear": {
+    "it": "Volete un dolce o un caffè?",
+    "en": "Would you like a dessert or a coffee?"
+   },
+   "say": {
+    "it": "Un caffè, grazie.",
+    "en": "An espresso, thanks.",
+    "say": "oon kahf-*FEH*, *GRAH*-tsyeh"
+   }
+  },
+  {
+   "kind": "ask",
+   "bg": "#E8267C",
+   "bg2": "#FF5FA3",
+   "floor": 590,
+   "pitch": 11,
+   "props": [
+    {
+     "p": "card",
+     "x": -120,
+     "s": 1.15,
+     "ry": 0.35,
+     "rz": 0.08
+    },
+    {
+     "p": "coin",
+     "x": 220,
+     "size": 190,
+     "ry": -0.3
+    },
+    {
+     "p": "coin",
+     "x": 350,
+     "z": 110,
+     "size": 130,
+     "ry": 0.4
+    }
+   ],
+   "hear": {
+    "it": "Carta o contanti?",
+    "en": "Card or cash?"
+   },
+   "say": {
+    "it": "Con la carta, grazie.",
+    "en": "By card, thanks.",
+    "say": "kon lah *KAR*-tah, *GRAH*-tsyeh"
+   }
+  },
+  {
+   "kind": "save",
+   "bg": "#E3342B",
+   "bg2": "#FF5A3D",
+   "title": "What you hear, *what you say*",
+   "items": [
+    [
+     "Avete prenotato?",
+     "*Sì, a nome Smith.*  Yes, under Smith."
+    ],
+    [
+     "Naturale o frizzante?",
+     "*Frizzante, grazie.*  Sparkling, thanks."
+    ],
+    [
+     "Siete pronti per ordinare?",
+     "*Sì. Cosa ci consiglia?*  What do you recommend?"
+    ],
+    [
+     "Volete un dolce o un caffè?",
+     "*Un caffè, grazie.*  An espresso, thanks."
+    ],
+    [
+     "Carta o contanti?",
+     "*Con la carta, grazie.*  By card, thanks."
+    ]
+   ]
+  },
+  {
+   "kind": "product",
+   "bg": "#0E8F6E",
+   "bg2": "#22BE95",
+   "eyebrow": "My travel phrase book",
+   "title": "Dinner is one *chapter of the trip*",
+   "ptsTop": 420,
+   "floor": 1060,
+   "pitch": 7,
+   "props": [
+    {
+     "p": "tablet",
+     "img": "trip-5.jpg",
+     "ht": 500,
+     "x": 320,
+     "y": 30,
+     "z": -260,
+     "ry": -0.32,
+     "rz": -0.08
+    },
+    {
+     "p": "tablet",
+     "img": "trip-1.jpg",
+     "ht": 560,
+     "x": 245,
+     "z": 40,
+     "ry": -0.22
+    }
+   ],
+   "points": [
+    "*Italian for the Whole Trip*, 129 pages",
+    "327 phrases and how to say them",
+    "The questions you'll get back",
+    "PDF to keep on your phone"
+   ],
+   "where": "italianbeforeitaly.github.io, under Books"
+  }
+ ]
+}

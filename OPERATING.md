@@ -11,6 +11,10 @@ Where the runbook and this file disagree on schedule or formats, this file wins.
 - OWNER, 31 Dec 2026 ("introduce stories sponsorizing lessons and products from my website"): one **sponsored Story** a day at 18:30
   on top of the above, its own allowance (`promo_per_day` 1 in `caps`). Queue it with `python3 build/promo/promo.py <date>`, which
   rotates the finished bright 3D cards in `build/promo/ready/`. It replaces "no booking Stories" above. Guide: `build/promo/README.md`.
+- OWNER, 31 Dec 2026 ("we want carousels reintroduced with value and sponsor to our products - the ones we are selling on the website +
+  lessons"): one **product carousel** on **Tuesday, Thursday and Saturday at 08:10**: a mini lesson worth saving, then one product from the
+  website on the last slide. Bright 3D look, built and queued with `build/carousel/carousel.py`; read `build/carousel/README.md` first. It replaces "no
+  carousels" above (`caps`: carousel 1, 4 a day, 31 a week). The old `build/slides.py carousel` look is retired. A missed or weak one is skipped, never caught up.
 - Every Reel has its own designed cover (`cover_url` in the Graph API call), master 1080x1920, essential text and
   artwork inside the centred 1080x1440 (3:4 grid) and 1080x1080 (square) regions. Check both crops before queueing.
 - The daily Story is self-contained (`"self_contained": true` in the Story spec: question, options and the answer

@@ -1,0 +1,357 @@
+{
+ "date": "2027-01-02",
+ "product": "sound-book",
+ "lesson": "IBI-C0102",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "#6A1FE0",
+   "bg2": "#9A4DFF",
+   "title": "One extra letter. *Another word.*",
+   "sub": "5 Italian pairs to say out loud",
+   "size": 118,
+   "floor": 1015,
+   "pitch": 12,
+   "props": [
+    {
+     "p": "word",
+     "w": "CAPPELLO",
+     "hl": [
+      3
+     ],
+     "size": 112,
+     "lift": 1.15,
+     "tilt": -0.25,
+     "z": 60
+    },
+    {
+     "p": "hat",
+     "x": 305,
+     "y": 126,
+     "z": 60,
+     "s": 0.72,
+     "rz": -0.06,
+     "rx": 0.05
+    }
+   ]
+  },
+  {
+   "kind": "pair",
+   "bg": "#FF5A36",
+   "bg2": "#FF8A5C",
+   "floor": 700,
+   "props": [
+    {
+     "p": "shelf",
+     "c": "#FF8A5C",
+     "y": 345,
+     "z": -330
+    },
+    {
+     "p": "word",
+     "w": "CAPELLO",
+     "size": 92,
+     "x": -110,
+     "y": 375,
+     "z": -230
+    },
+    {
+     "p": "word",
+     "w": "CAPPELLO",
+     "hl": [
+      3
+     ],
+     "size": 108,
+     "z": 60
+    },
+    {
+     "p": "hair",
+     "x": 385,
+     "y": 375,
+     "z": -230,
+     "s": 1.0
+    },
+    {
+     "p": "hat",
+     "x": 415,
+     "y": 118,
+     "z": 60,
+     "s": 0.42,
+     "rz": -0.05,
+     "rx": 0.05
+    }
+   ],
+   "a": {
+    "it": "capello",
+    "say": "kah-*PEL*-lo",
+    "en": "a hair"
+   },
+   "b": {
+    "it": "ca*pp*ello",
+    "say": "kahp-*PEL*-lo",
+    "en": "a hat"
+   },
+   "note": "Che bel cappello! = What a nice hat!"
+  },
+  {
+   "kind": "pair",
+   "bg": "#0A9DB5",
+   "bg2": "#27C4D9",
+   "floor": 700,
+   "props": [
+    {
+     "p": "shelf",
+     "c": "#27C4D9",
+     "y": 345,
+     "z": -330
+    },
+    {
+     "p": "word",
+     "w": "SETE",
+     "size": 135,
+     "x": -130,
+     "y": 375,
+     "z": -230
+    },
+    {
+     "p": "word",
+     "w": "SETTE",
+     "hl": [
+      3
+     ],
+     "size": 160,
+     "z": 60
+    },
+    {
+     "p": "glass",
+     "x": 330,
+     "y": 375,
+     "z": -240,
+     "s": 1.05
+    }
+   ],
+   "a": {
+    "it": "sete",
+    "say": "*SEH*-teh",
+    "en": "thirst"
+   },
+   "b": {
+    "it": "se*tt*e",
+    "say": "*SET*-teh",
+    "en": "seven"
+   },
+   "note": "Ho sete. = I'm thirsty.<br>Sono le sette. = It's seven o'clock."
+  },
+  {
+   "kind": "pair",
+   "bg": "#E8267C",
+   "bg2": "#FF5FA3",
+   "floor": 700,
+   "props": [
+    {
+     "p": "shelf",
+     "c": "#FF5FA3",
+     "y": 345,
+     "z": -330
+    },
+    {
+     "p": "word",
+     "w": "CASA",
+     "size": 135,
+     "x": -130,
+     "y": 375,
+     "z": -230
+    },
+    {
+     "p": "word",
+     "w": "CASSA",
+     "hl": [
+      3
+     ],
+     "size": 160,
+     "z": 60
+    },
+    {
+     "p": "house",
+     "x": 350,
+     "y": 375,
+     "z": -240,
+     "s": 0.9,
+     "ry": -0.35
+    },
+    {
+     "p": "coin",
+     "x": -400,
+     "y": 158,
+     "z": 60,
+     "size": 95,
+     "ry": 0.3
+    },
+    {
+     "p": "coin",
+     "x": -205,
+     "y": 158,
+     "z": 60,
+     "size": 78,
+     "ry": -0.3
+    }
+   ],
+   "a": {
+    "it": "casa",
+    "say": "*KAH*-sah",
+    "en": "home"
+   },
+   "b": {
+    "it": "ca*ss*a",
+    "say": "*KAHS*-sah",
+    "en": "the checkout"
+   },
+   "note": "Dov'è la cassa? = Where's the checkout?"
+  },
+  {
+   "kind": "pair",
+   "bg": "#1F9D55",
+   "bg2": "#3CC878",
+   "floor": 700,
+   "props": [
+    {
+     "p": "shelf",
+     "c": "#3CC878",
+     "y": 345,
+     "z": -330
+    },
+    {
+     "p": "word",
+     "w": "SONO",
+     "size": 135,
+     "x": 0,
+     "y": 375,
+     "z": -230
+    },
+    {
+     "p": "word",
+     "w": "SONNO",
+     "hl": [
+      3
+     ],
+     "size": 160,
+     "z": 60,
+     "x": -20
+    },
+    {
+     "p": "bubble",
+     "g": "zzz",
+     "wd": 220,
+     "h": 128,
+     "fs": 72,
+     "x": 385,
+     "y": 150,
+     "z": 60,
+     "ry": -0.2,
+     "c": "#FFD21F"
+    }
+   ],
+   "a": {
+    "it": "sono",
+    "say": "*SO*-no",
+    "en": "I am"
+   },
+   "b": {
+    "it": "so*nn*o",
+    "say": "*SON*-no",
+    "en": "sleepiness"
+   },
+   "note": "Ho sonno. = I'm sleepy.<br>In Italian you *have* sleepiness."
+  },
+  {
+   "kind": "rule",
+   "bg": "#2457F0",
+   "bg2": "#4C82FF",
+   "title": "How to say a *double letter*",
+   "floor": 640,
+   "props": [
+    {
+     "p": "word",
+     "w": "NONNO",
+     "hl": [
+      2,
+      3
+     ],
+     "size": 165,
+     "lift": 0.0,
+     "tilt": 0
+    }
+   ],
+   "steps": [
+    "Say the vowel before it *short*.",
+    "*Hold* the consonant for a beat: non...no.",
+    "Then let it go: *nonno* is grandpa. With one N, *nono* means ninth."
+   ]
+  },
+  {
+   "kind": "save",
+   "bg": "#6A1FE0",
+   "bg2": "#8A3DF5",
+   "title": "One letter, *two words*",
+   "items": [
+    [
+     "capello / ca*pp*ello",
+     "a hair / a hat"
+    ],
+    [
+     "sete / se*tt*e",
+     "thirst / seven"
+    ],
+    [
+     "casa / ca*ss*a",
+     "home / the checkout"
+    ],
+    [
+     "sono / so*nn*o",
+     "I am / sleepiness"
+    ],
+    [
+     "nono / no*nn*o",
+     "ninth / grandpa"
+    ]
+   ]
+  },
+  {
+   "kind": "product",
+   "bg": "#FF5A36",
+   "bg2": "#FF8A5C",
+   "eyebrow": "My pronunciation guide",
+   "title": "Want all the *tricky sounds?*",
+   "ptsTop": 420,
+   "floor": 1060,
+   "pitch": 7,
+   "props": [
+    {
+     "p": "tablet",
+     "img": "sound-3.jpg",
+     "ht": 500,
+     "x": 300,
+     "y": 40,
+     "z": -260,
+     "ry": -0.32,
+     "rz": -0.08
+    },
+    {
+     "p": "tablet",
+     "img": "sound-1.jpg",
+     "ht": 540,
+     "x": 235,
+     "z": 40,
+     "ry": -0.22
+    }
+   ],
+   "points": [
+    "*Sound Italian*, 10 illustrated pages",
+    "76 real words with simple hints",
+    "A quiz with answers and a pocket card",
+    "PDF to keep on your phone"
+   ],
+   "where": "italianbeforeitaly.github.io, under Books"
+  }
+ ]
+}

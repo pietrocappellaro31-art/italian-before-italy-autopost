@@ -1,0 +1,263 @@
+{
+ "date": "2027-01-07",
+ "product": "trip-prep",
+ "lesson": "IBI-C0107",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "#0B63E5",
+   "bg2": "#3D95FF",
+   "title": "They answered in *fast Italian.*",
+   "sub": "5 lines that keep the conversation going",
+   "size": 122,
+   "floor": 1060,
+   "pitch": 11,
+   "props": [
+    {
+     "p": "bubble",
+     "g": "!?#...",
+     "wd": 560,
+     "h": 300,
+     "fs": 130,
+     "x": -110,
+     "y": 70,
+     "z": -60,
+     "ry": 0.2
+    },
+    {
+     "p": "key",
+     "g": "?",
+     "size": 210,
+     "c": "#FF3A2B",
+     "ink": "#fff",
+     "x": 330,
+     "z": 120,
+     "ry": -0.4
+    }
+   ]
+  },
+  {
+   "kind": "line",
+   "bg": "#E3342B",
+   "bg2": "#FF6A4D",
+   "floor": 690,
+   "pitch": 10,
+   "props": [
+    {
+     "p": "key",
+     "g": "?",
+     "size": 330,
+     "ry": 0.35,
+     "s": 1.3,
+     "x": 0.0
+    },
+    {
+     "p": "key",
+     "g": "?",
+     "size": 170,
+     "c": "#FFD21F",
+     "x": 348.0,
+     "z": 90,
+     "ry": -0.4,
+     "s": 1.3
+    },
+    {
+     "p": "key",
+     "g": "?",
+     "size": 130,
+     "c": "#1B1035",
+     "ink": "#fff",
+     "x": -360.0,
+     "z": 100,
+     "ry": 0.5,
+     "s": 1.3
+    }
+   ],
+   "it": "Non ho capito.",
+   "say": "non oh kah-*PEE*-toh",
+   "en": "I didn't understand.",
+   "when": "you're lost. It's polite, and it beats nodding."
+  },
+  {
+   "kind": "line",
+   "bg": "#7A2BE8",
+   "bg2": "#A25BFF",
+   "floor": 720,
+   "pitch": 10,
+   "props": [
+    {
+     "p": "key",
+     "g": "↻",
+     "size": 350,
+     "c": "#FFD21F",
+     "ry": 0.35,
+     "fs": 0.7,
+     "s": 1.3,
+     "x": -50.0
+    },
+    {
+     "p": "bubble",
+     "g": "...",
+     "wd": 230,
+     "h": 150,
+     "fs": 110,
+     "x": 334.0,
+     "z": 60,
+     "y": 60,
+     "ry": -0.3,
+     "s": 1.3
+    }
+   ],
+   "it": "Può ripetere, per favore?",
+   "say": "pwoh ree-*PEH*-teh-reh, pehr fah-*VOH*-reh",
+   "en": "Can you repeat that, please?",
+   "when": "you caught half of it."
+  },
+  {
+   "kind": "line",
+   "bg": "#1F9D55",
+   "bg2": "#3CC878",
+   "floor": 610,
+   "pitch": 10,
+   "props": [
+    {
+     "p": "key",
+     "g": "0.5×",
+     "size": 350,
+     "fs": 0.36,
+     "ry": 0.35,
+     "s": 1.3,
+     "x": -50.0
+    },
+    {
+     "p": "key",
+     "g": "1×",
+     "size": 180,
+     "c": "#1B1035",
+     "ink": "#fff",
+     "x": 322.0,
+     "z": 80,
+     "ry": -0.4,
+     "fs": 0.42,
+     "s": 1.3
+    }
+   ],
+   "it": "Può parlare più lentamente?",
+   "say": "pwoh par-*LAH*-reh pyoo len-tah-*MEN*-teh",
+   "en": "Can you speak more slowly?",
+   "when": "it all sounds like one long word. Add per favore."
+  },
+  {
+   "kind": "line",
+   "bg": "#FF8A00",
+   "bg2": "#FFB02E",
+   "floor": 610,
+   "pitch": 10,
+   "props": [
+    {
+     "p": "menu",
+     "g": "SCONTRINO",
+     "fs": 38,
+     "c": "#1B1035",
+     "lines": [
+      "1 caffè",
+      "1 cornetto",
+      "1 acqua",
+      "Grazie!"
+     ],
+     "ry": 0.3,
+     "x": -70
+    },
+    {
+     "p": "cup",
+     "x": 250,
+     "z": 110,
+     "s": 0.95,
+     "ry": -0.4
+    }
+   ],
+   "it": "Cosa vuol dire \"scontrino\"?",
+   "say": "*KOH*-sah vwol *DEE*-reh skon-*TREE*-noh",
+   "en": "What does \"scontrino\" mean?",
+   "when": "one word blocks you. (Scontrino is the receipt.)"
+  },
+  {
+   "kind": "line",
+   "bg": "#E8267C",
+   "bg2": "#FF5FA3",
+   "floor": 610,
+   "pitch": 10,
+   "props": [
+    {
+     "p": "glass",
+     "s": 1.6,
+     "x": -60
+    },
+    {
+     "p": "straw",
+     "x": -60,
+     "y": 60
+    },
+    {
+     "p": "key",
+     "g": "?",
+     "size": 170,
+     "c": "#FFD21F",
+     "x": 260,
+     "z": 80,
+     "ry": -0.4
+    }
+   ],
+   "it": "Come si dice \"straw\" in italiano?",
+   "say": "*KOH*-meh see *DEE*-cheh, een ee-tah-*LYAH*-no",
+   "en": "How do you say \"straw\" in Italian?",
+   "when": "you know the thing, not the word. (It's cannuccia.)"
+  },
+  {
+   "kind": "save",
+   "bg": "#0B63E5",
+   "bg2": "#2F85FF",
+   "title": "5 lines for when *you're lost*",
+   "items": [
+    [
+     "Non ho capito.",
+     "I didn't understand."
+    ],
+    [
+     "Può ripetere, per favore?",
+     "Can you repeat that, please?"
+    ],
+    [
+     "Può parlare più lentamente?",
+     "Can you speak more slowly?"
+    ],
+    [
+     "Cosa vuol dire...?",
+     "What does ... mean?"
+    ],
+    [
+     "Come si dice... in italiano?",
+     "How do you say ... in Italian?"
+    ]
+   ]
+  },
+  {
+   "kind": "product",
+   "bg": "#FF5A36",
+   "bg2": "#FF8A5C",
+   "eyebrow": "Lessons with Pietro",
+   "title": "Practise your trip *out loud*",
+   "ptsTop": 440,
+   "floor": 1090,
+   "props": [],
+   "pietro": 1,
+   "points": [
+    "*Trip Prep*: 6 private one-hour lessons",
+    "Built around your itinerary",
+    "A phrase sheet to take with you",
+    "Message support until you leave"
+   ],
+   "where": "Book an intro call with me, Pietro"
+  }
+ ]
+}

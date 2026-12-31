@@ -1,0 +1,145 @@
+{
+ "_note": "What the website sells, checked on the live site on 31 Dec 2026. 'site' = [page, text that must still be on it]: carousel.py refuses a deck whose product is gone. No prices on slides.",
+ "sound-book": {
+  "name": "Sound Italian",
+  "eyebrow": "My pronunciation guide",
+  "facts": [
+   "10 illustrated pages",
+   "76 real words with simple hints",
+   "a quiz with answers and a pocket card",
+   "PDF for phone or print"
+  ],
+  "images": [
+   "sound-1.jpg",
+   "sound-2.jpg",
+   "sound-3.jpg",
+   "sound-5.jpg"
+  ],
+  "where": "italianbeforeitaly.github.io, under Books",
+  "site": [
+   "books/index.html",
+   "Sound Italian"
+  ]
+ },
+ "trip-book": {
+  "name": "Italian for the Whole Trip",
+  "eyebrow": "My travel phrase book",
+  "facts": [
+   "129 pages, PDF",
+   "327 phrases and how to say them",
+   "the questions you'll get back",
+   "nine short conversations",
+   "a menu decoder",
+   "a two-week plan before you fly",
+   "five pocket cards for your phone"
+  ],
+  "images": [
+   "trip-1.jpg",
+   "trip-3.jpg",
+   "trip-5.jpg"
+  ],
+  "where": "italianbeforeitaly.github.io, under Books",
+  "site": [
+   "books/index.html",
+   "Italian for the Whole Trip"
+  ]
+ },
+ "kids-book": {
+  "name": "My First Italian Words",
+  "eyebrow": "A picture book to read together",
+  "facts": [
+   "208 pages, for children aged 4 to 8",
+   "more than 150 words and phrases",
+   "a picture and an easy way to say every word",
+   "four short stories, rhymes, games and colouring",
+   "PDF to print or read on a tablet"
+  ],
+  "images": [
+   "kids-1.jpg",
+   "kids-3.jpg",
+   "kids-4.jpg"
+  ],
+  "where": "italianbeforeitaly.github.io, under Books",
+  "site": [
+   "books/index.html",
+   "My First Italian Words"
+  ]
+ },
+ "trip-prep": {
+  "name": "Trip Prep",
+  "eyebrow": "Lessons with Pietro",
+  "facts": [
+   "6 private one-hour lessons over 3 to 4 weeks",
+   "built around your itinerary",
+   "a phrase sheet to take with you",
+   "message support until you leave"
+  ],
+  "images": [],
+  "where": "Book an intro call with me, Pietro",
+  "site": [
+   "index.html",
+   "Trip Prep"
+  ]
+ },
+ "weekly-lessons": {
+  "name": "Weekly lessons",
+  "eyebrow": "Lessons with Pietro",
+  "facts": [
+   "4 private one-hour lessons a month",
+   "your own time in Pietro's week",
+   "topics you choose",
+   "corrections in writing"
+  ],
+  "images": [],
+  "where": "Book an intro call with me, Pietro",
+  "site": [
+   "index.html",
+   "private one-hour lessons"
+  ]
+ },
+ "family": {
+  "name": "Italian for your family",
+  "eyebrow": "Italian for your family",
+  "facts": [
+   "a letter written with you, in natural Italian",
+   "6 private lessons before you visit",
+   "a call with Pietro interpreting both ways"
+  ],
+  "images": [],
+  "where": "italianbeforeitaly.github.io, under Italian family",
+  "site": [
+   "italian-for-family-roots/index.html",
+   "famil"
+  ]
+ },
+ "couples": {
+  "name": "Trip Prep for two",
+  "eyebrow": "Lessons for two",
+  "facts": [
+   "6 one-hour lessons for the two of you",
+   "built around your trip"
+  ],
+  "images": [],
+  "where": "italianbeforeitaly.github.io, Italian for couples",
+  "site": [
+   "italian-for-couples/index.html",
+   "couple"
+  ]
+ },
+ "gift": {
+  "name": "Gift cards for lessons",
+  "eyebrow": "A gift for someone who loves Italy",
+  "facts": [
+   "a gift card to print right after you pay",
+   "single lessons, packages or Trip Prep",
+   "no expiry date",
+   "beginners welcome"
+  ],
+  "images": [],
+  "where": "italianbeforeitaly.github.io, under Gift cards",
+  "site": [
+   "gift/index.html",
+   "gift card"
+  ]
+ }
+}

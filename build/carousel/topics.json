@@ -1,0 +1,158 @@
+{
+ "_note": "Take the first unused topic; add \"used_on\". Ideas only: re-check every Italian word, translation and fact. Rewrite the order when plans/insights-guidance.md says a kind of topic wins. Refill below 4 unused.",
+ "topics": [
+  {
+   "use_on": "2027-01-09",
+   "product": "kids-book",
+   "topic": "First words to teach your child",
+   "hook": "Teach your child 5 Italian words tonight",
+   "lines": [
+    "ciao",
+    "il gatto",
+    "il cane",
+    "la mela",
+    "buonanotte"
+   ]
+  },
+  {
+   "use_on": "2027-01-12",
+   "product": "sound-book",
+   "topic": "C and CH, G and GH",
+   "hook": "C or CH? One letter saves your order",
+   "lines": [
+    "ciao",
+    "bruschetta",
+    "gelato",
+    "spaghetti",
+    "funghi"
+   ]
+  },
+  {
+   "use_on": "2027-01-14",
+   "product": "weekly-lessons",
+   "topic": "False friends",
+   "hook": "These Italian words are lying to you",
+   "lines": [
+    "camera = room",
+    "parenti = relatives",
+    "libreria = bookshop",
+    "fattoria = farm",
+    "peperoni = bell peppers"
+   ]
+  },
+  {
+   "use_on": "2027-01-16",
+   "product": "trip-book",
+   "topic": "What the station loudspeaker says",
+   "hook": "Hear this? Change platform.",
+   "lines": [
+    "in arrivo",
+    "in partenza",
+    "in ritardo",
+    "cancellato",
+    "allontanarsi dalla linea gialla"
+   ]
+  },
+  {
+   "use_on": "2027-01-19",
+   "product": "family",
+   "topic": "Meeting Italian relatives",
+   "hook": "What do you say at nonna's door?",
+   "lines": [
+    "Permesso!",
+    "Che buon profumo!",
+    "Questo è per te.",
+    "Ne vuoi ancora?",
+    "Sono pieno. / Sono piena."
+   ]
+  },
+  {
+   "use_on": "2027-01-21",
+   "product": "trip-prep",
+   "topic": "Tu or Lei",
+   "hook": "Same question, two Italians",
+   "lines": [
+    "Come stai? / Come sta?",
+    "Scusa / Scusi",
+    "Puoi...? / Può...?",
+    "Ti piace? / Le piace?"
+   ]
+  },
+  {
+   "use_on": "2027-01-23",
+   "product": "sound-book",
+   "topic": "GN and GLI",
+   "hook": "Say gnocchi without fear",
+   "lines": [
+    "gnocchi",
+    "lasagne",
+    "bagno",
+    "famiglia",
+    "tagliatelle"
+   ]
+  },
+  {
+   "use_on": "2027-01-26",
+   "product": "trip-book",
+   "topic": "Signs you will see",
+   "hook": "Push or pull? Italian doors will test you",
+   "lines": [
+    "tirare",
+    "spingere",
+    "entrata",
+    "uscita",
+    "chiuso",
+    "guasto"
+   ]
+  },
+  {
+   "use_on": "2027-01-28",
+   "product": "weekly-lessons",
+   "topic": "Avere, not essere",
+   "hook": "You don't say \"I am\" for these",
+   "lines": [
+    "ho fame",
+    "ho sete",
+    "ho freddo",
+    "ho caldo",
+    "ho sonno"
+   ]
+  },
+  {
+   "use_on": "2027-01-30",
+   "product": "couples",
+   "topic": "Valentine's Day in Italian",
+   "hook": "Ti amo or ti voglio bene?",
+   "lines": [
+    "ti amo",
+    "ti voglio bene",
+    "mi manchi",
+    "amore mio",
+    "un tavolo per due"
+   ]
+  },
+  {
+   "use_on": "2027-02-02",
+   "product": "gift",
+   "topic": "Valentine's gift",
+   "hook": "For the one who dreams of Italy",
+   "lines": [
+    "un regalo per te",
+    "buon San Valentino",
+    "andiamo in Italia!"
+   ]
+  },
+  {
+   "use_on": "2027-02-04",
+   "product": "trip-prep",
+   "topic": "At the pharmacy",
+   "hook": "Where does it hurt? Say it in Italian",
+   "lines": [
+    "Ho mal di testa.",
+    "Ho mal di pancia.",
+    "Ho mal di gola.",
+    "Ha qualcosa per...?"
+   ]
+  }
+ ]
+}
