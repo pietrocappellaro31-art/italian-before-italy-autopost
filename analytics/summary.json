@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-31T13:02:13+00:00",
+ "generated_utc": "2026-12-31T17:52:37+00:00",
  "days": 7,
- "followers": 235,
- "followers_gained": 28,
+ "followers": 236,
+ "followers_gained": 29,
  "by_type": {
   "reel": {
-   "reach": 236.7,
-   "views": 272.5,
+   "reach": 226.3,
+   "views": 260.1,
    "saved": 1.9,
    "shares": 0.5,
-   "likes": 3.6,
+   "likes": 3.5,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.21,
+   "score_pct": 1.16,
    "posts": 14
   },
   "carousel": {},
@@ -32,16 +32,16 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 0.0,
-   "views": 0.0,
-   "saved": 0.0,
+   "reach": 75.5,
+   "views": 88.0,
+   "saved": 0.5,
    "shares": 0.0,
-   "likes": 0.0,
+   "likes": 1.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.0,
-   "posts": 1
+   "score_pct": 0.33,
+   "posts": 2
   },
   "carousel": {},
   "story": {
@@ -58,33 +58,21 @@
   }
  },
  "by_slot": {
-  "reel 10:07": {
-   "reach": 151.0,
-   "views": 176.0,
-   "saved": 1.0,
-   "shares": 0.0,
+  "reel 12:35": {
+   "reach": 95.0,
+   "views": 113.7,
+   "saved": 1.3,
+   "shares": 0.3,
    "likes": 2.0,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.66,
-   "posts": 1
-  },
-  "reel 12:35": {
-   "reach": 110.7,
-   "views": 132.7,
-   "saved": 1.5,
-   "shares": 0.3,
-   "likes": 2.3,
-   "comments": 0.0,
-   "follows": 0.0,
-   "profile_visits": 0.0,
-   "score_pct": 1.72,
-   "posts": 6
+   "score_pct": 1.48,
+   "posts": 7
   },
   "reel 19:05": {
-   "reach": 357.0,
-   "views": 406.1,
+   "reach": 357.6,
+   "views": 406.6,
    "saved": 2.4,
    "shares": 0.7,
    "likes": 5.0,
@@ -151,11 +139,6 @@
    "reach": 1024
   },
   {
-   "id": "2026-12-24-r-sono-pieno",
-   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "reach": 151
-  },
-  {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
    "reach": 142
@@ -164,6 +147,11 @@
    "id": "2026-12-27-r-quanto-ci-vuole",
    "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
    "reach": 132
+  },
+  {
+   "id": "2026-12-29-r-pesce-or-pesche",
+   "title": "Pesce or pesche? Type the one you'd eat for dessert in the comments.",
+   "reach": 125
   }
  ],
  "bottom_by_score": [
@@ -177,13 +165,13 @@
    "id": "2026-12-30-r-buon-anno-double-n",
    "title": "Buon anno: one N or two? Type the number in the comments.",
    "score_pct": 0.0,
-   "reach": 51
+   "reach": 55
   },
   {
-   "id": "2026-12-28-r-spaghetti-hard-g",
-   "title": "Spaghetti: hard G or soft G? Type 1 for hard or 2 for soft in the comments.",
-   "score_pct": 0.39,
-   "reach": 1024
+   "id": "2026-12-31-r-brindisi-toast-or-city",
+   "title": "Brindisi: a toast, or a city? Write the one you'll say at midnight in the comments.",
+   "score_pct": 0.0,
+   "reach": 0
   }
  ],
  "account_daily": {
@@ -236,11 +224,11 @@
    "website_clicks": 0
   },
   "2026-12-31": {
-   "accounts_engaged": 4,
+   "accounts_engaged": 5,
    "follows_and_unfollows": null,
-   "profile_views": 22,
-   "reach": 139,
-   "total_interactions": 4,
+   "profile_views": 28,
+   "reach": 146,
+   "total_interactions": 5,
    "website_clicks": 0
   }
  },
@@ -254,16 +242,6 @@
    "pct_watched": null,
    "skip_rate": 67.5,
    "reach": 120
-  },
-  {
-   "id": "2026-12-24-r-sono-pieno",
-   "title": "Christmas lunch in Italy and the panettone keeps coming. How do you say \"I'm full\"? Write ",
-   "slot": "10:07",
-   "seconds": 0,
-   "avg_watch_s": 5.7,
-   "pct_watched": null,
-   "skip_rate": 62.8,
-   "reach": 151
   },
   {
    "id": "2026-12-25-r-non-dovevi",
@@ -350,10 +328,10 @@
    "title": "Pesce or pesche? Type the one you'd eat for dessert in the comments.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.2,
+   "avg_watch_s": 4.5,
    "pct_watched": null,
    "skip_rate": 65.1,
-   "reach": 124
+   "reach": 125
   },
   {
    "id": "2026-12-30-r-a-che-ora",
@@ -372,8 +350,8 @@
    "seconds": 0,
    "avg_watch_s": 2.6,
    "pct_watched": null,
-   "skip_rate": 82,
-   "reach": 51
+   "skip_rate": 81.1,
+   "reach": 55
   }
  ]
 }

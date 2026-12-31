@@ -17,8 +17,8 @@
     "saves": 0,
     "avg_watch_ms": 4111,
     "total_watch_ms": 230257,
-    "hours_live": 19.3,
-    "read_utc": "2026-12-31T13:02:13+00:00"
+    "hours_live": 24.2,
+    "read_utc": "2026-12-31T17:52:36+00:00"
    }
   },
   {
@@ -30,16 +30,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 59,
-    "reach": 51,
+    "views": 62,
+    "reach": 55,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 2622,
-    "total_watch_ms": 133746,
-    "hours_live": 12.4,
-    "read_utc": "2026-12-31T13:02:13+00:00"
+    "avg_watch_ms": 2573,
+    "total_watch_ms": 138988,
+    "hours_live": 17.2,
+    "read_utc": "2026-12-31T17:52:36+00:00"
    }
   },
   {
@@ -49,7 +49,19 @@
    "category": "italian",
    "published_utc": "2026-12-31T17:42:29+00:00",
    "music": false,
-   "reason": "own music"
+   "reason": "own music",
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_ms": 0,
+    "total_watch_ms": 0,
+    "hours_live": 0.2,
+    "read_utc": "2026-12-31T17:52:36+00:00"
+   }
   }
  ]
 }
