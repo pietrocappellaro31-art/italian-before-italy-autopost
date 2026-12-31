@@ -39,7 +39,7 @@ guess before the answer.
 ## Safe zones (1080x1920)
 Text y 270 to 1250, except the caption line (y 1345) and the handle or credit (y 1436 to 1455), all at least 65 px from the sides. Nothing important right of
 x 950 between y 1000 and 1500. Meter y 262 to 312. Bubbles are centred near y 470 to 480, so keep faces below about y 640: lower the camera or the figures, do not shrink them.
-Cover: everything that matters inside y 420 to 1500, a question of two to four words plus the Fox.
+Cover: rendered in 3D with `build/covers3d/` (read its README). Everything that matters inside y 420 to 1500, a question of two to four words plus the Fox.
 
 ## Build
 ```

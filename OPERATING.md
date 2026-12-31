@@ -39,6 +39,8 @@ fails, the finished Reel posts with its own music. Facebook and YouTube always g
   (about 65) is never published.
 - OWNER RULE 24 Dec 2026, still in force: two Reels EVERY day, each 80/100 or more. No Story-only day, no Reel below 80.
 - Length 25 to 36 s. Original drawings only; the videos that inspired the format belong to others, so never copy their characters or lines.
+- OWNER REQUEST 31 Dec 2026 ("better covers for the reels - more colorful"): the cover is a bright 3D scene made with `build/covers3d/`. Read
+  `build/covers3d/README.md` and render it after the film; it replaces the flat `cover()` image. Overcharged is ready: scene `overcharged`.
 - Cover: its own designed image (a two to four word question plus the Fox), everything essential inside the centred 1:1
   square, so it also survives the 3:4 grid crop. Covers are scored on curiosity 20, thumbnail readability 20, artwork 15, colour and
   composition 15, grid fit 15, brand 10, follow potential 5; minimum 80.
