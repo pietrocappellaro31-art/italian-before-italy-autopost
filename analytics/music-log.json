@@ -9,16 +9,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 69,
-    "reach": 57,
+    "views": 71,
+    "reach": 58,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "avg_watch_ms": 4111,
-    "total_watch_ms": 230257,
-    "hours_live": 38.5,
-    "read_utc": "2027-01-01T08:10:26+00:00"
+    "avg_watch_ms": 4097,
+    "total_watch_ms": 233554,
+    "hours_live": 48.5,
+    "read_utc": "2027-01-01T18:09:13+00:00"
    }
   },
   {
@@ -30,16 +30,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 79,
-    "reach": 67,
+    "views": 85,
+    "reach": 69,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 3143,
-    "total_watch_ms": 210581,
-    "hours_live": 31.5,
-    "read_utc": "2027-01-01T08:10:26+00:00"
+    "avg_watch_ms": 3304,
+    "total_watch_ms": 228022,
+    "hours_live": 41.5,
+    "read_utc": "2027-01-01T18:09:13+00:00"
    }
   },
   {
@@ -51,16 +51,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 132,
-    "reach": 120,
+    "views": 140,
+    "reach": 128,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 8450,
-    "total_watch_ms": 1030980,
-    "hours_live": 14.5,
-    "read_utc": "2027-01-01T08:10:26+00:00"
+    "avg_watch_ms": 8463,
+    "total_watch_ms": 1108774,
+    "hours_live": 24.4,
+    "read_utc": "2027-01-01T18:09:13+00:00"
    }
   },
   {
@@ -72,16 +72,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 160,
-    "reach": 138,
+    "views": 175,
+    "reach": 152,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 25116,
-    "total_watch_ms": 3441028,
-    "hours_live": 7.5,
-    "read_utc": "2027-01-01T08:10:26+00:00"
+    "avg_watch_ms": 23043,
+    "total_watch_ms": 3502634,
+    "hours_live": 17.5,
+    "read_utc": "2027-01-01T18:09:13+00:00"
    }
   }
  ]
