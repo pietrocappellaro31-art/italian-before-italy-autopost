@@ -4605,6 +4605,66 @@
       "last_attempt_utc": "2027-01-01T00:39:40+00:00"
     },
     {
+      "id": "2027-01-01-s-buon-anno",
+      "lesson_id": "IBI-S0101",
+      "type": "story",
+      "scheduled_utc": "2027-01-01T12:30:00Z",
+      "media": [
+        "2027-01-01-s-buon-anno.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2027-01-01",
+      "asset_hashes": {
+        "2027-01-01-s-buon-anno.jpg": "7eff45c7aad4a3cb4b15ee7d69bd99390a3bf4ce2c80b0e94c7034620181a8ee"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2027-01-01-r-non-ho-capito-breakfast",
+      "lesson_id": "IBI-R0101A",
+      "type": "reel",
+      "scheduled_utc": "2027-01-01T17:35:00Z",
+      "media": [
+        "2027-01-01-r-non-ho-capito-breakfast.mp4"
+      ],
+      "caption_file": "build/captions/2027-01-01-r-non-ho-capito-breakfast.clean.txt",
+      "cover": "2027-01-01-r-non-ho-capito-breakfast-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2027-01-01",
+      "asset_hashes": {
+        "2027-01-01-r-non-ho-capito-breakfast.mp4": "d16b23be70b4e46dfe328ded8022dcb9863665f12b6c6206a8c37a824e0666f9",
+        "2027-01-01-r-non-ho-capito-breakfast-cover.jpg": "b0d071adc7edb38a5d7ce7f0fd275f6ef5146db8cc7c78fb341e0f876993f422",
+        "caption": "af52cb0553440689ca2dce5f23a5f9cba00863a7f5442983ea5bf85b233a1ad9",
+        "2027-01-01-r-non-ho-capito-breakfast-clean.mp4": "27c8535564ce1627fd838429de7c311509cf565abb3c0babab0a9af963cba70b"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "video_clean": "2027-01-01-r-non-ho-capito-breakfast-clean.mp4"
+    },
+    {
       "id": "2027-01-01-s-promo-trip-prep-1",
       "lesson_id": "IBI-PROMO",
       "type": "story",
@@ -4631,6 +4691,38 @@
       "published_at_utc": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "2027-01-01-r-al-banco-overcharged",
+      "lesson_id": "IBI-R0101B",
+      "type": "reel",
+      "scheduled_utc": "2027-01-02T00:05:00Z",
+      "media": [
+        "2027-01-01-r-al-banco-overcharged.mp4"
+      ],
+      "caption_file": "build/captions/2027-01-01-r-al-banco-overcharged.clean.txt",
+      "cover": "2027-01-01-r-al-banco-overcharged-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2027-01-01",
+      "asset_hashes": {
+        "2027-01-01-r-al-banco-overcharged.mp4": "ddeafa85a38b0b4c322ecba1640e1c3c13b200c1d7557f3ccab72903949b8425",
+        "2027-01-01-r-al-banco-overcharged-cover.jpg": "e06dbd58cee5a918331d4ef7068cbffa098d6e8d0038eaf7132cd82ea34242db",
+        "caption": "687145d43391c4f81cc959bf45d115e41f8ec7007142d3554f025ab88a49ff2c",
+        "2027-01-01-r-al-banco-overcharged-clean.mp4": "59d6f99a87a867950b68d046565200b48b4a0b1e864c729a49b61fb9f25a87a5"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "video_clean": "2027-01-01-r-al-banco-overcharged-clean.mp4"
     },
     {
       "id": "2027-01-02-c-double-letters-sound-book",

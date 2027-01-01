@@ -359,3 +359,22 @@ def render(out, draft=False):
     o = bpy.data.objects.new("c", cam); sc.collection.objects.link(o); o.location = (0, -CAM, 0); o.rotation_euler = (math.pi / 2, 0, 0); sc.camera = o
     sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 93
     sc.render.filepath = os.path.abspath(out); bpy.ops.render.render(write_still=True)
+
+
+# ---- 1 Jan 2027, breakfast: croissant and hotel desk bell ----
+def croissant(loc, scale=1.0, rot=(0, 0, 0)):
+    g = group(loc, rot, scale); a = mat("#EEA040", .35, .6); b = mat("#C8721F", .38, .5)
+    n = 7
+    for i in range(n):
+        k = i / (n - 1); ang = math.pi * (.12 + .76 * k); r = .2 + .5 * math.sin(k * math.pi)
+        ball(a if i % 2 == 0 else b, (math.cos(ang) * 1.25, 0, math.sin(ang) * .9 - .3), (r * .62, r * .95, r), rot=(0, math.pi / 2 - ang, 0), parent=g)
+    return g
+
+
+def bell(loc, scale=1.0, rot=(0, 0, 0)):
+    g = group(loc, rot, scale); gd = mat("#FFC21A", .16, .5, metal=1.0); ch = mat("#E8ECF5", .12, .5, metal=1.0)
+    cone(mat("#1C2340", .3, .6), (0, 0, .1), 1.32, 1.32, .22, parent=g)
+    lathe(gd, [(0, .2), (1.05, .2), (1.03, .45), (.92, .75), (.66, .98), (.35, 1.1), (0, 1.13)], parent=g)
+    cone(ch, (0, 0, 1.3), .08, .08, .36, parent=g)
+    ball(ch, (0, 0, 1.5), (.24, .24, .1), parent=g)
+    return g
