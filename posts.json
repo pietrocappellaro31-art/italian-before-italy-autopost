@@ -4625,10 +4625,10 @@
       "promo": false,
       "trial": false,
       "experiment": null,
-      "status": "publish_pending",
+      "status": "published",
       "container_id": "17913035697395055",
-      "published_id": null,
-      "published_at_utc": null,
+      "published_id": "17916124017598916",
+      "published_at_utc": "2027-01-01T12:40:04+00:00",
       "attempts": 1,
       "last_error": null,
       "last_attempt_utc": "2027-01-01T12:39:54+00:00"
