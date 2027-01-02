@@ -378,3 +378,32 @@ def bell(loc, scale=1.0, rot=(0, 0, 0)):
     cone(ch, (0, 0, 1.3), .08, .08, .36, parent=g)
     ball(ch, (0, 0, 1.5), (.24, .24, .1), parent=g)
     return g
+
+
+# ---- 2 Jan 2027: a warm paper bag of chestnuts, water bottles ----
+def nut_bag(loc, scale=1.0, rot=(0, 0, 0)):
+    g = group(loc, rot, scale); pap = mat("#F2D9A6", .7, .1); nut = mat("#7A3A16", .22, 1.0); nut2 = mat("#8E4A1E", .22, 1.0)
+    lathe(pap, [(0, -1.6), (.08, -1.55), (1.05, .9), (1.1, 1.0), (1.0, 1.0), (0, .6)], parent=g)
+    lathe(mat(RED, .4, .3), [(1.02, .72), (1.1, .72), (1.13, .9), (1.05, .9)], parent=g)
+    rnd = random.Random(3)
+    for i in range(7):
+        a = i * 2 * math.pi / 7; r = .55 if i else 0
+        ball(nut if i % 2 else nut2, (r * math.cos(a), r * math.sin(a), 1.05 + (.25 if i == 0 else rnd.uniform(0, .12))), (.36, .32, .3), (0, rnd.uniform(-.5, .5), a), parent=g)
+        ball(mat("#E9C27A", .6, 0), (r * math.cos(a), r * math.sin(a) - .12, .88 + (.25 if i == 0 else 0)), (.26, .22, .1), parent=g)
+    for i in range(3):
+        ball(mat(WHITE, .9, 0, glass=True), (-.3 + i * .3, 0, 1.9 + i * .45), .28 + i * .08, parent=g)
+    return g
+
+
+def bottle(loc, scale=1.0, rot=(0, 0, 0), cap=BLUE, label="NATURALE", fizz=False):
+    g = group(loc, rot, scale); gl = mat("#DDF4FF", .04, 1, glass=True)
+    lathe(gl, [(0, -2.0), (.78, -2.0), (.86, -1.85), (.86, .55), (.55, 1.35), (.3, 1.85), (.3, 2.25), (0, 2.25)], parent=g)
+    lathe(mat("#9ED8FF", .1, .6), [(0, -1.9), (.78, -1.9), (.78, .3), (0, .3)], parent=g)
+    cone(mat(cap, .3, .6), (0, 0, 2.4), .36, .36, .35, parent=g, bevel=.05)
+    lathe(mat(cap, .35, .4), [(.885, -1.1), (.89, -1.1), (.89, .0), (.885, .0)], parent=g)
+    words(label, (0, -.93, -.55), width=1.45, face=WHITE, side=WHITE, back=None, depth=.06, parent=g)
+    if fizz:
+        rnd = random.Random(8)
+        for i in range(12):
+            ball(mat(WHITE, .2, .6), (rnd.uniform(-.5, .5), -.2, rnd.uniform(-1.7, .3)), rnd.uniform(.05, .11), parent=g)
+    return g

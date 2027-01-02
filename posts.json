@@ -4729,6 +4729,34 @@
       "last_attempt_utc": "2027-01-02T00:40:58+00:00"
     },
     {
+      "id": "2027-01-02-s-ho-fame",
+      "lesson_id": "IBI-S0102",
+      "type": "story",
+      "scheduled_utc": "2027-01-02T12:30:00Z",
+      "media": [
+        "2027-01-02-s-ho-fame.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2027-01-02",
+      "asset_hashes": {
+        "2027-01-02-s-ho-fame.jpg": "d6965d733d2b9659bf968d369ce873bf17e0d81e36952a317e41d084b6268250"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
       "id": "2027-01-02-c-double-letters-sound-book",
       "lesson_id": "IBI-C0102",
       "type": "carousel",
@@ -4770,6 +4798,98 @@
       "published_at_utc": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "2027-01-02-r-ho-freddo-chestnuts",
+      "lesson_id": "IBI-R0102A",
+      "type": "reel",
+      "scheduled_utc": "2027-01-02T17:35:00Z",
+      "media": [
+        "2027-01-02-r-ho-freddo-chestnuts.mp4"
+      ],
+      "caption_file": "build/captions/2027-01-02-r-ho-freddo-chestnuts.clean.txt",
+      "cover": "2027-01-02-r-ho-freddo-chestnuts-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2027-01-02",
+      "asset_hashes": {
+        "2027-01-02-r-ho-freddo-chestnuts.mp4": "a4a13e281bd1e5517a1897a2f1cff9e27e863fbbe78bdad03542e9c8c5519230",
+        "2027-01-02-r-ho-freddo-chestnuts-cover.jpg": "136e07a4f32b8c506c6154208dd5f8d3996002f0e4013fe90fe4566c8958797c",
+        "caption": "ba08351ef5d414642d1715a01ad33af273138928540b0e34876410faeac88c9c",
+        "2027-01-02-r-ho-freddo-chestnuts-clean.mp4": "01bfd2fc9647973c61fccca46a8493f67b79afde64542337dbd446e52fc78202"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "video_clean": "2027-01-02-r-ho-freddo-chestnuts-clean.mp4"
+    },
+    {
+      "id": "2027-01-02-s-promo-trip-book-1",
+      "lesson_id": "IBI-PROMO",
+      "type": "story",
+      "scheduled_utc": "2027-01-02T23:30:00Z",
+      "media": [
+        "2027-01-02-s-promo-trip-book-1.jpg"
+      ],
+      "caption_file": null,
+      "cover": null,
+      "audio_kind": "none",
+      "ai_generated": false,
+      "approval_id": "AUTO-2027-01-02",
+      "asset_hashes": {
+        "2027-01-02-s-promo-trip-book-1.jpg": "9be3bcbbba82db4445d03e53d2180ff8c61b0bd964f3dbf48cb256955ddfab99"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": true,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2027-01-02-r-naturale-o-frizzante",
+      "lesson_id": "IBI-R0102B",
+      "type": "reel",
+      "scheduled_utc": "2027-01-03T00:05:00Z",
+      "media": [
+        "2027-01-02-r-naturale-o-frizzante.mp4"
+      ],
+      "caption_file": "build/captions/2027-01-02-r-naturale-o-frizzante.clean.txt",
+      "cover": "2027-01-02-r-naturale-o-frizzante-cover.jpg",
+      "audio_kind": "native_recording",
+      "ai_generated": true,
+      "approval_id": "AUTO-2027-01-02",
+      "asset_hashes": {
+        "2027-01-02-r-naturale-o-frizzante.mp4": "5ed9fb1e97eac1331e4d93a661cadceb66a89f4c20ba7295d0b1d420afd62e02",
+        "2027-01-02-r-naturale-o-frizzante-cover.jpg": "079ac80f6e4bab2205421a1b7a6b65028565575a39af78cce28e66a692147bcc",
+        "caption": "f10cc8ead910e20b13e0cad44086e659a86166066f739ac111a6ed65966a12db",
+        "2027-01-02-r-naturale-o-frizzante-clean.mp4": "fab999ffbd678490cefdbadbc5ebae0b8e951a6ddf89442cbdb2aa157aa7a269"
+      },
+      "requires_published": null,
+      "cap_exempt": null,
+      "promo": false,
+      "trial": false,
+      "experiment": null,
+      "status": "approved",
+      "container_id": null,
+      "published_id": null,
+      "published_at_utc": null,
+      "attempts": 0,
+      "last_error": null,
+      "video_clean": "2027-01-02-r-naturale-o-frizzante-clean.mp4"
     },
     {
       "id": "2027-01-05-c-waiter-questions-trip-book",

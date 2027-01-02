@@ -1,0 +1,28 @@
+{
+ "look": "3d",
+ "title": "I am cold?",
+ "lesson_groups": ["cold_weather"],
+ "narration": {
+  "n1": "If I wanted you to freeze in Italy,",
+  "n2": "I wouldn't steal your coat.",
+  "n3": "I'd let you translate three little words.",
+  "n4": "You're shivering. The chestnut lady is kind.",
+  "n5": "So you translate. I am cold. Word for word.",
+  "n6": "To her, that can sound like you're a cold person.",
+  "n7": "While she blinks, the last warm bag? Mine.",
+  "n8": "In Italian, you don't be cold. You have cold.",
+  "n9": "Want to beat me? Say you have it.",
+  "n10": "Then blame the weather. In Italian, it does the cold.",
+  "n11": "Follow Italian Before Italy,",
+  "n12": "for the lines I hope you never learn."
+ },
+ "clips": {"c1": "IBI-W05-027", "c2": "IBI-W05-026", "c3": "IBI-W05-025"},
+ "order": [["n1",0.1],["n2",0.12],["n3",0.95],["n4",0.3],["c1",0.2],["n5",0.35],["n6",0.25],["n7",0.25],["n8",0.3],["n9",0.3],["c2",0.2],["n10",0.6],["c3",0.2],["n11",0.75],["n12",0.06]],
+ "tail": 1.5,
+ "music": {"style": "spy", "bpm": 112, "semitones": -2, "drums_from": "n9", "stops": [["n2.end-0.1","n3-0.2"]]},
+ "sfx": [["boom","0",0.6],["whoosh","n2-0.26",0.55],["boom","n2.end-0.1",0.75],["whoosh","n3-0.26",0.55],["pop","n3+0.6",0.4],["pop","n3+0.8",0.4],["pop","n3+1.0",0.4],
+  ["whoosh","n4-0.26",0.55],["chime","n4+0.4",0.3],["whoosh","c1-0.26",0.5],["whoosh","n5-0.26",0.55],["ding","n5.end-0.4",0.4],
+  ["whoosh","n6-0.26",0.55],["swoop_down","n6+0.6",0.4],["whoosh","n7-0.26",0.55],["kaching","n7.end-0.2",0.5],
+  ["whoosh","n8-0.26",0.55],["chime","n8+0.2",0.35],["rewind","n9-0.35",0.35],["whoosh","c2-0.26",0.55],["reveal","c2.end-0.05",0.5],
+  ["whoosh","n10-0.26",0.55],["whoosh","c3-0.26",0.55],["reveal","c3.end-0.05",0.5],["lock_click","c3.end+0.3",0.5],["whoosh","n11-0.26",0.7]]
+}
