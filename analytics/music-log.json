@@ -9,16 +9,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 71,
-    "reach": 58,
+    "views": 74,
+    "reach": 60,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "avg_watch_ms": 4097,
-    "total_watch_ms": 233554,
-    "hours_live": 48.5,
-    "read_utc": "2027-01-01T18:09:13+00:00"
+    "avg_watch_ms": 4783,
+    "total_watch_ms": 282245,
+    "hours_live": 62.0,
+    "read_utc": "2027-01-02T07:43:16+00:00"
    }
   },
   {
@@ -30,16 +30,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 85,
-    "reach": 69,
+    "views": 87,
+    "reach": 71,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 3304,
-    "total_watch_ms": 228022,
-    "hours_live": 41.5,
-    "read_utc": "2027-01-01T18:09:13+00:00"
+    "avg_watch_ms": 3258,
+    "total_watch_ms": 231351,
+    "hours_live": 55.0,
+    "read_utc": "2027-01-02T07:43:16+00:00"
    }
   },
   {
@@ -51,16 +51,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 140,
-    "reach": 128,
+    "views": 146,
+    "reach": 131,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 8463,
-    "total_watch_ms": 1108774,
-    "hours_live": 24.4,
-    "read_utc": "2027-01-01T18:09:13+00:00"
+    "avg_watch_ms": 8780,
+    "total_watch_ms": 1176582,
+    "hours_live": 38.0,
+    "read_utc": "2027-01-02T07:43:16+00:00"
    }
   },
   {
@@ -72,16 +72,16 @@
    "music": false,
    "reason": "own music",
    "metrics": {
-    "views": 175,
-    "reach": 152,
+    "views": 215,
+    "reach": 189,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_ms": 23043,
-    "total_watch_ms": 3502634,
-    "hours_live": 17.5,
-    "read_utc": "2027-01-01T18:09:13+00:00"
+    "avg_watch_ms": 20259,
+    "total_watch_ms": 3828955,
+    "hours_live": 31.0,
+    "read_utc": "2027-01-02T07:43:16+00:00"
    }
   },
   {
@@ -91,7 +91,19 @@
    "category": "italian",
    "published_utc": "2027-01-01T19:00:50+00:00",
    "music": false,
-   "reason": "own music"
+   "reason": "own music",
+   "metrics": {
+    "views": 135,
+    "reach": 123,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_ms": 9810,
+    "total_watch_ms": 1196886,
+    "hours_live": 12.7,
+    "read_utc": "2027-01-02T07:43:16+00:00"
+   }
   },
   {
    "account": "italianbeforeitaly",
@@ -100,7 +112,19 @@
    "category": "italian",
    "published_utc": "2027-01-02T00:42:05+00:00",
    "music": false,
-   "reason": "own music"
+   "reason": "own music",
+   "metrics": {
+    "views": 281,
+    "reach": 244,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 2,
+    "avg_watch_ms": 13532,
+    "total_watch_ms": 3274958,
+    "hours_live": 7.0,
+    "read_utc": "2027-01-02T07:43:16+00:00"
+   }
   }
  ]
 }

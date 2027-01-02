@@ -1,25 +1,25 @@
 {
- "generated_utc": "2027-01-01T18:09:13+00:00",
+ "generated_utc": "2027-01-02T07:43:16+00:00",
  "days": 7,
- "followers": 240,
+ "followers": 241,
  "followers_gained": 29,
  "by_type": {
   "reel": {
-   "reach": 250.7,
-   "views": 287.9,
-   "saved": 1.8,
-   "shares": 0.5,
-   "likes": 3.8,
+   "reach": 254.3,
+   "views": 291.6,
+   "saved": 1.7,
+   "shares": 0.4,
+   "likes": 3.4,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.01,
-   "posts": 13
+   "score_pct": 0.86,
+   "posts": 14
   },
   "carousel": {},
   "story": {
-   "reach": 6.3,
-   "views": 7.7,
+   "reach": 7.3,
+   "views": 9.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -32,16 +32,16 @@
  },
  "by_type_previous": {
   "reel": {
-   "reach": 89.8,
-   "views": 104.5,
+   "reach": 96.6,
+   "views": 115.6,
    "saved": 1.0,
-   "shares": 0.0,
-   "likes": 1.0,
+   "shares": 0.2,
+   "likes": 1.2,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.94,
-   "posts": 4
+   "score_pct": 1.08,
+   "posts": 5
   },
   "carousel": {},
   "story": {
@@ -59,32 +59,32 @@
  },
  "by_slot": {
   "reel 12:35": {
-   "reach": 117.8,
-   "views": 139.2,
-   "saved": 1.2,
+   "reach": 120.0,
+   "views": 141.9,
+   "saved": 1.0,
    "shares": 0.3,
-   "likes": 2.5,
+   "likes": 2.1,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 1.34,
-   "posts": 6
+   "score_pct": 1.13,
+   "posts": 7
   },
   "reel 19:05": {
-   "reach": 364.6,
-   "views": 415.4,
-   "saved": 2.3,
-   "shares": 0.7,
-   "likes": 4.9,
+   "reach": 388.6,
+   "views": 441.3,
+   "saved": 2.4,
+   "shares": 0.6,
+   "likes": 4.7,
    "comments": 0.0,
    "follows": 0.0,
    "profile_visits": 0.0,
-   "score_pct": 0.72,
+   "score_pct": 0.6,
    "posts": 7
   },
   "story 07:30": {
-   "reach": 6.3,
-   "views": 7.7,
+   "reach": 7.3,
+   "views": 9.3,
    "saved": 0.0,
    "shares": 0.0,
    "likes": 0.0,
@@ -93,65 +93,77 @@
    "profile_visits": 0.1,
    "score_pct": 0.0,
    "posts": 7
+  },
+  "story 18:30": {
+   "reach": 0.0,
+   "views": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "follows": 0.0,
+   "profile_visits": 0.0,
+   "score_pct": 0.0,
+   "posts": 1
   }
  },
  "top_by_score": [
   {
    "id": "2026-12-28-r-questo-autobus",
    "title": "Is this your bus? How do you ask if it goes to the city centre? A or B? Write it in the co",
-   "score_pct": 2.48,
-   "reach": 121
+   "score_pct": 2.46,
+   "reach": 122
   },
   {
    "id": "2026-12-29-r-fermata-or-biglietto",
    "title": "Fermata or biglietto? Type the word that means \"ticket\" in the comments.",
-   "score_pct": 1.79,
-   "reach": 112
+   "score_pct": 1.77,
+   "reach": 113
   },
   {
    "id": "2026-12-30-r-a-che-ora",
    "title": "Where, or what time? Type the Italian words that mean \"what time\" in the comments.",
-   "score_pct": 1.72,
-   "reach": 58
-  },
-  {
-   "id": "2026-12-25-r-questo-or-questa",
-   "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
-   "score_pct": 1.68,
-   "reach": 119
+   "score_pct": 1.67,
+   "reach": 60
   },
   {
    "id": "2026-12-29-r-pesce-or-pesche",
    "title": "Pesce or pesche? Type the one you'd eat for dessert in the comments.",
-   "score_pct": 1.59,
-   "reach": 126
+   "score_pct": 1.56,
+   "reach": 128
+  },
+  {
+   "id": "2026-12-27-r-quanto-ci-vuole",
+   "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
+   "score_pct": 1.5,
+   "reach": 133
   }
  ],
  "top_by_reach": [
   {
    "id": "2026-12-26-r-capello-or-cappello",
    "title": "Capello or cappello: one P is a hair, two Ps is a hat. Which do you wear? Answer in the co",
-   "reach": 1074
+   "reach": 1075
   },
   {
    "id": "2026-12-28-r-spaghetti-hard-g",
    "title": "Spaghetti: hard G or soft G? Type 1 for hard or 2 for soft in the comments.",
-   "reach": 1026
+   "reach": 1028
+  },
+  {
+   "id": "2027-01-01-r-al-banco-overcharged",
+   "title": "Overcharged in Italy? Counter or table: which one would you pick? Write it in the comments",
+   "reach": 244
   },
   {
    "id": "2026-12-31-r-nonno-or-nono",
    "title": "Nonno or nono? Type the one that means grandpa in the comments.",
-   "reach": 152
+   "reach": 189
   },
   {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
-   "reach": 142
-  },
-  {
-   "id": "2026-12-27-r-quanto-ci-vuole",
-   "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
-   "reach": 132
+   "reach": 143
   }
  ],
  "bottom_by_score": [
@@ -165,24 +177,16 @@
    "id": "2026-12-30-r-buon-anno-double-n",
    "title": "Buon anno: one N or two? Type the number in the comments.",
    "score_pct": 0.0,
-   "reach": 69
+   "reach": 71
   },
   {
    "id": "2026-12-31-r-brindisi-toast-or-city",
    "title": "Brindisi: a toast, or a city? Write the one you'll say at midnight in the comments.",
    "score_pct": 0.0,
-   "reach": 128
+   "reach": 131
   }
  ],
  "account_daily": {
-  "2026-12-26": {
-   "accounts_engaged": 7,
-   "follows_and_unfollows": null,
-   "profile_views": 31,
-   "reach": 206,
-   "total_interactions": 7,
-   "website_clicks": 0
-  },
   "2026-12-27": {
    "accounts_engaged": 38,
    "follows_and_unfollows": null,
@@ -230,19 +234,17 @@
    "reach": 301,
    "total_interactions": 3,
    "website_clicks": 0
+  },
+  "2027-01-02": {
+   "accounts_engaged": 6,
+   "follows_and_unfollows": null,
+   "profile_views": 41,
+   "reach": 658,
+   "total_interactions": 6,
+   "website_clicks": 0
   }
  },
  "reels_watch": [
-  {
-   "id": "2026-12-25-r-questo-or-questa",
-   "title": "Questo or questa: which one goes with madre? Type your answer in the comments.",
-   "slot": "19:05",
-   "seconds": 0,
-   "avg_watch_s": 3.9,
-   "pct_watched": null,
-   "skip_rate": 68.3,
-   "reach": 119
-  },
   {
    "id": "2026-12-26-r-capello-or-cappello",
    "title": "Capello or cappello: one P is a hair, two Ps is a hat. Which do you wear? Answer in the co",
@@ -250,38 +252,38 @@
    "seconds": 0,
    "avg_watch_s": 5.6,
    "pct_watched": null,
-   "skip_rate": 45.8,
-   "reach": 1074
+   "skip_rate": 45.7,
+   "reach": 1075
   },
   {
    "id": "2026-12-26-r-ti-piace",
    "title": "Ti piace? Your friend asks if you like the gift. What do you answer? Write it in the comme",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.5,
+   "avg_watch_s": 4.6,
    "pct_watched": null,
-   "skip_rate": 65.5,
-   "reach": 142
+   "skip_rate": 65.8,
+   "reach": 143
   },
   {
    "id": "2026-12-27-r-quanto-ci-vuole",
    "title": "Taxi to the airport: how do you ask \"how long does it take?\" A or B? Write it in the comme",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.2,
+   "avg_watch_s": 4.3,
    "pct_watched": null,
-   "skip_rate": 70.9,
-   "reach": 132
+   "skip_rate": 71.1,
+   "reach": 133
   },
   {
    "id": "2026-12-28-r-questo-autobus",
    "title": "Is this your bus? How do you ask if it goes to the city centre? A or B? Write it in the co",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 3.9,
+   "avg_watch_s": 4.1,
    "pct_watched": null,
-   "skip_rate": 69.4,
-   "reach": 121
+   "skip_rate": 68.8,
+   "reach": 122
   },
   {
    "id": "2026-12-28-r-spaghetti-hard-g",
@@ -290,38 +292,38 @@
    "seconds": 0,
    "avg_watch_s": 6.3,
    "pct_watched": null,
-   "skip_rate": 36.9,
-   "reach": 1026
+   "skip_rate": 37,
+   "reach": 1028
   },
   {
    "id": "2026-12-29-r-fermata-or-biglietto",
    "title": "Fermata or biglietto? Type the word that means \"ticket\" in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 3.4,
+   "avg_watch_s": 3.5,
    "pct_watched": null,
-   "skip_rate": 72.6,
-   "reach": 112
+   "skip_rate": 72.8,
+   "reach": 113
   },
   {
    "id": "2026-12-29-r-pesce-or-pesche",
    "title": "Pesce or pesche? Type the one you'd eat for dessert in the comments.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.4,
+   "avg_watch_s": 4.6,
    "pct_watched": null,
-   "skip_rate": 65.4,
-   "reach": 126
+   "skip_rate": 65.2,
+   "reach": 128
   },
   {
    "id": "2026-12-30-r-a-che-ora",
    "title": "Where, or what time? Type the Italian words that mean \"what time\" in the comments.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 4.1,
+   "avg_watch_s": 4.8,
    "pct_watched": null,
-   "skip_rate": 67.3,
-   "reach": 58
+   "skip_rate": 64.9,
+   "reach": 60
   },
   {
    "id": "2026-12-30-r-buon-anno-double-n",
@@ -330,28 +332,48 @@
    "seconds": 0,
    "avg_watch_s": 3.3,
    "pct_watched": null,
-   "skip_rate": 70.6,
-   "reach": 69
+   "skip_rate": 70,
+   "reach": 71
   },
   {
    "id": "2026-12-31-r-brindisi-toast-or-city",
    "title": "Brindisi: a toast, or a city? Write the one you'll say at midnight in the comments.",
    "slot": "12:35",
    "seconds": 0,
-   "avg_watch_s": 8.5,
+   "avg_watch_s": 8.8,
    "pct_watched": null,
-   "skip_rate": 45.3,
-   "reach": 128
+   "skip_rate": 45,
+   "reach": 131
   },
   {
    "id": "2026-12-31-r-nonno-or-nono",
    "title": "Nonno or nono? Type the one that means grandpa in the comments.",
    "slot": "19:05",
    "seconds": 0,
-   "avg_watch_s": 23.0,
+   "avg_watch_s": 20.3,
    "pct_watched": null,
-   "skip_rate": 38.4,
-   "reach": 152
+   "skip_rate": 39.4,
+   "reach": 189
+  },
+  {
+   "id": "2027-01-01-r-al-banco-overcharged",
+   "title": "Overcharged in Italy? Counter or table: which one would you pick? Write it in the comments",
+   "slot": "19:05",
+   "seconds": 0,
+   "avg_watch_s": 13.5,
+   "pct_watched": null,
+   "skip_rate": 39,
+   "reach": 244
+  },
+  {
+   "id": "2027-01-01-r-non-ho-capito-breakfast",
+   "title": "Didn't catch that? Which line saves your hotel breakfast? Tell me in the comments.",
+   "slot": "12:35",
+   "seconds": 0,
+   "avg_watch_s": 9.8,
+   "pct_watched": null,
+   "skip_rate": 48.8,
+   "reach": 123
   }
  ]
 }
